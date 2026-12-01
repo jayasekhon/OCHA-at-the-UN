@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T17:57:06.011Z",
+  "generatedAt": "2026-12-01T08:19:10.520Z",
   "dataQuality": "ok",
   "crises": [
     {
@@ -7,24 +7,33 @@
       "name": "Palestine",
       "lon": 35.2,
       "lat": 31.9,
-      "volume": 20,
+      "volume": 36,
       "level": "elevated",
       "trend": [
+        3,
+        1,
         6,
-        0,
-        5,
         4,
+        4,
+        6,
+        6,
+        1,
+        3,
+        11,
         5,
-        7,
-        2,
-        5,
-        2,
-        8,
-        9,
-        1
+        17
       ],
       "top": "… that is devastating. And your story, I think, brings reality to what's happening on the ground. Last year, the Emergency Relief Coordinator spoke here, and he feared that we will meet again to think about new words to describe the suffering …",
       "briefings": [
+        {
+          "date": "2026-11-30",
+          "speaker": "Spokesperson (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson",
+          "text": "… tents, thermal blankets, and other supplies needed to respond to the ongoing winter season. Turning to the West Bank, OCHA tells us that Israeli authorities have extended the closure of three refugee camps in the north at Jenin, Tulkarm, …",
+          "t": "9:56",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-11-30/2?t=9:56"
+        },
         {
           "date": "2026-11-23",
           "speaker": "Spokesperson (UN Secretariat)",
@@ -251,15 +260,6 @@
           "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-06-15?t=45:03"
         },
         {
-          "date": "2026-06-03",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "… the drought so our partners can prepare and plan and act before it actually impacts. And turning to the broader Sahel, OCHA tells us that 24 million people across the region need humanitarian aid. This year's humanitarian needs and response …",
-          "t": "8:35",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-06-03?t=8:35"
-        },
-        {
           "date": "2026-11-19",
           "speaker": "Spokesperson (UN)",
           "speakerAffiliation": "UN",
@@ -406,8 +406,55 @@
           "pageUrl": "https://transcripts.un.org/en/asset/k1y/k1yyywqifv?t=34:30"
         }
       ],
-      "sc": [],
+      "sc": [
+        {
+          "date": "2026-11-30",
+          "speaker": "USG for Humanitarian Affairs and Emergency Relief Coordinator (OCHA)",
+          "speakerAffiliation": "OCHA",
+          "speakerFunction": "USG for Humanitarian Affairs and Emergency Relief Coordinator",
+          "text": "… humanitarian law are foundational elements of the mandate the states, including those in the room today, have given to OCHA. To do so, we collect information to inform analysis and response planning. The neutrality and reliability of this …",
+          "t": "29:27",
+          "pageUrl": "https://transcripts.un.org/en/sc/10279?t=29:27"
+        },
+        {
+          "date": "2026-11-30",
+          "speaker": "USG for Humanitarian Affairs and Emergency Relief Coordinator (OCHA)",
+          "speakerAffiliation": "OCHA",
+          "speakerFunction": "USG for Humanitarian Affairs and Emergency Relief Coordinator",
+          "text": "… but, and be in no doubt on this point, none of them can be used as an excuse to block or delay humanitarian aid. Relief, medical care, and the protection of civilians are non-negotiable legal obligations under IHL. They are not bargaining …",
+          "t": "33:04",
+          "pageUrl": "https://transcripts.un.org/en/sc/10279?t=33:04"
+        }
+      ],
       "onOcha": [
+        {
+          "date": "2026-11-30",
+          "country": "Russia",
+          "text": "… and the remaining artificial restrictions on access to Gaza, it is sufficient to read the regular updates by OCHA or listen to the daily briefings of the Special Representative of the UNSG. It has become clear that the already critical …",
+          "t": "91:18",
+          "pageUrl": "https://transcripts.un.org/en/sc/10279?t=1:31:18"
+        },
+        {
+          "date": "2026-11-30",
+          "country": "Greece",
+          "text": "… tents procured by humanitarian partners remain outside Gaza, awaiting entry, is deeply concerning. According to OCHA, as Gaza enters its fourth winter since October 2023, early seasonal rainfall has already caused flooding and damage to …",
+          "t": "128:53",
+          "pageUrl": "https://transcripts.un.org/en/sc/10279?t=2:08:53"
+        },
+        {
+          "date": "2026-11-30",
+          "country": "Russia",
+          "text": "… and the remaining artificial restrictions on access to Gaza, It is sufficient to read the regular updates by OCHA or listen to the daily briefings of the official representative of the UNSG. It has become clear that the already critical …",
+          "t": "77:57",
+          "pageUrl": "https://transcripts.un.org/en/sc/10280?t=1:17:57"
+        },
+        {
+          "date": "2026-11-30",
+          "country": "Greece",
+          "text": "… tents procured by humanitarian partners remain outside Gaza, awaiting entry, is deeply concerning. According to OCHA, as Gaza enters its fourth winter since October 2023, early seasonal rainfall has already caused flooding and damage to …",
+          "t": "115:32",
+          "pageUrl": "https://transcripts.un.org/en/sc/10280?t=1:55:32"
+        },
         {
           "date": "2026-11-16",
           "country": "Israel",
@@ -647,6 +694,34 @@
           "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-06-16?t=18:07"
         },
         {
+          "date": "2026-11-30",
+          "country": "Latvia",
+          "text": "… for Political and Peacebuilding Affairs; Mr. Tom Fletcher, Under-Secretary-General for Humanitarian Affairs and Emergency Relief Coordinator; and Mr. Nikolay Mladenov, High Representative for Gaza Board of Peace. It is so decided. The …",
+          "t": "16:59",
+          "pageUrl": "https://transcripts.un.org/en/sc/10279?t=16:59"
+        },
+        {
+          "date": "2026-11-30",
+          "country": "UN Secretariat",
+          "text": "… humanitarian access, and I call on donors to urgently address funding shortfalls. My colleague, Tom Fletcher, the Emergency Relief Coordinator, will brief you in detail on the humanitarian situation. Madam President, Gaza requires much more …",
+          "t": "20:11",
+          "pageUrl": "https://transcripts.un.org/en/sc/10279?t=20:11"
+        },
+        {
+          "date": "2026-11-30",
+          "country": "Latvia",
+          "text": "… for Political and Peacebuilding Affairs; Mr. Tom Fletcher, Under-Secretary-General for Humanitarian Affairs and Emergency Relief Coordinator; and Mr. Nikolay Mladenov, High Representative for Gaza Board of Peace. It is so decided. The …",
+          "t": "3:38",
+          "pageUrl": "https://transcripts.un.org/en/sc/10280?t=3:38"
+        },
+        {
+          "date": "2026-11-30",
+          "country": "UN Secretariat",
+          "text": "… humanitarian access, and I call on donors to urgently address funding shortfalls. My colleague, Tom Fletcher, the Emergency Relief Coordinator, will brief you in detail on the humanitarian situation. Madam President, Gaza requires much more …",
+          "t": "6:50",
+          "pageUrl": "https://transcripts.un.org/en/sc/10280?t=6:50"
+        },
+        {
           "date": "2026-11-13",
           "country": "Kazakhstan",
           "text": "… projects, training, and technical support. Its initiatives included assistance to farming communities in Afghanistan, emergency food relief for the people of Gaza, and agricultural development and capacity building programs in African …",
@@ -773,6 +848,41 @@
           "pageUrl": "https://transcripts.un.org/en/asset/k1h/k1hxbtx2ow?t=2:16:59"
         },
         {
+          "date": "2026-11-30",
+          "country": "Latvia",
+          "text": "The 10,279th meeting of the Security Council is called to order. The provisional agenda for this meeting is: the situation in the Middle East, including the Palestinian question. The agenda is adopted. In accordance with Rule 37 of the …",
+          "t": "16:07",
+          "pageUrl": "https://transcripts.un.org/en/sc/10279?t=16:07"
+        },
+        {
+          "date": "2026-11-30",
+          "country": "BOP",
+          "text": "Thank you, Madam President, members of the Security Council. I thank you for the opportunity to brief the Council and to present the second report of the Board of Peace on the implementation of UN Security Council resolution 2803. As the …",
+          "t": "42:24",
+          "pageUrl": "https://transcripts.un.org/en/sc/10279?t=42:24"
+        },
+        {
+          "date": "2026-11-30",
+          "country": "DR Congo",
+          "text": "Thank you, Madam President. The Democratic Republic of the Congo would like to thank Latvia for convening this meeting on the situation in the Middle East, including the Palestinian question. I'd like to take this opportunity to …",
+          "t": "119:54",
+          "pageUrl": "https://transcripts.un.org/en/sc/10279?t=1:59:54"
+        },
+        {
+          "date": "2026-11-30",
+          "country": "Latvia",
+          "text": "The 10,279th meeting of the Security Council is called to order. The provisional agenda for this meeting is the situation in the Middle East, including the Palestinian question. The agenda is adopted. In accordance with rule 37 of the …",
+          "t": "2:47",
+          "pageUrl": "https://transcripts.un.org/en/sc/10280?t=2:47"
+        },
+        {
+          "date": "2026-11-30",
+          "country": "DR Congo",
+          "text": "Thank you, Madam President. The Democratic Republic of the Congo would like to thank Latvia for convening this meeting on the situation in the Middle East, including the Palestinian question. I'd like to take this opportunity to …",
+          "t": "106:33",
+          "pageUrl": "https://transcripts.un.org/en/sc/10280?t=1:46:33"
+        },
+        {
           "date": "2026-06-18",
           "country": "Colombia",
           "text": "The 10,177th meeting of the Security Council is called to order. The provisional agenda for this meeting is the situation in the Middle East. Including the Palestinian question. The agenda is adopted. In accordance with Rule 37 of the …",
@@ -859,16 +969,16 @@
       "volume": 17,
       "level": "elevated",
       "trend": [
-        7,
-        6,
+        11,
+        2,
         0,
         0,
         8,
-        0,
-        3,
-        5,
+        2,
+        1,
         7,
-        5,
+        6,
+        4,
         2,
         1
       ],
@@ -1440,15 +1550,15 @@
       "trend": [
         0,
         0,
-        3,
-        4,
-        11,
+        7,
         0,
-        5,
-        4,
-        12,
+        11,
         1,
         4,
+        7,
+        9,
+        4,
+        1,
         0
       ],
       "top": "… of the Oleshkyi arrangement, we monitored it closely and stood ready to assist civilians during the polls. For years, OCHA has called for access to civilians cut off by military operations. and safe passage for those who choose to leave. We …",
@@ -2634,6 +2744,156 @@
       ]
     },
     {
+      "id": "lva",
+      "name": "Latvia",
+      "lon": 24.6,
+      "lat": 56.9,
+      "volume": 8,
+      "level": "elevated",
+      "trend": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        1,
+        1,
+        1,
+        0,
+        5,
+        2
+      ],
+      "top": "… of Latvia to the United Nations, and she'll be here because she will be the President of the Security Council for the month of November. She'll speak to you about the of work. That briefing will be in person only, so if you want to ask …",
+      "briefings": [
+        {
+          "date": "2026-10-30",
+          "speaker": "Spokesperson for the SG (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson for the SG",
+          "text": "… of Latvia to the United Nations, and she'll be here because she will be the President of the Security Council for the month of November. She'll speak to you about the of work. That briefing will be in person only, so if you want to ask …",
+          "t": "24:48",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-10-30?t=24:48"
+        }
+      ],
+      "leadership": [],
+      "sc": [],
+      "onOcha": [
+        {
+          "date": "2026-10-09",
+          "country": "Latvia",
+          "text": "Thank you, Madam President. and I thank Assistant Secretary-General Khalid Khari and OCHA Director Connell for their briefings. Latvia supported Ukraine's call for meeting of this Council in response to Russia's relentless attacks against …",
+          "t": "18:15",
+          "pageUrl": "https://transcripts.un.org/en/sc/10237?t=18:15"
+        },
+        {
+          "date": "2026-06-22",
+          "country": "Latvia",
+          "text": "Thank you, Madam President. I thank the Assistant Secretary General Khaled Kihari and the OCHA Director Adem Warsornu for for their factual briefings. Latvia strongly condemns the massive Russian missile and drone assaults against Ukrainian …",
+          "t": "15:51",
+          "pageUrl": "https://transcripts.un.org/en/sc/10179?t=15:51"
+        },
+        {
+          "date": "2026-08-24",
+          "country": "Greece",
+          "text": "… this important briefing for European security. I would also like to thank Under Secretary General Di Carlo and Emergency Relief Coordinator Tom Fletcher for their remarks. I also welcome the presence of the Vice Minister of Latvia and the …",
+          "t": "55:11",
+          "pageUrl": "https://transcripts.un.org/en/sc/10212?t=55:11"
+        },
+        {
+          "date": "2026-11-30",
+          "country": "DR Congo",
+          "text": "Thank you, Madam President. The Democratic Republic of the Congo would like to thank Latvia for convening this meeting on the situation in the Middle East, including the Palestinian question. I'd like to take this opportunity to …",
+          "t": "119:54",
+          "pageUrl": "https://transcripts.un.org/en/sc/10279?t=1:59:54"
+        },
+        {
+          "date": "2026-11-30",
+          "country": "DR Congo",
+          "text": "Thank you, Madam President. The Democratic Republic of the Congo would like to thank Latvia for convening this meeting on the situation in the Middle East, including the Palestinian question. I'd like to take this opportunity to …",
+          "t": "106:33",
+          "pageUrl": "https://transcripts.un.org/en/sc/10280?t=1:46:33"
+        },
+        {
+          "date": "2026-11-23",
+          "country": "DR Congo",
+          "text": "Mr. President, the DRC welcomes and thanks Latvia for the stewardship of the Council's proceedings this month of November, and we welcome your presence during this high-level debate. We thank Madame Rosemary DiCarlo, Under-Secretary-General …",
+          "t": "84:02",
+          "pageUrl": "https://transcripts.un.org/en/sc/10277?t=1:24:02"
+        },
+        {
+          "date": "2026-11-23",
+          "country": "Bahrain",
+          "text": "… the Republic of Latvia, Edgar Rinkiewicz to our meeting today, and I wish to extend my thanks to Ms. Rosemary DeCarlo, Under-Secretary-General for Political and Peacebuilding Affairs, Mr. Luke Lindberg, Executive Director of the WFP, and …",
+          "t": "109:06",
+          "pageUrl": "https://transcripts.un.org/en/sc/10277?t=1:49:06"
+        },
+        {
+          "date": "2026-11-09",
+          "country": "DR Congo",
+          "text": "Madam Minister for Foreign Affairs of Latvia, the Democratic Republic of the Congo applauds your presidency of the Security Council, and we wish you a very warm welcome to this Security Council meeting, which we are pleased to witness you …",
+          "t": "108:23",
+          "pageUrl": "https://transcripts.un.org/en/sc/10267?t=1:48:23"
+        },
+        {
+          "date": "2026-11-24",
+          "country": "Panama",
+          "text": "Gracias. Thank you. Your Excellency, Mr. Edgars Rinkēvičs, the President of the Republic of Latvia. We'd like to thank you for your leadership and we are pleased to welcome you here for this important meeting. Furthermore, we express our …",
+          "t": "108:17",
+          "pageUrl": "https://transcripts.un.org/en/sc/10278?t=1:48:17"
+        },
+        {
+          "date": "2026-11-23",
+          "country": "France",
+          "text": "Thank you, Mr. President, President of the Republic of Latvia. Welcome to New York. Welcome to the Security Council. Your presence during the Latvian presidency of the Security Council attest to the importance of this meeting and the …",
+          "t": "49:01",
+          "pageUrl": "https://transcripts.un.org/en/sc/10277?t=49:01"
+        },
+        {
+          "date": "2026-11-19",
+          "country": "DR Congo",
+          "text": "Madam President, the Democratic Republic of the Congo would like to congratulate Latvia and welcomes the presentation of the activity reports of the three committees under its chairmanship. My delegation underscores the complementary nature …",
+          "t": "85:14",
+          "pageUrl": "https://transcripts.un.org/en/sc/10276?t=1:25:14"
+        },
+        {
+          "date": "2026-10-26",
+          "country": "Liberia",
+          "text": "Thank you, Your Excellency. Liberia thanks Greece for convening this briefing and welcomes His Excellency, the Minister of Foreign Affairs of Greece, Her Excellency, the Vice Minister for Foreign Affairs of Latvia. We are grateful to the …",
+          "t": "140:21",
+          "pageUrl": "https://transcripts.un.org/en/sc/10251?t=2:20:21"
+        },
+        {
+          "date": "2026-10-09",
+          "country": "Ukraine",
+          "text": "Madam President, distinguished members of the Security Council. I thank the presidency of Greece for convening today's meeting, as well as Denmark, France, Latvia, and the United Kingdom for their support of Ukraine's emergency request. As …",
+          "t": "89:14",
+          "pageUrl": "https://transcripts.un.org/en/sc/10237?t=1:29:14"
+        },
+        {
+          "date": "2026-08-19",
+          "country": "Liberia",
+          "text": "Thank you. Thank you, Madam President. I have the honor to deliver this statement on behalf of the 10 elected members of the Security Council. Bahrain, Colombia, the Democratic Republic of the Congo, Denmark, Greece, Latvia, Liberia, …",
+          "t": "16:40",
+          "pageUrl": "https://transcripts.un.org/en/sc/10210?t=16:40"
+        },
+        {
+          "date": "2026-08-11",
+          "country": "Latvia",
+          "text": "Thank you, Madam President. I thank Deputy Special Coordinator Remzi Zalakhbarov and Deputy Executive Director of UNICEF Hanan Suleiman for their informative briefings. Together with Denmark, France, Greece and the United Kingdom, Latvia …",
+          "t": "32:34",
+          "pageUrl": "https://transcripts.un.org/en/sc/10207?t=32:34"
+        },
+        {
+          "date": "2026-06-22",
+          "country": "Ukraine",
+          "text": "Madam President, distinguished members of the Security Council, let me foremost thank the Colombian Presidency for convening this meeting and express my gratitude to the delegation of Denmark, France, Greece, Latvia, and the United Kingdom …",
+          "t": "96:35",
+          "pageUrl": "https://transcripts.un.org/en/sc/10179?t=1:36:35"
+        }
+      ]
+    },
+    {
       "id": "brb",
       "name": "Barbados",
       "lon": -59.5,
@@ -2651,8 +2911,8 @@
         0,
         0,
         0,
-        6,
-        1
+        7,
+        0
       ],
       "top": "… Ukrainians through another winter, but also to lay the foundations for longer-term recovery. And on the ground, our OCHA colleagues said they’ve received reports from authorities that between Friday and this morning, nearly 30 civilians …",
       "briefings": [
@@ -2740,8 +3000,8 @@
         0,
         1,
         0,
-        1,
-        6,
+        2,
+        5,
         0,
         0
       ],
@@ -2877,15 +3137,15 @@
         0,
         0,
         0,
-        0,
         1,
+        1,
+        1,
+        1,
+        0,
         2,
         0,
-        1,
         2,
-        0,
-        1,
-        4
+        3
       ],
       "top": "… 412,000 people remain displaced across the country, including some 30,000 people still living in collective shelters. OCHA warns that humanitarian needs remain high. Many displaced and returning families continue to face financial pressures …",
       "briefings": [
@@ -3093,16 +3353,16 @@
       "volume": 6,
       "level": "elevated",
       "trend": [
-        6,
+        4,
         0,
         4,
         0,
         0,
-        3,
         5,
-        4,
-        1,
-        1,
+        5,
+        2,
+        2,
+        0,
         2,
         1
       ],
@@ -3630,10 +3890,10 @@
       ]
     },
     {
-      "id": "lva",
-      "name": "Latvia",
-      "lon": 24.6,
-      "lat": 56.9,
+      "id": "cod",
+      "name": "DR Congo",
+      "lon": 23,
+      "lat": -3,
       "volume": 6,
       "level": "elevated",
       "trend": [
@@ -3643,23 +3903,86 @@
         0,
         2,
         0,
-        1,
-        1,
-        1,
         0,
-        4,
-        1
+        0,
+        2,
+        0,
+        2,
+        2
       ],
-      "top": "… of Latvia to the United Nations, and she'll be here because she will be the President of the Security Council for the month of November. She'll speak to you about the of work. That briefing will be in person only, so if you want to ask …",
+      "top": "… remaining colleagues and other affiliated people. Turning to The Democratic Republic of the Congo, our colleagues at OCHA tell us that dozens of civilians were killed overnight in Beni territory in North Kivu. According to local sources, at …",
       "briefings": [
         {
-          "date": "2026-10-30",
-          "speaker": "Spokesperson for the SG (UN)",
+          "date": "2026-11-06",
+          "speaker": "Spokesperson (UN)",
           "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson for the SG",
-          "text": "… of Latvia to the United Nations, and she'll be here because she will be the President of the Security Council for the month of November. She'll speak to you about the of work. That briefing will be in person only, so if you want to ask …",
-          "t": "24:48",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-10-30?t=24:48"
+          "speakerFunction": "Spokesperson",
+          "text": "… remaining colleagues and other affiliated people. Turning to The Democratic Republic of the Congo, our colleagues at OCHA tell us that dozens of civilians were killed overnight in Beni territory in North Kivu. According to local sources, at …",
+          "t": "33:04",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-11-06?t=33:04"
+        },
+        {
+          "date": "2026-08-07",
+          "speaker": "Spokesperson (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson",
+          "text": "… complications. Ebola infection during pregnancy remains associated with almost universal fetal loss. OCHA stresses that restoring community confidence is key. Together with the Ministry of Public Health, the World Health Organization, and …",
+          "t": "2:20",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-08-07?t=2:20"
+        },
+        {
+          "date": "2026-07-20",
+          "speaker": "Spokesperson (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson",
+          "text": "And on that note, our OCHA colleagues tell us that they're concerned about the spread of Ebola in displacement sites in the eastern part of the DRC. Confirmed Ebola cases have been reported in at least 16 of these sites across Ituri. These …",
+          "t": "47:19",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-20?t=47:19"
+        },
+        {
+          "date": "2026-07-21",
+          "speaker": "Spokesperson (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson",
+          "text": "… Representative for the UN Peacekeeping Mission in the Democratic Republic of the Congo and the Ad Interim Resident Coordinator in the DRC. He will also serve as Humanitarian Coordinator— triple-hatted, as we call them. Mr. Mama takes up his …",
+          "t": "40:52",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-21?t=40:52"
+        },
+        {
+          "date": "2026-08-07",
+          "speaker": "Spokesperson (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson",
+          "text": "… of losing another generation of its children. From the Democratic Republic of the Congo, our colleagues at the Office for the Coordination of Humanitarian Affairs tell us that children and women continue to bear a disproportionate share of …",
+          "t": "1:10",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-08-07?t=1:10"
+        },
+        {
+          "date": "2026-07-29",
+          "speaker": "Spokesperson (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson",
+          "text": "… Democratic Republic of the Congo to update us on the Ebola response on the ground. Concerning our Ebola response, Our humanitarian colleagues note that Julian Harniss is calling on the international community to ramp up support in response …",
+          "t": "0:26",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-29?t=0:26"
+        },
+        {
+          "date": "2026-07-28",
+          "speaker": "Spokesperson (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson",
+          "text": "… us virtually from Bunia in the Democratic Republic of the Congo, to update us on the Ebola response on the ground. The Secretary-General is currently in Cyprus. His visit comes as part of his Good Offices Mission and to show his strong …",
+          "t": "0:33",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-28?t=0:33"
+        },
+        {
+          "date": "2026-07-29",
+          "speaker": "Spokesperson (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson",
+          "text": "… joined virtually by our guests, Julian Harnes, who is the UN senior Ebola coordinator, and Carl Skau, acting executive director of the UN World Food Program. They will both be connecting from Bunia in the Democratic Republic of the Congo to …",
+          "t": "0:06",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-29?t=0:06"
         }
       ],
       "leadership": [],
@@ -3667,24 +3990,66 @@
       "onOcha": [
         {
           "date": "2026-10-09",
-          "country": "Latvia",
-          "text": "Thank you, Madam President. and I thank Assistant Secretary-General Khalid Khari and OCHA Director Connell for their briefings. Latvia supported Ukraine's call for meeting of this Council in response to Russia's relentless attacks against …",
-          "t": "18:15",
-          "pageUrl": "https://transcripts.un.org/en/sc/10237?t=18:15"
+          "country": "UNIS Geneva",
+          "text": "… to ask Mrs. Holt to be very, very brief so that we can free James and have our colleague who also needs to leave from OCHA on the DRC. Please, Mrs. Holt. And sorry again for all these technical problems.",
+          "t": "15:07",
+          "pageUrl": "https://transcripts.un.org/en/briefing/geneva/2026-10-09?t=15:07"
+        },
+        {
+          "date": "2026-09-01",
+          "country": "UNICEF",
+          "text": "… in DRC. The second track is on humanitarian diplomacy, where UNICEF continues to work with IOM, UNHCR, WFP and OCHA under the ERC's leadership to advance principled access and protection focused humanitarian diplomacy, particularly in …",
+          "t": "24:15",
+          "pageUrl": "https://transcripts.un.org/en/asset/k1i/k1ilcz19km?t=24:15"
+        },
+        {
+          "date": "2026-08-21",
+          "country": "Journalist",
+          "text": "… morning. Thank you very much for this briefing. I had a question about the, well, the US had announced funding through OCHA's pooled funds that would include response assistance in the DRC. But I'm just wondering if now that the outbreak …",
+          "t": "33:04",
+          "pageUrl": "https://transcripts.un.org/en/briefing/geneva/2026-08-21?t=33:04"
+        },
+        {
+          "date": "2026-07-13",
+          "country": "Somalia",
+          "text": "… the A3, namely the Democratic Republic of the Congo, Liberia, and my own country, Somalia. We thank ASG Khayyari and OCHA Acting ASG Ratwathe for their comprehensive briefing. We also welcome the participation of the Permanent …",
+          "t": "43:49",
+          "pageUrl": "https://transcripts.un.org/en/sc/10193?t=43:49"
         },
         {
           "date": "2026-06-22",
-          "country": "Latvia",
-          "text": "Thank you, Madam President. I thank the Assistant Secretary General Khaled Kihari and the OCHA Director Adem Warsornu for for their factual briefings. Latvia strongly condemns the massive Russian missile and drone assaults against Ukrainian …",
-          "t": "15:51",
-          "pageUrl": "https://transcripts.un.org/en/sc/10179?t=15:51"
+          "country": "Somalia",
+          "text": "… the Democratic Republic of the Congo, Libya, and my own country, Somalia. We thank Deputy Special Envoy Cordone and OCHA's ASG ad interim Ratwate for their briefings. We welcome the participation of the Permanent Representative of Syria in …",
+          "t": "58:47",
+          "pageUrl": "https://transcripts.un.org/en/sc/10178?t=58:47"
         },
         {
-          "date": "2026-08-24",
-          "country": "Greece",
-          "text": "… this important briefing for European security. I would also like to thank Under Secretary General Di Carlo and Emergency Relief Coordinator Tom Fletcher for their remarks. I also welcome the presence of the Vice Minister of Latvia and the …",
-          "t": "55:11",
-          "pageUrl": "https://transcripts.un.org/en/sc/10212?t=55:11"
+          "date": "2026-09-01",
+          "country": "UN",
+          "text": "… $2.9 billion that is needed. Staying on the continent, turning to the Democratic Republic of the Congo, Tom Fletcher, Emergency Relief Coordinator, stressed today that we cannot respond incrementally to the Ebola epidemic, which is now …",
+          "t": "1:17",
+          "pageUrl": "https://transcripts.un.org/en/asset/k14/k149sexlei?t=1:17"
+        },
+        {
+          "date": "2026-06-16",
+          "country": "EU",
+          "text": "… in crisis with severe access constraints, such as Palestine, Sudan, or DRC, to name a few, under the leadership of the Emergency Relief Coordinator and in cooperation with other UN agencies. We regret that UNICEF received only 31% of its …",
+          "t": "136:59",
+          "pageUrl": "https://transcripts.un.org/en/asset/k1h/k1hxbtx2ow?t=2:16:59"
+        },
+        {
+          "date": "2026-11-30",
+          "country": "DR Congo",
+          "text": "Thank you, Madam President. The Democratic Republic of the Congo would like to thank Latvia for convening this meeting on the situation in the Middle East, including the Palestinian question. I'd like to take this opportunity to …",
+          "t": "119:54",
+          "pageUrl": "https://transcripts.un.org/en/sc/10279?t=1:59:54"
+        },
+        {
+          "date": "2026-11-30",
+          "country": "DR Congo",
+          "text": "Thank you, Madam President. The Democratic Republic of the Congo would like to thank Latvia for convening this meeting on the situation in the Middle East, including the Palestinian question. I'd like to take this opportunity to …",
+          "t": "106:33",
+          "pageUrl": "https://transcripts.un.org/en/sc/10280?t=1:46:33"
         },
         {
           "date": "2026-11-23",
@@ -3694,11 +4059,18 @@
           "pageUrl": "https://transcripts.un.org/en/sc/10277?t=1:24:02"
         },
         {
-          "date": "2026-11-23",
-          "country": "Bahrain",
-          "text": "… the Republic of Latvia, Edgar Rinkiewicz to our meeting today, and I wish to extend my thanks to Ms. Rosemary DeCarlo, Under-Secretary-General for Political and Peacebuilding Affairs, Mr. Luke Lindberg, Executive Director of the WFP, and …",
-          "t": "109:06",
-          "pageUrl": "https://transcripts.un.org/en/sc/10277?t=1:49:06"
+          "date": "2026-08-24",
+          "country": "DR Congo",
+          "text": "Mr. President, the Democratic Republic of the Congo would like to thank Denmark for having convened this meeting and would like to wish a warm welcome to the Security Council, to His Excellency Mr. Lars Loker Rasmussen, Minister for Foreign …",
+          "t": "93:28",
+          "pageUrl": "https://transcripts.un.org/en/sc/10212?t=1:33:28"
+        },
+        {
+          "date": "2026-06-18",
+          "country": "DR Congo",
+          "text": "Thank you, Madame President. The Democratic Republic of the Congo wishes to thank you for having convened this meeting. Meeting dedicated to the humanitarian situation in the Gaza Strip. My delegation wishes to thank the …",
+          "t": "33:05",
+          "pageUrl": "https://transcripts.un.org/en/sc/10177?t=33:05"
         },
         {
           "date": "2026-11-09",
@@ -3708,18 +4080,39 @@
           "pageUrl": "https://transcripts.un.org/en/sc/10267?t=1:48:23"
         },
         {
-          "date": "2026-11-24",
-          "country": "Panama",
-          "text": "Gracias. Thank you. Your Excellency, Mr. Edgars Rinkēvičs, the President of the Republic of Latvia. We'd like to thank you for your leadership and we are pleased to welcome you here for this important meeting. Furthermore, we express our …",
-          "t": "108:17",
-          "pageUrl": "https://transcripts.un.org/en/sc/10278?t=1:48:17"
+          "date": "2026-10-12",
+          "country": "DR Congo",
+          "text": "Madam President, it is an honour for me to deliver this statement on behalf of the A3: Liberia, Somalia, and my own country, the Democratic Republic of the Congo. We'd like to thank the Special Representative of the Secretary-General, Mr. …",
+          "t": "63:12",
+          "pageUrl": "https://transcripts.un.org/en/sc/10238?t=1:03:12"
         },
         {
-          "date": "2026-11-23",
-          "country": "France",
-          "text": "Thank you, Mr. President, President of the Republic of Latvia. Welcome to New York. Welcome to the Security Council. Your presence during the Latvian presidency of the Security Council attest to the importance of this meeting and the …",
-          "t": "49:01",
-          "pageUrl": "https://transcripts.un.org/en/sc/10277?t=49:01"
+          "date": "2026-08-07",
+          "country": "China",
+          "text": "Chair, I thank Somalia, DRC and Liberia for jointly organizing this AREA Formula meeting. I thank Deputy Secretary-General Amina, Deputy Executive Director Suleiman and Executive Director Banda for their briefings. Amid continued armed …",
+          "t": "65:04",
+          "pageUrl": "https://transcripts.un.org/en/asset/k1w/k1weks0au8?t=1:05:04"
+        },
+        {
+          "date": "2026-07-27",
+          "country": "DR Congo",
+          "text": "Distinguished members of the Council, the Democratic Republic of the Congo thanks Ms. Kayoko Goto, Director for Europe and Central Asia Departments of Political and Peacebuilding Affairs and Peace Operations. We also thank Mr Indrika …",
+          "t": "89:53",
+          "pageUrl": "https://transcripts.un.org/en/sc/10202?t=1:29:53"
+        },
+        {
+          "date": "2026-07-23",
+          "country": "Panama",
+          "text": "Thank you, Mr. President. We'd like to thank the Democratic Republic of the Congo and the Islamic Republic of Iran for convening this open debate at a time at which the international order is facing major challenges. We are also grateful …",
+          "t": "98:14",
+          "pageUrl": "https://transcripts.un.org/en/sc/10201?t=1:38:14"
+        },
+        {
+          "date": "2026-07-22",
+          "country": "Bahrain",
+          "text": "… Excellencies, at the outset, I am pleased to welcome Her Excellency Ms. Thérèse Kayakomba Wagner, Minister of Foreign Affairs, International Cooperation, and Francophonie in the friendly Democratic Republic of the Congo, and we thank her …",
+          "t": "118:56",
+          "pageUrl": "https://transcripts.un.org/en/asset/k1s/k1sa86m4dn?t=1:58:56"
         },
         {
           "date": "2026-11-19",
@@ -3729,18 +4122,25 @@
           "pageUrl": "https://transcripts.un.org/en/sc/10276?t=1:25:14"
         },
         {
-          "date": "2026-10-26",
-          "country": "Liberia",
-          "text": "Thank you, Your Excellency. Liberia thanks Greece for convening this briefing and welcomes His Excellency, the Minister of Foreign Affairs of Greece, Her Excellency, the Vice Minister for Foreign Affairs of Latvia. We are grateful to the …",
-          "t": "140:21",
-          "pageUrl": "https://transcripts.un.org/en/sc/10251?t=2:20:21"
+          "date": "2026-09-03",
+          "country": "Somalia",
+          "text": "Thank you, Mr. President. I have the honor to deliver this statement on behalf of the A3, namely the Democratic Republic of the Congo, Liberia, and my own country, Somalia. On behalf of the group, allow me, Mr. President, to congratulate …",
+          "t": "35:05",
+          "pageUrl": "https://transcripts.un.org/en/sc/10217?t=35:05"
         },
         {
-          "date": "2026-10-09",
-          "country": "Ukraine",
-          "text": "Madam President, distinguished members of the Security Council. I thank the presidency of Greece for convening today's meeting, as well as Denmark, France, Latvia, and the United Kingdom for their support of Ukraine's emergency request. As …",
-          "t": "89:14",
-          "pageUrl": "https://transcripts.un.org/en/sc/10237?t=1:29:14"
+          "date": "2026-08-26",
+          "country": "DR Congo",
+          "text": "Madam President, the Democratic Republic of the Congo would like to thank the Special Coordinator, Mr. Alagbarov, the High Representative Mr. Mladenov, and the Executive Director, Ms. Rayburn. We thank them for their briefings. Madam …",
+          "t": "116:38",
+          "pageUrl": "https://transcripts.un.org/en/sc/10214?t=1:56:38"
+        },
+        {
+          "date": "2026-08-25",
+          "country": "DR Congo",
+          "text": "Mr. President, Mr. Secretary-General, Excellencies, distinguished members of the Council, the Democratic Republic of the Congo would like to thank Denmark for convening this open debate devoted to an issue that lies at the heart of …",
+          "t": "52:03",
+          "pageUrl": "https://transcripts.un.org/en/sc/10213?t=52:03"
         },
         {
           "date": "2026-08-19",
@@ -3750,18 +4150,278 @@
           "pageUrl": "https://transcripts.un.org/en/sc/10210?t=16:40"
         },
         {
-          "date": "2026-08-11",
-          "country": "Latvia",
-          "text": "Thank you, Madam President. I thank Deputy Special Coordinator Remzi Zalakhbarov and Deputy Executive Director of UNICEF Hanan Suleiman for their informative briefings. Together with Denmark, France, Greece and the United Kingdom, Latvia …",
-          "t": "32:34",
-          "pageUrl": "https://transcripts.un.org/en/sc/10207?t=32:34"
+          "date": "2026-08-07",
+          "country": "Russia",
+          "text": "Chair, we welcome the initiative of Somalia to convene a meeting of the African Union. this informal discussion and we're also to the delegation of DRC and Liberia who co-sponsored it. We're grateful for the views shared by the DSG Amina …",
+          "t": "53:35",
+          "pageUrl": "https://transcripts.un.org/en/asset/k1w/k1weks0au8?t=53:35"
+        },
+        {
+          "date": "2026-08-05",
+          "country": "China",
+          "text": "President, I congratulate Denmark on assuming the presidency of the Security Council this month. The Chinese delegation assures you and your team of its full cooperation. I also take this opportunity to commend the DRC for its work during …",
+          "t": "70:31",
+          "pageUrl": "https://transcripts.un.org/en/sc/10205?t=1:10:31"
+        },
+        {
+          "date": "2026-07-22",
+          "country": "Kazakhstan",
+          "text": "Mr. President, we warmly welcome the participation of the Minister for Foreign Affairs of the Democratic Republic of the Congo in today's debate and thank the Democratic Republic of the Congo for convening this timely high-level debate. We …",
+          "t": "173:48",
+          "pageUrl": "https://transcripts.un.org/en/asset/k1s/k1sa86m4dn?t=2:53:48"
+        },
+        {
+          "date": "2026-07-08",
+          "country": "Denmark",
+          "text": "President, Denmark commends the Democratic Republic of the Congo for convening this crucial debate. Prime Minister Tshilika, thank you for your presence here today and for both your country's and your personal commitment to this agenda. Let …",
+          "t": "87:18",
+          "pageUrl": "https://transcripts.un.org/en/sc/10190?t=1:27:18"
+        },
+        {
+          "date": "2026-06-09",
+          "country": "WHO",
+          "text": "… much, Rolando, and good morning, everyone. While we have been briefing you about Ebola outbreak in Democratic Republic of the Congo and the response led by ministry of health, national health authorities, with support of WHO and other …",
+          "t": "0:49",
+          "pageUrl": "https://transcripts.un.org/en/briefing/geneva/2026-06-09?t=0:49"
+        },
+        {
+          "date": "2026-06-09",
+          "country": "UNICEF",
+          "text": "Thank you. I'm pleased to speak on behalf of UNICEF's Director of Health Emergencies, who unfortunately couldn't be here as he is responding to the Ebola outbreak in the DRC at this time. Pandemic preparedness is ultimately tested where the …",
+          "t": "70:25",
+          "pageUrl": "https://transcripts.un.org/en/asset/k1n/k1n1n7ztig?t=1:10:25"
+        }
+      ]
+    },
+    {
+      "id": "cog",
+      "name": "Republic of the Congo",
+      "lon": 15.8,
+      "lat": -1,
+      "volume": 5,
+      "level": "elevated",
+      "trend": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        2,
+        0,
+        1,
+        2
+      ],
+      "top": "… remaining colleagues and other affiliated people. Turning to The Democratic Republic of the Congo, our colleagues at OCHA tell us that dozens of civilians were killed overnight in Beni territory in North Kivu. According to local sources, at …",
+      "briefings": [
+        {
+          "date": "2026-11-06",
+          "speaker": "Spokesperson (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson",
+          "text": "… remaining colleagues and other affiliated people. Turning to The Democratic Republic of the Congo, our colleagues at OCHA tell us that dozens of civilians were killed overnight in Beni territory in North Kivu. According to local sources, at …",
+          "t": "33:04",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-11-06?t=33:04"
+        },
+        {
+          "date": "2026-08-07",
+          "speaker": "Spokesperson (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson",
+          "text": "… complications. Ebola infection during pregnancy remains associated with almost universal fetal loss. OCHA stresses that restoring community confidence is key. Together with the Ministry of Public Health, the World Health Organization, and …",
+          "t": "2:20",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-08-07?t=2:20"
+        },
+        {
+          "date": "2026-07-21",
+          "speaker": "Spokesperson (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson",
+          "text": "… Representative for the UN Peacekeeping Mission in the Democratic Republic of the Congo and the Ad Interim Resident Coordinator in the DRC. He will also serve as Humanitarian Coordinator— triple-hatted, as we call them. Mr. Mama takes up his …",
+          "t": "40:52",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-21?t=40:52"
+        },
+        {
+          "date": "2026-08-07",
+          "speaker": "Spokesperson (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson",
+          "text": "… of losing another generation of its children. From the Democratic Republic of the Congo, our colleagues at the Office for the Coordination of Humanitarian Affairs tell us that children and women continue to bear a disproportionate share of …",
+          "t": "1:10",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-08-07?t=1:10"
+        },
+        {
+          "date": "2026-07-29",
+          "speaker": "Spokesperson (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson",
+          "text": "… Democratic Republic of the Congo to update us on the Ebola response on the ground. Concerning our Ebola response, Our humanitarian colleagues note that Julian Harniss is calling on the international community to ramp up support in response …",
+          "t": "0:26",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-29?t=0:26"
+        },
+        {
+          "date": "2026-07-28",
+          "speaker": "Spokesperson (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson",
+          "text": "… us virtually from Bunia in the Democratic Republic of the Congo, to update us on the Ebola response on the ground. The Secretary-General is currently in Cyprus. His visit comes as part of his Good Offices Mission and to show his strong …",
+          "t": "0:33",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-28?t=0:33"
+        },
+        {
+          "date": "2026-07-29",
+          "speaker": "Spokesperson (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson",
+          "text": "… joined virtually by our guests, Julian Harnes, who is the UN senior Ebola coordinator, and Carl Skau, acting executive director of the UN World Food Program. They will both be connecting from Bunia in the Democratic Republic of the Congo to …",
+          "t": "0:06",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-29?t=0:06"
+        }
+      ],
+      "leadership": [],
+      "sc": [],
+      "onOcha": [
+        {
+          "date": "2026-07-13",
+          "country": "Somalia",
+          "text": "… the A3, namely the Democratic Republic of the Congo, Liberia, and my own country, Somalia. We thank ASG Khayyari and OCHA Acting ASG Ratwathe for their comprehensive briefing. We also welcome the participation of the Permanent …",
+          "t": "43:49",
+          "pageUrl": "https://transcripts.un.org/en/sc/10193?t=43:49"
         },
         {
           "date": "2026-06-22",
-          "country": "Ukraine",
-          "text": "Madam President, distinguished members of the Security Council, let me foremost thank the Colombian Presidency for convening this meeting and express my gratitude to the delegation of Denmark, France, Greece, Latvia, and the United Kingdom …",
-          "t": "96:35",
-          "pageUrl": "https://transcripts.un.org/en/sc/10179?t=1:36:35"
+          "country": "Somalia",
+          "text": "… the Democratic Republic of the Congo, Libya, and my own country, Somalia. We thank Deputy Special Envoy Cordone and OCHA's ASG ad interim Ratwate for their briefings. We welcome the participation of the Permanent Representative of Syria in …",
+          "t": "58:47",
+          "pageUrl": "https://transcripts.un.org/en/sc/10178?t=58:47"
+        },
+        {
+          "date": "2026-09-01",
+          "country": "UN",
+          "text": "… $2.9 billion that is needed. Staying on the continent, turning to the Democratic Republic of the Congo, Tom Fletcher, Emergency Relief Coordinator, stressed today that we cannot respond incrementally to the Ebola epidemic, which is now …",
+          "t": "1:17",
+          "pageUrl": "https://transcripts.un.org/en/asset/k14/k149sexlei?t=1:17"
+        },
+        {
+          "date": "2026-11-30",
+          "country": "DR Congo",
+          "text": "Thank you, Madam President. The Democratic Republic of the Congo would like to thank Latvia for convening this meeting on the situation in the Middle East, including the Palestinian question. I'd like to take this opportunity to …",
+          "t": "119:54",
+          "pageUrl": "https://transcripts.un.org/en/sc/10279?t=1:59:54"
+        },
+        {
+          "date": "2026-11-30",
+          "country": "DR Congo",
+          "text": "Thank you, Madam President. The Democratic Republic of the Congo would like to thank Latvia for convening this meeting on the situation in the Middle East, including the Palestinian question. I'd like to take this opportunity to …",
+          "t": "106:33",
+          "pageUrl": "https://transcripts.un.org/en/sc/10280?t=1:46:33"
+        },
+        {
+          "date": "2026-08-24",
+          "country": "DR Congo",
+          "text": "Mr. President, the Democratic Republic of the Congo would like to thank Denmark for having convened this meeting and would like to wish a warm welcome to the Security Council, to His Excellency Mr. Lars Loker Rasmussen, Minister for Foreign …",
+          "t": "93:28",
+          "pageUrl": "https://transcripts.un.org/en/sc/10212?t=1:33:28"
+        },
+        {
+          "date": "2026-06-18",
+          "country": "DR Congo",
+          "text": "Thank you, Madame President. The Democratic Republic of the Congo wishes to thank you for having convened this meeting. Meeting dedicated to the humanitarian situation in the Gaza Strip. My delegation wishes to thank the …",
+          "t": "33:05",
+          "pageUrl": "https://transcripts.un.org/en/sc/10177?t=33:05"
+        },
+        {
+          "date": "2026-11-09",
+          "country": "DR Congo",
+          "text": "Madam Minister for Foreign Affairs of Latvia, the Democratic Republic of the Congo applauds your presidency of the Security Council, and we wish you a very warm welcome to this Security Council meeting, which we are pleased to witness you …",
+          "t": "108:23",
+          "pageUrl": "https://transcripts.un.org/en/sc/10267?t=1:48:23"
+        },
+        {
+          "date": "2026-10-12",
+          "country": "DR Congo",
+          "text": "Madam President, it is an honour for me to deliver this statement on behalf of the A3: Liberia, Somalia, and my own country, the Democratic Republic of the Congo. We'd like to thank the Special Representative of the Secretary-General, Mr. …",
+          "t": "63:12",
+          "pageUrl": "https://transcripts.un.org/en/sc/10238?t=1:03:12"
+        },
+        {
+          "date": "2026-07-27",
+          "country": "DR Congo",
+          "text": "Distinguished members of the Council, the Democratic Republic of the Congo thanks Ms. Kayoko Goto, Director for Europe and Central Asia Departments of Political and Peacebuilding Affairs and Peace Operations. We also thank Mr Indrika …",
+          "t": "89:53",
+          "pageUrl": "https://transcripts.un.org/en/sc/10202?t=1:29:53"
+        },
+        {
+          "date": "2026-07-23",
+          "country": "Panama",
+          "text": "Thank you, Mr. President. We'd like to thank the Democratic Republic of the Congo and the Islamic Republic of Iran for convening this open debate at a time at which the international order is facing major challenges. We are also grateful …",
+          "t": "98:14",
+          "pageUrl": "https://transcripts.un.org/en/sc/10201?t=1:38:14"
+        },
+        {
+          "date": "2026-07-22",
+          "country": "Bahrain",
+          "text": "… Excellencies, at the outset, I am pleased to welcome Her Excellency Ms. Thérèse Kayakomba Wagner, Minister of Foreign Affairs, International Cooperation, and Francophonie in the friendly Democratic Republic of the Congo, and we thank her …",
+          "t": "118:56",
+          "pageUrl": "https://transcripts.un.org/en/asset/k1s/k1sa86m4dn?t=1:58:56"
+        },
+        {
+          "date": "2026-11-19",
+          "country": "DR Congo",
+          "text": "Madam President, the Democratic Republic of the Congo would like to congratulate Latvia and welcomes the presentation of the activity reports of the three committees under its chairmanship. My delegation underscores the complementary nature …",
+          "t": "85:14",
+          "pageUrl": "https://transcripts.un.org/en/sc/10276?t=1:25:14"
+        },
+        {
+          "date": "2026-09-03",
+          "country": "Somalia",
+          "text": "Thank you, Mr. President. I have the honor to deliver this statement on behalf of the A3, namely the Democratic Republic of the Congo, Liberia, and my own country, Somalia. On behalf of the group, allow me, Mr. President, to congratulate …",
+          "t": "35:05",
+          "pageUrl": "https://transcripts.un.org/en/sc/10217?t=35:05"
+        },
+        {
+          "date": "2026-08-26",
+          "country": "DR Congo",
+          "text": "Madam President, the Democratic Republic of the Congo would like to thank the Special Coordinator, Mr. Alagbarov, the High Representative Mr. Mladenov, and the Executive Director, Ms. Rayburn. We thank them for their briefings. Madam …",
+          "t": "116:38",
+          "pageUrl": "https://transcripts.un.org/en/sc/10214?t=1:56:38"
+        },
+        {
+          "date": "2026-08-25",
+          "country": "DR Congo",
+          "text": "Mr. President, Mr. Secretary-General, Excellencies, distinguished members of the Council, the Democratic Republic of the Congo would like to thank Denmark for convening this open debate devoted to an issue that lies at the heart of …",
+          "t": "52:03",
+          "pageUrl": "https://transcripts.un.org/en/sc/10213?t=52:03"
+        },
+        {
+          "date": "2026-08-19",
+          "country": "Liberia",
+          "text": "Thank you. Thank you, Madam President. I have the honor to deliver this statement on behalf of the 10 elected members of the Security Council. Bahrain, Colombia, the Democratic Republic of the Congo, Denmark, Greece, Latvia, Liberia, …",
+          "t": "16:40",
+          "pageUrl": "https://transcripts.un.org/en/sc/10210?t=16:40"
+        },
+        {
+          "date": "2026-07-22",
+          "country": "Kazakhstan",
+          "text": "Mr. President, we warmly welcome the participation of the Minister for Foreign Affairs of the Democratic Republic of the Congo in today's debate and thank the Democratic Republic of the Congo for convening this timely high-level debate. We …",
+          "t": "173:48",
+          "pageUrl": "https://transcripts.un.org/en/asset/k1s/k1sa86m4dn?t=2:53:48"
+        },
+        {
+          "date": "2026-07-08",
+          "country": "Denmark",
+          "text": "President, Denmark commends the Democratic Republic of the Congo for convening this crucial debate. Prime Minister Tshilika, thank you for your presence here today and for both your country's and your personal commitment to this agenda. Let …",
+          "t": "87:18",
+          "pageUrl": "https://transcripts.un.org/en/sc/10190?t=1:27:18"
+        },
+        {
+          "date": "2026-06-09",
+          "country": "WHO",
+          "text": "… much, Rolando, and good morning, everyone. While we have been briefing you about Ebola outbreak in Democratic Republic of the Congo and the response led by ministry of health, national health authorities, with support of WHO and other …",
+          "t": "0:49",
+          "pageUrl": "https://transcripts.un.org/en/briefing/geneva/2026-06-09?t=0:49"
         }
       ]
     },
@@ -3773,16 +4433,16 @@
       "volume": 5,
       "level": "elevated",
       "trend": [
-        0,
         2,
         0,
         0,
         0,
+        0,
         1,
         0,
         0,
-        1,
-        3,
+        4,
+        0,
         1,
         0
       ],
@@ -4234,296 +4894,6 @@
       ]
     },
     {
-      "id": "cod",
-      "name": "DR Congo",
-      "lon": 23,
-      "lat": -3,
-      "volume": 4,
-      "level": "elevated",
-      "trend": [
-        0,
-        0,
-        0,
-        0,
-        2,
-        0,
-        0,
-        0,
-        2,
-        0,
-        2,
-        0
-      ],
-      "top": "… remaining colleagues and other affiliated people. Turning to The Democratic Republic of the Congo, our colleagues at OCHA tell us that dozens of civilians were killed overnight in Beni territory in North Kivu. According to local sources, at …",
-      "briefings": [
-        {
-          "date": "2026-11-06",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "… remaining colleagues and other affiliated people. Turning to The Democratic Republic of the Congo, our colleagues at OCHA tell us that dozens of civilians were killed overnight in Beni territory in North Kivu. According to local sources, at …",
-          "t": "33:04",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-11-06?t=33:04"
-        },
-        {
-          "date": "2026-08-07",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "… complications. Ebola infection during pregnancy remains associated with almost universal fetal loss. OCHA stresses that restoring community confidence is key. Together with the Ministry of Public Health, the World Health Organization, and …",
-          "t": "2:20",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-08-07?t=2:20"
-        },
-        {
-          "date": "2026-07-20",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "And on that note, our OCHA colleagues tell us that they're concerned about the spread of Ebola in displacement sites in the eastern part of the DRC. Confirmed Ebola cases have been reported in at least 16 of these sites across Ituri. These …",
-          "t": "47:19",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-20?t=47:19"
-        },
-        {
-          "date": "2026-07-21",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "… Representative for the UN Peacekeeping Mission in the Democratic Republic of the Congo and the Ad Interim Resident Coordinator in the DRC. He will also serve as Humanitarian Coordinator— triple-hatted, as we call them. Mr. Mama takes up his …",
-          "t": "40:52",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-21?t=40:52"
-        },
-        {
-          "date": "2026-08-07",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "… of losing another generation of its children. From the Democratic Republic of the Congo, our colleagues at the Office for the Coordination of Humanitarian Affairs tell us that children and women continue to bear a disproportionate share of …",
-          "t": "1:10",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-08-07?t=1:10"
-        },
-        {
-          "date": "2026-07-29",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "… Democratic Republic of the Congo to update us on the Ebola response on the ground. Concerning our Ebola response, Our humanitarian colleagues note that Julian Harniss is calling on the international community to ramp up support in response …",
-          "t": "0:26",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-29?t=0:26"
-        },
-        {
-          "date": "2026-07-28",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "… us virtually from Bunia in the Democratic Republic of the Congo, to update us on the Ebola response on the ground. The Secretary-General is currently in Cyprus. His visit comes as part of his Good Offices Mission and to show his strong …",
-          "t": "0:33",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-28?t=0:33"
-        },
-        {
-          "date": "2026-07-29",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "… joined virtually by our guests, Julian Harnes, who is the UN senior Ebola coordinator, and Carl Skau, acting executive director of the UN World Food Program. They will both be connecting from Bunia in the Democratic Republic of the Congo to …",
-          "t": "0:06",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-29?t=0:06"
-        }
-      ],
-      "leadership": [],
-      "sc": [],
-      "onOcha": [
-        {
-          "date": "2026-10-09",
-          "country": "UNIS Geneva",
-          "text": "… to ask Mrs. Holt to be very, very brief so that we can free James and have our colleague who also needs to leave from OCHA on the DRC. Please, Mrs. Holt. And sorry again for all these technical problems.",
-          "t": "15:07",
-          "pageUrl": "https://transcripts.un.org/en/briefing/geneva/2026-10-09?t=15:07"
-        },
-        {
-          "date": "2026-09-01",
-          "country": "UNICEF",
-          "text": "… in DRC. The second track is on humanitarian diplomacy, where UNICEF continues to work with IOM, UNHCR, WFP and OCHA under the ERC's leadership to advance principled access and protection focused humanitarian diplomacy, particularly in …",
-          "t": "24:15",
-          "pageUrl": "https://transcripts.un.org/en/asset/k1i/k1ilcz19km?t=24:15"
-        },
-        {
-          "date": "2026-08-21",
-          "country": "Journalist",
-          "text": "… morning. Thank you very much for this briefing. I had a question about the, well, the US had announced funding through OCHA's pooled funds that would include response assistance in the DRC. But I'm just wondering if now that the outbreak …",
-          "t": "33:04",
-          "pageUrl": "https://transcripts.un.org/en/briefing/geneva/2026-08-21?t=33:04"
-        },
-        {
-          "date": "2026-07-13",
-          "country": "Somalia",
-          "text": "… the A3, namely the Democratic Republic of the Congo, Liberia, and my own country, Somalia. We thank ASG Khayyari and OCHA Acting ASG Ratwathe for their comprehensive briefing. We also welcome the participation of the Permanent …",
-          "t": "43:49",
-          "pageUrl": "https://transcripts.un.org/en/sc/10193?t=43:49"
-        },
-        {
-          "date": "2026-06-22",
-          "country": "Somalia",
-          "text": "… the Democratic Republic of the Congo, Libya, and my own country, Somalia. We thank Deputy Special Envoy Cordone and OCHA's ASG ad interim Ratwate for their briefings. We welcome the participation of the Permanent Representative of Syria in …",
-          "t": "58:47",
-          "pageUrl": "https://transcripts.un.org/en/sc/10178?t=58:47"
-        },
-        {
-          "date": "2026-09-01",
-          "country": "UN",
-          "text": "… $2.9 billion that is needed. Staying on the continent, turning to the Democratic Republic of the Congo, Tom Fletcher, Emergency Relief Coordinator, stressed today that we cannot respond incrementally to the Ebola epidemic, which is now …",
-          "t": "1:17",
-          "pageUrl": "https://transcripts.un.org/en/asset/k14/k149sexlei?t=1:17"
-        },
-        {
-          "date": "2026-06-16",
-          "country": "EU",
-          "text": "… in crisis with severe access constraints, such as Palestine, Sudan, or DRC, to name a few, under the leadership of the Emergency Relief Coordinator and in cooperation with other UN agencies. We regret that UNICEF received only 31% of its …",
-          "t": "136:59",
-          "pageUrl": "https://transcripts.un.org/en/asset/k1h/k1hxbtx2ow?t=2:16:59"
-        },
-        {
-          "date": "2026-11-23",
-          "country": "DR Congo",
-          "text": "Mr. President, the DRC welcomes and thanks Latvia for the stewardship of the Council's proceedings this month of November, and we welcome your presence during this high-level debate. We thank Madame Rosemary DiCarlo, Under-Secretary-General …",
-          "t": "84:02",
-          "pageUrl": "https://transcripts.un.org/en/sc/10277?t=1:24:02"
-        },
-        {
-          "date": "2026-08-24",
-          "country": "DR Congo",
-          "text": "Mr. President, the Democratic Republic of the Congo would like to thank Denmark for having convened this meeting and would like to wish a warm welcome to the Security Council, to His Excellency Mr. Lars Loker Rasmussen, Minister for Foreign …",
-          "t": "93:28",
-          "pageUrl": "https://transcripts.un.org/en/sc/10212?t=1:33:28"
-        },
-        {
-          "date": "2026-06-18",
-          "country": "DR Congo",
-          "text": "Thank you, Madame President. The Democratic Republic of the Congo wishes to thank you for having convened this meeting. Meeting dedicated to the humanitarian situation in the Gaza Strip. My delegation wishes to thank the …",
-          "t": "33:05",
-          "pageUrl": "https://transcripts.un.org/en/sc/10177?t=33:05"
-        },
-        {
-          "date": "2026-11-09",
-          "country": "DR Congo",
-          "text": "Madam Minister for Foreign Affairs of Latvia, the Democratic Republic of the Congo applauds your presidency of the Security Council, and we wish you a very warm welcome to this Security Council meeting, which we are pleased to witness you …",
-          "t": "108:23",
-          "pageUrl": "https://transcripts.un.org/en/sc/10267?t=1:48:23"
-        },
-        {
-          "date": "2026-10-12",
-          "country": "DR Congo",
-          "text": "Madam President, it is an honour for me to deliver this statement on behalf of the A3: Liberia, Somalia, and my own country, the Democratic Republic of the Congo. We'd like to thank the Special Representative of the Secretary-General, Mr. …",
-          "t": "63:12",
-          "pageUrl": "https://transcripts.un.org/en/sc/10238?t=1:03:12"
-        },
-        {
-          "date": "2026-08-07",
-          "country": "China",
-          "text": "Chair, I thank Somalia, DRC and Liberia for jointly organizing this AREA Formula meeting. I thank Deputy Secretary-General Amina, Deputy Executive Director Suleiman and Executive Director Banda for their briefings. Amid continued armed …",
-          "t": "65:04",
-          "pageUrl": "https://transcripts.un.org/en/asset/k1w/k1weks0au8?t=1:05:04"
-        },
-        {
-          "date": "2026-07-27",
-          "country": "DR Congo",
-          "text": "Distinguished members of the Council, the Democratic Republic of the Congo thanks Ms. Kayoko Goto, Director for Europe and Central Asia Departments of Political and Peacebuilding Affairs and Peace Operations. We also thank Mr Indrika …",
-          "t": "89:53",
-          "pageUrl": "https://transcripts.un.org/en/sc/10202?t=1:29:53"
-        },
-        {
-          "date": "2026-07-23",
-          "country": "Panama",
-          "text": "Thank you, Mr. President. We'd like to thank the Democratic Republic of the Congo and the Islamic Republic of Iran for convening this open debate at a time at which the international order is facing major challenges. We are also grateful …",
-          "t": "98:14",
-          "pageUrl": "https://transcripts.un.org/en/sc/10201?t=1:38:14"
-        },
-        {
-          "date": "2026-07-22",
-          "country": "Bahrain",
-          "text": "… Excellencies, at the outset, I am pleased to welcome Her Excellency Ms. Thérèse Kayakomba Wagner, Minister of Foreign Affairs, International Cooperation, and Francophonie in the friendly Democratic Republic of the Congo, and we thank her …",
-          "t": "118:56",
-          "pageUrl": "https://transcripts.un.org/en/asset/k1s/k1sa86m4dn?t=1:58:56"
-        },
-        {
-          "date": "2026-11-19",
-          "country": "DR Congo",
-          "text": "Madam President, the Democratic Republic of the Congo would like to congratulate Latvia and welcomes the presentation of the activity reports of the three committees under its chairmanship. My delegation underscores the complementary nature …",
-          "t": "85:14",
-          "pageUrl": "https://transcripts.un.org/en/sc/10276?t=1:25:14"
-        },
-        {
-          "date": "2026-09-03",
-          "country": "Somalia",
-          "text": "Thank you, Mr. President. I have the honor to deliver this statement on behalf of the A3, namely the Democratic Republic of the Congo, Liberia, and my own country, Somalia. On behalf of the group, allow me, Mr. President, to congratulate …",
-          "t": "35:05",
-          "pageUrl": "https://transcripts.un.org/en/sc/10217?t=35:05"
-        },
-        {
-          "date": "2026-08-26",
-          "country": "DR Congo",
-          "text": "Madam President, the Democratic Republic of the Congo would like to thank the Special Coordinator, Mr. Alagbarov, the High Representative Mr. Mladenov, and the Executive Director, Ms. Rayburn. We thank them for their briefings. Madam …",
-          "t": "116:38",
-          "pageUrl": "https://transcripts.un.org/en/sc/10214?t=1:56:38"
-        },
-        {
-          "date": "2026-08-25",
-          "country": "DR Congo",
-          "text": "Mr. President, Mr. Secretary-General, Excellencies, distinguished members of the Council, the Democratic Republic of the Congo would like to thank Denmark for convening this open debate devoted to an issue that lies at the heart of …",
-          "t": "52:03",
-          "pageUrl": "https://transcripts.un.org/en/sc/10213?t=52:03"
-        },
-        {
-          "date": "2026-08-19",
-          "country": "Liberia",
-          "text": "Thank you. Thank you, Madam President. I have the honor to deliver this statement on behalf of the 10 elected members of the Security Council. Bahrain, Colombia, the Democratic Republic of the Congo, Denmark, Greece, Latvia, Liberia, …",
-          "t": "16:40",
-          "pageUrl": "https://transcripts.un.org/en/sc/10210?t=16:40"
-        },
-        {
-          "date": "2026-08-07",
-          "country": "Russia",
-          "text": "Chair, we welcome the initiative of Somalia to convene a meeting of the African Union. this informal discussion and we're also to the delegation of DRC and Liberia who co-sponsored it. We're grateful for the views shared by the DSG Amina …",
-          "t": "53:35",
-          "pageUrl": "https://transcripts.un.org/en/asset/k1w/k1weks0au8?t=53:35"
-        },
-        {
-          "date": "2026-08-05",
-          "country": "China",
-          "text": "President, I congratulate Denmark on assuming the presidency of the Security Council this month. The Chinese delegation assures you and your team of its full cooperation. I also take this opportunity to commend the DRC for its work during …",
-          "t": "70:31",
-          "pageUrl": "https://transcripts.un.org/en/sc/10205?t=1:10:31"
-        },
-        {
-          "date": "2026-07-22",
-          "country": "Kazakhstan",
-          "text": "Mr. President, we warmly welcome the participation of the Minister for Foreign Affairs of the Democratic Republic of the Congo in today's debate and thank the Democratic Republic of the Congo for convening this timely high-level debate. We …",
-          "t": "173:48",
-          "pageUrl": "https://transcripts.un.org/en/asset/k1s/k1sa86m4dn?t=2:53:48"
-        },
-        {
-          "date": "2026-07-08",
-          "country": "Denmark",
-          "text": "President, Denmark commends the Democratic Republic of the Congo for convening this crucial debate. Prime Minister Tshilika, thank you for your presence here today and for both your country's and your personal commitment to this agenda. Let …",
-          "t": "87:18",
-          "pageUrl": "https://transcripts.un.org/en/sc/10190?t=1:27:18"
-        },
-        {
-          "date": "2026-06-09",
-          "country": "WHO",
-          "text": "… much, Rolando, and good morning, everyone. While we have been briefing you about Ebola outbreak in Democratic Republic of the Congo and the response led by ministry of health, national health authorities, with support of WHO and other …",
-          "t": "0:49",
-          "pageUrl": "https://transcripts.un.org/en/briefing/geneva/2026-06-09?t=0:49"
-        },
-        {
-          "date": "2026-06-09",
-          "country": "UNICEF",
-          "text": "Thank you. I'm pleased to speak on behalf of UNICEF's Director of Health Emergencies, who unfortunately couldn't be here as he is responding to the Ebola outbreak in the DRC at this time. Pandemic preparedness is ultimately tested where the …",
-          "t": "70:25",
-          "pageUrl": "https://transcripts.un.org/en/asset/k1n/k1n1n7ztig?t=1:10:25"
-        }
-      ]
-    },
-    {
       "id": "col",
       "name": "Colombia",
       "lon": -74.3,
@@ -4533,16 +4903,16 @@
       "trend": [
         0,
         0,
-        0,
         1,
+        0,
         0,
         0,
         0,
         3,
         0,
         0,
-        0,
-        3
+        3,
+        0
       ],
       "top": "… an atrocious humanitarian situation in most parts of the country. An assessment in Blue Nile State conducted by OCHA and its partners identified more than 6,700 newly displaced families. These families are in urgent need of water, food, …",
       "briefings": [
@@ -4896,224 +5266,6 @@
       ]
     },
     {
-      "id": "cog",
-      "name": "Republic of the Congo",
-      "lon": 15.8,
-      "lat": -1,
-      "volume": 3,
-      "level": "elevated",
-      "trend": [
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0,
-        2,
-        0,
-        1,
-        0
-      ],
-      "top": "… remaining colleagues and other affiliated people. Turning to The Democratic Republic of the Congo, our colleagues at OCHA tell us that dozens of civilians were killed overnight in Beni territory in North Kivu. According to local sources, at …",
-      "briefings": [
-        {
-          "date": "2026-11-06",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "… remaining colleagues and other affiliated people. Turning to The Democratic Republic of the Congo, our colleagues at OCHA tell us that dozens of civilians were killed overnight in Beni territory in North Kivu. According to local sources, at …",
-          "t": "33:04",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-11-06?t=33:04"
-        },
-        {
-          "date": "2026-08-07",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "… complications. Ebola infection during pregnancy remains associated with almost universal fetal loss. OCHA stresses that restoring community confidence is key. Together with the Ministry of Public Health, the World Health Organization, and …",
-          "t": "2:20",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-08-07?t=2:20"
-        },
-        {
-          "date": "2026-07-21",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "… Representative for the UN Peacekeeping Mission in the Democratic Republic of the Congo and the Ad Interim Resident Coordinator in the DRC. He will also serve as Humanitarian Coordinator— triple-hatted, as we call them. Mr. Mama takes up his …",
-          "t": "40:52",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-21?t=40:52"
-        },
-        {
-          "date": "2026-08-07",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "… of losing another generation of its children. From the Democratic Republic of the Congo, our colleagues at the Office for the Coordination of Humanitarian Affairs tell us that children and women continue to bear a disproportionate share of …",
-          "t": "1:10",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-08-07?t=1:10"
-        },
-        {
-          "date": "2026-07-29",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "… Democratic Republic of the Congo to update us on the Ebola response on the ground. Concerning our Ebola response, Our humanitarian colleagues note that Julian Harniss is calling on the international community to ramp up support in response …",
-          "t": "0:26",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-29?t=0:26"
-        },
-        {
-          "date": "2026-07-28",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "… us virtually from Bunia in the Democratic Republic of the Congo, to update us on the Ebola response on the ground. The Secretary-General is currently in Cyprus. His visit comes as part of his Good Offices Mission and to show his strong …",
-          "t": "0:33",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-28?t=0:33"
-        },
-        {
-          "date": "2026-07-29",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "… joined virtually by our guests, Julian Harnes, who is the UN senior Ebola coordinator, and Carl Skau, acting executive director of the UN World Food Program. They will both be connecting from Bunia in the Democratic Republic of the Congo to …",
-          "t": "0:06",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-29?t=0:06"
-        }
-      ],
-      "leadership": [],
-      "sc": [],
-      "onOcha": [
-        {
-          "date": "2026-07-13",
-          "country": "Somalia",
-          "text": "… the A3, namely the Democratic Republic of the Congo, Liberia, and my own country, Somalia. We thank ASG Khayyari and OCHA Acting ASG Ratwathe for their comprehensive briefing. We also welcome the participation of the Permanent …",
-          "t": "43:49",
-          "pageUrl": "https://transcripts.un.org/en/sc/10193?t=43:49"
-        },
-        {
-          "date": "2026-06-22",
-          "country": "Somalia",
-          "text": "… the Democratic Republic of the Congo, Libya, and my own country, Somalia. We thank Deputy Special Envoy Cordone and OCHA's ASG ad interim Ratwate for their briefings. We welcome the participation of the Permanent Representative of Syria in …",
-          "t": "58:47",
-          "pageUrl": "https://transcripts.un.org/en/sc/10178?t=58:47"
-        },
-        {
-          "date": "2026-09-01",
-          "country": "UN",
-          "text": "… $2.9 billion that is needed. Staying on the continent, turning to the Democratic Republic of the Congo, Tom Fletcher, Emergency Relief Coordinator, stressed today that we cannot respond incrementally to the Ebola epidemic, which is now …",
-          "t": "1:17",
-          "pageUrl": "https://transcripts.un.org/en/asset/k14/k149sexlei?t=1:17"
-        },
-        {
-          "date": "2026-08-24",
-          "country": "DR Congo",
-          "text": "Mr. President, the Democratic Republic of the Congo would like to thank Denmark for having convened this meeting and would like to wish a warm welcome to the Security Council, to His Excellency Mr. Lars Loker Rasmussen, Minister for Foreign …",
-          "t": "93:28",
-          "pageUrl": "https://transcripts.un.org/en/sc/10212?t=1:33:28"
-        },
-        {
-          "date": "2026-06-18",
-          "country": "DR Congo",
-          "text": "Thank you, Madame President. The Democratic Republic of the Congo wishes to thank you for having convened this meeting. Meeting dedicated to the humanitarian situation in the Gaza Strip. My delegation wishes to thank the …",
-          "t": "33:05",
-          "pageUrl": "https://transcripts.un.org/en/sc/10177?t=33:05"
-        },
-        {
-          "date": "2026-11-09",
-          "country": "DR Congo",
-          "text": "Madam Minister for Foreign Affairs of Latvia, the Democratic Republic of the Congo applauds your presidency of the Security Council, and we wish you a very warm welcome to this Security Council meeting, which we are pleased to witness you …",
-          "t": "108:23",
-          "pageUrl": "https://transcripts.un.org/en/sc/10267?t=1:48:23"
-        },
-        {
-          "date": "2026-10-12",
-          "country": "DR Congo",
-          "text": "Madam President, it is an honour for me to deliver this statement on behalf of the A3: Liberia, Somalia, and my own country, the Democratic Republic of the Congo. We'd like to thank the Special Representative of the Secretary-General, Mr. …",
-          "t": "63:12",
-          "pageUrl": "https://transcripts.un.org/en/sc/10238?t=1:03:12"
-        },
-        {
-          "date": "2026-07-27",
-          "country": "DR Congo",
-          "text": "Distinguished members of the Council, the Democratic Republic of the Congo thanks Ms. Kayoko Goto, Director for Europe and Central Asia Departments of Political and Peacebuilding Affairs and Peace Operations. We also thank Mr Indrika …",
-          "t": "89:53",
-          "pageUrl": "https://transcripts.un.org/en/sc/10202?t=1:29:53"
-        },
-        {
-          "date": "2026-07-23",
-          "country": "Panama",
-          "text": "Thank you, Mr. President. We'd like to thank the Democratic Republic of the Congo and the Islamic Republic of Iran for convening this open debate at a time at which the international order is facing major challenges. We are also grateful …",
-          "t": "98:14",
-          "pageUrl": "https://transcripts.un.org/en/sc/10201?t=1:38:14"
-        },
-        {
-          "date": "2026-07-22",
-          "country": "Bahrain",
-          "text": "… Excellencies, at the outset, I am pleased to welcome Her Excellency Ms. Thérèse Kayakomba Wagner, Minister of Foreign Affairs, International Cooperation, and Francophonie in the friendly Democratic Republic of the Congo, and we thank her …",
-          "t": "118:56",
-          "pageUrl": "https://transcripts.un.org/en/asset/k1s/k1sa86m4dn?t=1:58:56"
-        },
-        {
-          "date": "2026-11-19",
-          "country": "DR Congo",
-          "text": "Madam President, the Democratic Republic of the Congo would like to congratulate Latvia and welcomes the presentation of the activity reports of the three committees under its chairmanship. My delegation underscores the complementary nature …",
-          "t": "85:14",
-          "pageUrl": "https://transcripts.un.org/en/sc/10276?t=1:25:14"
-        },
-        {
-          "date": "2026-09-03",
-          "country": "Somalia",
-          "text": "Thank you, Mr. President. I have the honor to deliver this statement on behalf of the A3, namely the Democratic Republic of the Congo, Liberia, and my own country, Somalia. On behalf of the group, allow me, Mr. President, to congratulate …",
-          "t": "35:05",
-          "pageUrl": "https://transcripts.un.org/en/sc/10217?t=35:05"
-        },
-        {
-          "date": "2026-08-26",
-          "country": "DR Congo",
-          "text": "Madam President, the Democratic Republic of the Congo would like to thank the Special Coordinator, Mr. Alagbarov, the High Representative Mr. Mladenov, and the Executive Director, Ms. Rayburn. We thank them for their briefings. Madam …",
-          "t": "116:38",
-          "pageUrl": "https://transcripts.un.org/en/sc/10214?t=1:56:38"
-        },
-        {
-          "date": "2026-08-25",
-          "country": "DR Congo",
-          "text": "Mr. President, Mr. Secretary-General, Excellencies, distinguished members of the Council, the Democratic Republic of the Congo would like to thank Denmark for convening this open debate devoted to an issue that lies at the heart of …",
-          "t": "52:03",
-          "pageUrl": "https://transcripts.un.org/en/sc/10213?t=52:03"
-        },
-        {
-          "date": "2026-08-19",
-          "country": "Liberia",
-          "text": "Thank you. Thank you, Madam President. I have the honor to deliver this statement on behalf of the 10 elected members of the Security Council. Bahrain, Colombia, the Democratic Republic of the Congo, Denmark, Greece, Latvia, Liberia, …",
-          "t": "16:40",
-          "pageUrl": "https://transcripts.un.org/en/sc/10210?t=16:40"
-        },
-        {
-          "date": "2026-07-22",
-          "country": "Kazakhstan",
-          "text": "Mr. President, we warmly welcome the participation of the Minister for Foreign Affairs of the Democratic Republic of the Congo in today's debate and thank the Democratic Republic of the Congo for convening this timely high-level debate. We …",
-          "t": "173:48",
-          "pageUrl": "https://transcripts.un.org/en/asset/k1s/k1sa86m4dn?t=2:53:48"
-        },
-        {
-          "date": "2026-07-08",
-          "country": "Denmark",
-          "text": "President, Denmark commends the Democratic Republic of the Congo for convening this crucial debate. Prime Minister Tshilika, thank you for your presence here today and for both your country's and your personal commitment to this agenda. Let …",
-          "t": "87:18",
-          "pageUrl": "https://transcripts.un.org/en/sc/10190?t=1:27:18"
-        },
-        {
-          "date": "2026-06-09",
-          "country": "WHO",
-          "text": "… much, Rolando, and good morning, everyone. While we have been briefing you about Ebola outbreak in Democratic Republic of the Congo and the response led by ministry of health, national health authorities, with support of WHO and other …",
-          "t": "0:49",
-          "pageUrl": "https://transcripts.un.org/en/briefing/geneva/2026-06-09?t=0:49"
-        }
-      ]
-    },
-    {
       "id": "esp",
       "name": "Spain",
       "lon": -3.7,
@@ -5127,8 +5279,8 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         3,
         0,
         0,
@@ -5215,11 +5367,11 @@
         0,
         0,
         0,
-        1,
-        7,
         2,
-        0,
+        6,
+        2,
         1,
+        0,
         0,
         0,
         2,
@@ -5412,8 +5564,8 @@
         0,
         0,
         0,
-        0,
         3,
+        0,
         0
       ],
       "top": "… of Dnipro and Zaporizhzhia recorded the most casualties, and the UN and our humanitarian partners there are providing emergency repair materials, essential supplies, and psychosocial support to people impacted by the latest attacks. Attacks …",
@@ -5475,8 +5627,8 @@
         1,
         0,
         0,
-        1,
-        2,
+        3,
+        0,
         0
       ],
       "top": "… lead our delegation today. Allow me to introduce the member of our delegation present here in Geneva. Mr. Sergiu Rusu, Deputy Prosecutor General of the Republic of Moldova. Corina Zamfirov, Head of the Legal Department, National …",
@@ -5669,15 +5821,15 @@
       "trend": [
         0,
         0,
-        1,
-        4,
-        2,
-        0,
-        1,
-        1,
-        0,
+        5,
         0,
         2,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
         0
       ],
       "top": "… human beings, with water trucking providing up to 2,500 cubic meters of water every day for about 150,000 people. OCHA is calling for additional funding to scale up critical assistance. The 2026 Humanitarian Needs and Response Plan, which …",
@@ -5812,8 +5964,8 @@
         0,
         1,
         5,
-        1,
         3,
+        1,
         1,
         2,
         4,
@@ -6043,7 +6195,7 @@
       "volume": 1,
       "level": "standard",
       "trend": [
-        8,
+        6,
         0,
         0,
         0,
@@ -6174,15 +6326,6 @@
           "text": "… were detected transiting from north to south, including one crossing the Blue Line. Following coordination with OCHA and deconfliction through the UNIFIL Liaison Branch, UNIFIL facilitated 7 humanitarian missions to Tair and its …",
           "t": "5:56",
           "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-06-09?t=5:56"
-        },
-        {
-          "date": "2026-06-03",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "… the drought so our partners can prepare and plan and act before it actually impacts. And turning to the broader Sahel, OCHA tells us that 24 million people across the region need humanitarian aid. This year's humanitarian needs and response …",
-          "t": "8:35",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-06-03?t=8:35"
         },
         {
           "date": "2026-09-11",
@@ -6574,8 +6717,8 @@
         0,
         1,
         0,
-        0,
         1,
+        0,
         0,
         0,
         1,
@@ -6745,6 +6888,215 @@
       ]
     },
     {
+      "id": "nga",
+      "name": "Nigeria",
+      "lon": 8.7,
+      "lat": 9.1,
+      "volume": 1,
+      "level": "standard",
+      "trend": [
+        2,
+        2,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "top": "… We're also supporting efforts to rapidly assess the scale of the disaster. The resident coordinator's office and OCHA's regional office are helping secure satellite imagery and analysis over the area that was impacted by these floods. Our …",
+      "briefings": [
+        {
+          "date": "2026-08-26",
+          "speaker": "Spokesperson (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson",
+          "text": "… We're also supporting efforts to rapidly assess the scale of the disaster. The resident coordinator's office and OCHA's regional office are helping secure satellite imagery and analysis over the area that was impacted by these floods. Our …",
+          "t": "39:12",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-08-26?t=39:12"
+        },
+        {
+          "date": "2026-11-30",
+          "speaker": "Spokesperson (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson",
+          "text": "… Happy Monday. I hope everybody had a nice Thanksgiving. Today, my guest will be Anjali Ashwarkar, the Deputy Executive Director of UNAIDS. She will be here shortly to brief you on the developments in the global HIV response, as well as the …",
+          "t": "0:09",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-11-30/2?t=0:09"
+        }
+      ],
+      "leadership": [],
+      "sc": [],
+      "onOcha": [
+        {
+          "date": "2026-09-14",
+          "country": "UN",
+          "text": "… for developing countries, stronger multilateral development banks, expanded concessional financing, and effective debt relief. Our institutional structures must reflect the realities of today, he said, stressing that a more representative …",
+          "t": "21:51",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-09-14?t=21:51"
+        },
+        {
+          "date": "2026-10-15",
+          "country": "Nigeria",
+          "text": "Thank you, Mr. Chair. Nigeria aligns itself with the statements delivered on behalf of the Group of 77 and China, as well as the statement delivered on behalf of the African Group. In our national capacity, we reaffirm our strong support …",
+          "t": "163:24",
+          "pageUrl": "https://transcripts.un.org/en/ga/c2/81/16?t=2:43:24"
+        },
+        {
+          "date": "2026-09-22",
+          "country": "NIMC",
+          "text": "Good morning, everyone. Your excellency, the Vice President of the Federal Republic of Nigeria, Senator Kashim Shatima, GCON, ably represented by the Deputy Chief of Staff, my DG, Engineer Abisoya Kuka Odusote, CEO, Nigeria in Diaspora, …",
+          "t": "66:13",
+          "pageUrl": "https://transcripts.un.org/en/asset/k17/k17bmbqo9p?t=1:06:13"
+        },
+        {
+          "date": "2026-09-21",
+          "country": "Chair",
+          "text": "… Fraud Summit. It has been organized by the United Nations Office on Drugs and Crime, together with the governments of Nigeria, Singapore, Thailand, United Kingdom, and Vietnam, as well as Interpol. Organized fraud is a significant and …",
+          "t": "14:34",
+          "pageUrl": "https://transcripts.un.org/en/asset/k1d/k1dfyb4yca?t=14:34"
+        },
+        {
+          "date": "2026-09-14",
+          "country": "UN",
+          "text": "development's report on the launch of the latest edition of the sending money home report and its key findings. And a reminder that the Secretary General will give a press conference ahead of this year's General Assembly session, and that …",
+          "t": "21:10",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-09-14?t=21:10"
+        },
+        {
+          "date": "2026-06-16",
+          "country": "IAA",
+          "text": "… distinguished delegates, Chair Todorov Valentin, allow me first to congratulate you on your election as the chair of the committee. I also extend our congratulations to Ms. Melita Župič of Slovenia and Mr. Akin Babatunde Rabayo of Nigeria …",
+          "t": "11:21",
+          "pageUrl": "https://transcripts.un.org/en/asset/k1x/k1xucghx4p?t=11:21"
+        },
+        {
+          "date": "2026-06-09",
+          "country": "Mozambique",
+          "text": "Thank you, Mr. President. Mr. President, distinguished members of the Executive Board, I have the honor to deliver this statement on behalf of the African members of this board, namely Chad, Côte d'Ivoire, Madagascar, Mozambique, Nigeria, …",
+          "t": "36:19",
+          "pageUrl": "https://transcripts.un.org/en/asset/k1e/k1eqrb7ena?t=36:19"
+        }
+      ]
+    },
+    {
+      "id": "cyp",
+      "name": "Cyprus",
+      "lon": 33.4,
+      "lat": 35.1,
+      "volume": 1,
+      "level": "standard",
+      "trend": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "top": "… of Chakra and Barachit in Nabatieh Governorate. He was joined by the UNICEF Representative, Marco Luigi Corsi, and OCHA's Head of Office, Kristin Knudsen. The two communities in **** Jbeil district lie outside the Israeli military zone and …",
+      "briefings": [
+        {
+          "date": "2026-07-28",
+          "speaker": "Spokesperson (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson",
+          "text": "… of Chakra and Barachit in Nabatieh Governorate. He was joined by the UNICEF Representative, Marco Luigi Corsi, and OCHA's Head of Office, Kristin Knudsen. The two communities in **** Jbeil district lie outside the Israeli military zone and …",
+          "t": "9:03",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-28?t=9:03"
+        },
+        {
+          "date": "2026-07-27",
+          "speaker": "Spokesperson (UN Secretariat)",
+          "speakerAffiliation": "UN Secretariat",
+          "speakerFunction": "Spokesperson",
+          "text": "… to New York on Wednesday. Earlier today, before departing for Cyprus, the Secretary-General met in Amman with Jordan's Deputy Prime Minister and Minister of Foreign Affairs and Expatriates, Ayman Safadi. They discussed regional …",
+          "t": "0:30",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-27?t=0:30"
+        },
+        {
+          "date": "2026-07-28",
+          "speaker": "Spokesperson (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson",
+          "text": "… us virtually from Bunia in the Democratic Republic of the Congo, to update us on the Ebola response on the ground. The Secretary-General is currently in Cyprus. His visit comes as part of his Good Offices Mission and to show his strong …",
+          "t": "0:33",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-28?t=0:33"
+        },
+        {
+          "date": "2026-07-27",
+          "speaker": "Spokesperson (UN Secretariat)",
+          "speakerAffiliation": "UN Secretariat",
+          "speakerFunction": "Spokesperson",
+          "text": "All right. Good afternoon, everyone. The Secretary-General is currently on his way to Cyprus, where he will meet with the Greek Cypriot and Turkish Cypriot leaders, as well as other stakeholders. He will discuss efforts to advance the peace …",
+          "t": "0:05",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-27?t=0:05"
+        },
+        {
+          "date": "2026-11-30",
+          "speaker": "Spokesperson (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson",
+          "text": "… Happy Monday. I hope everybody had a nice Thanksgiving. Today, my guest will be Anjali Ashwarkar, the Deputy Executive Director of UNAIDS. She will be here shortly to brief you on the developments in the global HIV response, as well as the …",
+          "t": "0:09",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-11-30/2?t=0:09"
+        },
+        {
+          "date": "2026-07-28",
+          "speaker": "Spokesperson (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson",
+          "text": "… Tomorrow, my guests will be Julian Harness, who is the UN Senior Ebola Coordinator, and Carl Schou, Acting Executive Director of the UN World Food Program. They will both be joining us virtually from Bunia in the Democratic Republic of the …",
+          "t": "0:12",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-28?t=0:12"
+        },
+        {
+          "date": "2026-07-27",
+          "speaker": "Spokesperson (UN Secretariat)",
+          "speakerAffiliation": "UN Secretariat",
+          "speakerFunction": "Spokesperson",
+          "text": "… He will discuss efforts to advance the peace process and support stability on the island, including through the work of the United Nations peacekeeping force in Cyprus. The Secretary-General is expected to return to New York on Wednesday. …",
+          "t": "0:15",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-27?t=0:15"
+        }
+      ],
+      "leadership": [],
+      "sc": [],
+      "onOcha": [
+        {
+          "date": "2026-07-16",
+          "country": "IOM",
+          "text": "There were already existing coordination structures in the country under the lead of OCHA, and so we quickly— we have been able to quickly respond to the emergency after the earthquake. I think that the coordination has been positive, and …",
+          "t": "61:52",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-16?t=1:01:52"
+        },
+        {
+          "date": "2026-07-16",
+          "country": "IOM",
+          "text": "… IOM wouldn't be the best place, agency to give the answer. The agency that keeps track of humanitarian funding is OCHA. So I would probably ask you to coordinate with our colleagues at OCHA, both at New York level but also here in-country. …",
+          "t": "69:33",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-16?t=1:09:33"
+        },
+        {
+          "date": "2026-07-16",
+          "country": "IOM",
+          "text": "… the immediate needs and will remain critical in helping the community to move forward. Since the onset of the emergency and for 3 weeks, IOM has been working alongside the Venezuelan authorities, the UN partners, and the humanitarian …",
+          "t": "57:04",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-16?t=57:04"
+        }
+      ]
+    },
+    {
       "id": "caf",
       "name": "Central African Republic",
       "lon": 21,
@@ -6884,8 +7236,8 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0,
         0,
         0
@@ -6920,8 +7272,8 @@
       "level": "standard",
       "trend": [
         0,
-        0,
-        3,
+        2,
+        1,
         0,
         0,
         0,
@@ -7399,8 +7751,8 @@
         0,
         0,
         0,
-        0,
-        1
+        1,
+        0
       ],
       "top": "Thank you, Madam Chair. Brazil thanks the Secretary-General for the reports submitted under this agenda item. The information provided on national legislation, jurisdictional frameworks, and the policies and procedures of the United Nations …",
       "briefings": [],
@@ -7424,142 +7776,27 @@
       ]
     },
     {
-      "id": "jpn",
-      "name": "Japan",
-      "lon": 138,
-      "lat": 36.2,
-      "volume": 1,
-      "level": "standard",
-      "trend": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0
-      ],
-      "top": "All right. Hello, everyone. Earlier today in Japan, our High Representative for Disarmament, Izumi Nakamitsu, delivered the Secretary-General's message marking 81 years since the bombing of Hiroshima, saying that we honor the memory of …",
-      "briefings": [
-        {
-          "date": "2026-08-06",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "All right. Hello, everyone. Earlier today in Japan, our High Representative for Disarmament, Izumi Nakamitsu, delivered the Secretary-General's message marking 81 years since the bombing of Hiroshima, saying that we honor the memory of …",
-          "t": "0:07",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-08-06?t=0:07"
-        }
-      ],
-      "leadership": [],
-      "sc": [],
-      "onOcha": [
-        {
-          "date": "2026-11-23",
-          "country": "Japan",
-          "text": "Mr. President, let me first congratulate you, Your Excellency, Ambassador Gospodinov, on your election as a President of the IDB. I assure you of Japan's full support. I also thank the outgoing President, Ambassador Malik, and the Bureau …",
-          "t": "131:08",
-          "pageUrl": "https://transcripts.un.org/en/asset/k1j/k1jjfofyfw?t=2:11:08"
-        },
-        {
-          "date": "2026-06-24",
-          "country": "Japan",
-          "text": "… convening this important annual debate. I also thank the briefers, including SRSG Vanessa Fraser and UNICEF Executive Director Catherine Russell, for their sobering briefings. Japan remains deeply concerned by the record number of grave …",
-          "t": "103:02",
-          "pageUrl": "https://transcripts.un.org/en/sc/10182/2?t=1:43:02"
-        },
-        {
-          "date": "2026-06-17",
-          "country": "Netherlands",
-          "text": "Thank you, Madam Vice President, Madam Executive Director, Excellencies. I deliver this statement on behalf of Australia, Belgium, Canada, Czech Republic, Denmark, Finland, Germany, Iceland, Ireland, Japan, Liechtenstein, Luxembourg, …",
-          "t": "22:54",
-          "pageUrl": "https://transcripts.un.org/en/asset/k1n/k1n5lmbspn?t=22:54"
-        },
-        {
-          "date": "2026-06-11",
-          "country": "Japan",
-          "text": "Japan is honored to take the floor at the 69th session of the Committee on the Peaceful Use of Outer Space. My name is Higuchi Shinichi and I'm Director in Charge of International Affairs of National Space Policy Secretariat at the Cabinet …",
-          "t": "131:20",
-          "pageUrl": "https://transcripts.un.org/en/asset/k17/k17mimt2me?t=2:11:20"
-        }
-      ]
-    },
-    {
-      "id": "mex",
-      "name": "Mexico",
-      "lon": -102.5,
-      "lat": 23.6,
-      "volume": 1,
-      "level": "standard",
-      "trend": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1
-      ],
-      "top": "Thank you very much indeed, Co-Chair, and a very good morning, Excellencies, colleagues. Mexico welcomes the report of the Executive Director and her team on progress made towards establishing a housing knowledge platform, as well as the …",
-      "briefings": [],
-      "leadership": [],
-      "sc": [],
-      "onOcha": [
-        {
-          "date": "2026-11-27",
-          "country": "Mexico",
-          "text": "Thank you very much indeed, Co-Chair, and a very good morning, Excellencies, colleagues. Mexico welcomes the report of the Executive Director and her team on progress made towards establishing a housing knowledge platform, as well as the …",
-          "t": "105:01",
-          "pageUrl": "https://transcripts.un.org/en/asset/k11/k11hnf5jl1?t=1:45:01"
-        },
-        {
-          "date": "2026-06-25",
-          "country": "Dominican Republic",
-          "text": "Thank you. Thank you, Mr. Chairman, distinguished executive directors, distinguished delegates. I state this on behalf of Antigua and Barbuda, Mexico, Peru, and my own country, the Dominican Republic. As we come closer to 2030, with only a …",
-          "t": "24:46",
-          "pageUrl": "https://transcripts.un.org/en/asset/k1x/k1xgn0b9l9?t=24:46"
-        },
-        {
-          "date": "2026-06-17",
-          "country": "Dominican Republic",
-          "text": "Madam President, Executive Director, distinguished delegates, it's my honor to make this statement on behalf of Antigua and Barbuda, Cuba, El Salvador, Guatemala, Mexico, Panama, and my own country, the Dominican Republic. As we approach …",
-          "t": "17:55",
-          "pageUrl": "https://transcripts.un.org/en/asset/k1n/k1n5lmbspn?t=17:55"
-        }
-      ]
-    },
-    {
       "id": "global",
       "name": "Global / not country-specific",
       "lon": null,
       "lat": null,
-      "volume": 64,
+      "volume": 68,
       "level": "elevated",
       "trend": [
-        10,
-        34,
-        59,
-        16,
-        23,
-        38,
-        26,
+        8,
+        50,
+        48,
+        15,
         29,
-        7,
-        12,
+        33,
+        28,
+        21,
+        9,
         20,
-        21
+        19,
+        16
       ],
-      "top": "… for example, by developing triggers for funding to be released in anticipation of forecasted events. So since 2020, OCHA has been turning forecasts into action by identifying triggers to release funding and pre-agreeing the actions. The …",
+      "top": "… humanitarian law are foundational elements of the mandate the states, including those in the room today, have given to OCHA. To do so, we collect information to inform analysis and response planning. The neutrality and reliability of this …",
       "briefings": [
         {
           "date": "2026-10-30",
@@ -7861,6 +8098,15 @@
       ],
       "leadership": [
         {
+          "date": "2026-11-30",
+          "speaker": "USG for Humanitarian Affairs and Emergency Relief Coordinator (OCHA)",
+          "speakerAffiliation": "OCHA",
+          "speakerFunction": "USG for Humanitarian Affairs and Emergency Relief Coordinator",
+          "text": "… humanitarian law are foundational elements of the mandate the states, including those in the room today, have given to OCHA. To do so, we collect information to inform analysis and response planning. The neutrality and reliability of this …",
+          "t": "16:06",
+          "pageUrl": "https://transcripts.un.org/en/sc/10280?t=16:06"
+        },
+        {
           "date": "2026-09-25",
           "speaker": "OCHA",
           "speakerAffiliation": "OCHA",
@@ -7877,6 +8123,15 @@
           "text": "… survivor-centered approach at the heart of the toolkit being launched today really matters. The toolkit aligns with OCHA's gender policy and reinforces a people-centered approach to humanitarian action. It can help us engage with survivors …",
           "t": "73:15",
           "pageUrl": "https://transcripts.un.org/en/asset/k1d/k1d4yh9uje?t=1:13:15"
+        },
+        {
+          "date": "2026-11-30",
+          "speaker": "USG for Humanitarian Affairs and Emergency Relief Coordinator (OCHA)",
+          "speakerAffiliation": "OCHA",
+          "speakerFunction": "USG for Humanitarian Affairs and Emergency Relief Coordinator",
+          "text": "… but, and be in no doubt on this point, none of them can be used as an excuse to block or delay humanitarian aid. Relief, medical care, and the protection of civilians are non-negotiable legal obligations under IHL. They are not bargaining …",
+          "t": "19:43",
+          "pageUrl": "https://transcripts.un.org/en/sc/10280?t=19:43"
         },
         {
           "date": "2026-09-22",
@@ -8691,20 +8946,6 @@
           "pageUrl": "https://transcripts.un.org/en/asset/k1f/k1fgd321d9?t=21:07"
         },
         {
-          "date": "2026-06-03",
-          "country": "Switzerland",
-          "text": "… the measures proposed by Work Package 13 as steps into the right direction, such as the standardized colocation of OCHA and RC offices, for example. However, we are not sure that this is enough. We think more should be undertaken to provide …",
-          "t": "142:21",
-          "pageUrl": "https://transcripts.un.org/en/ecosoc/2026/21?t=2:22:21"
-        },
-        {
-          "date": "2026-06-03",
-          "country": "DCO",
-          "text": "… Director for Development Coordination Office, I get a seat at the table at the Interagency Standing Committee with OCHA to talk about how we can work on these early recovery efforts after disasters, and then I think that greatly facilitates …",
-          "t": "167:21",
-          "pageUrl": "https://transcripts.un.org/en/ecosoc/2026/21?t=2:47:21"
-        },
-        {
           "date": "2026-11-24",
           "country": "SMOM",
           "text": "… center of its humanitarian mission. Its long-standing engagement in healthcare, social assistance, and humanitarian relief has consistently demonstrated that progress must ultimately be measured by its impact on human lives. Artificial …",
@@ -9172,6 +9413,20 @@
           "text": "Muchas gracias, Subsecretario General. I thank the Acting ASG for Humanitarian Affairs and Deputy Emergency Relief Coordinator, and I now give the floor to My name is Rania Dagash Kamara, Assistant Executive Director of Partnerships and …",
           "t": "116:04",
           "pageUrl": "https://transcripts.un.org/en/ecosoc/2026/28?t=1:56:04"
+        },
+        {
+          "date": "2026-11-30",
+          "country": "South Africa",
+          "text": "The High Representative for Disarmament Affairs, Ministers and Deputy Ministers, representatives of international organizations, representatives of civil society, Excellencies, ladies and gentlemen, it is with deep humility and a profound …",
+          "t": "26:05",
+          "pageUrl": "https://transcripts.un.org/en/asset/k17/k17579bohe?t=26:05"
+        },
+        {
+          "date": "2026-11-30",
+          "country": "Board of Peace",
+          "text": "Thank you, Madam President. Members of the Security Council, I thank you for the opportunity to brief the Council and to present the second report of the Board of Peace on the implementation of UN Security Council Resolution 2803. As the …",
+          "t": "29:01",
+          "pageUrl": "https://transcripts.un.org/en/sc/10280?t=29:01"
         },
         {
           "date": "2026-11-02",
@@ -11755,20 +12010,6 @@
           "text": "Thank you very much, Mr. Scow, on behalf of the United Nations Correspondents Association, and congratulations on your assuming The acting executive director of WFP. As you long know, my name is Edith Lederer from the Associated Press. I …",
           "t": "10:01",
           "pageUrl": "https://transcripts.un.org/en/asset/k1f/k1fgd321d9?t=10:01"
-        },
-        {
-          "date": "2026-06-03",
-          "country": "Dominican Republic",
-          "text": "… Excellencies, dear colleagues. May I kindly ask you to your seats. Declaro abierta la vigésima— The 21st meeting of the Economic and Social Council is called to order. I now invite the Council to continue its consideration of Agenda Item 7, …",
-          "t": "0:20",
-          "pageUrl": "https://transcripts.un.org/en/ecosoc/2026/21?t=0:20"
-        },
-        {
-          "date": "2026-06-03",
-          "country": "DCO",
-          "text": "Thank you, Mr. Chair. Most of the questions were directed at Resident Coordinators, but myself, like Ulrika, have been 5 times Resident Coordinator. I have some regional comments, 5 quick points. This thing, the nexus between humanitarian …",
-          "t": "166:58",
-          "pageUrl": "https://transcripts.un.org/en/ecosoc/2026/21?t=2:46:58"
         }
       ]
     }
