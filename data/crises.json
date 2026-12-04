@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T14:15:58.316Z",
+  "generatedAt": "2026-12-04T09:26:10.548Z",
   "dataQuality": "ok",
   "crises": [
     {
@@ -13,13 +13,13 @@
         0,
         4,
         5,
-        4,
-        7,
+        5,
+        6,
         2,
         6,
         2,
-        5,
-        9,
+        7,
+        7,
         3,
         12
       ],
@@ -924,20 +924,20 @@
       "name": "Yemen",
       "lon": 48,
       "lat": 15,
-      "volume": 22,
+      "volume": 20,
       "level": "elevated",
       "trend": [
-        9,
-        2,
-        0,
-        1,
         7,
+        1,
+        0,
+        6,
         2,
-        3,
-        9,
-        5,
         2,
+        4,
+        8,
+        6,
         2,
+        1,
         7
       ],
       "top": "… the Special Envoy for his sobering briefing and his tireless efforts to advance a political path for Yemen. So this is OCHA's sixth briefing to this Council this year on Yemen, and I wish I could report a more positive shift, but the …",
@@ -1539,18 +1539,36 @@
         0,
         2,
         5,
+        11,
+        0,
+        5,
         4,
-        7,
-        2,
-        5,
-        5,
+        3,
         9,
         4,
         1,
-        0
+        3
       ],
       "top": "… of the Oleshkyi arrangement, we monitored it closely and stood ready to assist civilians during the polls. For years, OCHA has called for access to civilians cut off by military operations. and safe passage for those who choose to leave. We …",
       "briefings": [
+        {
+          "date": "2026-12-03",
+          "speaker": "Spokesperson for the SG (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson for the SG",
+          "text": "… the Charter of this Organization and relevant UN resolutions. And from Ukraine – from on the ground, excuse me, our OCHA colleagues tell us that they are complementing the efforts of local first responders, as well as other humanitarian …",
+          "t": "46:40",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-12-03?t=46:40"
+        },
+        {
+          "date": "2026-12-03",
+          "speaker": "Spokesperson for the SG (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson for the SG",
+          "text": "No, it is here in New York. Okay. But our colleagues at OCHA will be delighted to give you more details.",
+          "t": "62:12",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-12-03?t=1:02:12"
+        },
         {
           "date": "2026-11-09",
           "speaker": "Spokesperson (UN)",
@@ -1658,6 +1676,15 @@
           "text": "… crossing the Blue Line. On the humanitarian front, UNIFIL facilitated 9 humanitarian missions in coordination with OCHA and in liaison with the IDF. 8 of them were in Sector West, mainly to Tyre, and one was done in Sector East. Also …",
           "t": "31:02",
           "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-06-12?t=31:02"
+        },
+        {
+          "date": "2026-12-03",
+          "speaker": "Spokesperson for the SG (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson for the SG",
+          "text": "… Just a programming note, tomorrow our guest will be Rein Polson, Director of the Food and Agriculture Organization's Emergency and Resilience Division. He will be here to he will brief you virtually on the launch of the FAO's 2027 Global …",
+          "t": "37:39",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-12-03?t=37:39"
         },
         {
           "date": "2026-11-17",
@@ -2318,192 +2345,37 @@
       ]
     },
     {
-      "id": "lva",
-      "name": "Latvia",
-      "lon": 24.6,
-      "lat": 56.9,
-      "volume": 10,
-      "level": "elevated",
-      "trend": [
-        0,
-        0,
-        0,
-        0,
-        2,
-        0,
-        1,
-        1,
-        1,
-        1,
-        4,
-        4
-      ],
-      "top": "… of Latvia to the United Nations, and she'll be here because she will be the President of the Security Council for the month of November. She'll speak to you about the of work. That briefing will be in person only, so if you want to ask …",
-      "briefings": [
-        {
-          "date": "2026-10-30",
-          "speaker": "Spokesperson for the SG (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson for the SG",
-          "text": "… of Latvia to the United Nations, and she'll be here because she will be the President of the Security Council for the month of November. She'll speak to you about the of work. That briefing will be in person only, so if you want to ask …",
-          "t": "24:48",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-10-30?t=24:48"
-        }
-      ],
-      "leadership": [],
-      "sc": [],
-      "onOcha": [
-        {
-          "date": "2026-10-09",
-          "country": "Latvia",
-          "text": "Thank you, Madam President. and I thank Assistant Secretary-General Khalid Khari and OCHA Director Connell for their briefings. Latvia supported Ukraine's call for meeting of this Council in response to Russia's relentless attacks against …",
-          "t": "18:15",
-          "pageUrl": "https://transcripts.un.org/en/sc/10237?t=18:15"
-        },
-        {
-          "date": "2026-06-22",
-          "country": "Latvia",
-          "text": "Thank you, Madam President. I thank the Assistant Secretary General Khaled Kihari and the OCHA Director Adem Warsornu for for their factual briefings. Latvia strongly condemns the massive Russian missile and drone assaults against Ukrainian …",
-          "t": "15:51",
-          "pageUrl": "https://transcripts.un.org/en/sc/10179?t=15:51"
-        },
-        {
-          "date": "2026-08-24",
-          "country": "Greece",
-          "text": "… this important briefing for European security. I would also like to thank Under Secretary General Di Carlo and Emergency Relief Coordinator Tom Fletcher for their remarks. I also welcome the presence of the Vice Minister of Latvia and the …",
-          "t": "55:11",
-          "pageUrl": "https://transcripts.un.org/en/sc/10212?t=55:11"
-        },
-        {
-          "date": "2026-12-02",
-          "country": "France",
-          "text": "… at the beginning of your presidency of the Security Council. And I also would like to convey congratulations to Latvia for the way they presided over the Council during the month of November. I thank the Secretary-General’s Special Envoy, …",
-          "t": "53:35",
-          "pageUrl": "https://transcripts.un.org/en/sc/10281?t=53:35"
-        },
-        {
-          "date": "2026-11-30",
-          "country": "DR Congo",
-          "text": "Thank you, Madam President. Democratic Republic of the Congo would like to thank Latvia for convening this meeting on the situation in the Middle East, including the Palestinian question. I'd like to take this opportunity to congratulate …",
-          "t": "103:57",
-          "pageUrl": "https://transcripts.un.org/en/sc/10279?t=1:43:57"
-        },
-        {
-          "date": "2026-11-23",
-          "country": "DR Congo",
-          "text": "Mr. President, the DRC welcomes and thanks Latvia for the stewardship of the Council's proceedings this month of November, and we welcome your presence during this high-level debate. We thank Madame Rosemary DiCarlo, Under-Secretary-General …",
-          "t": "84:02",
-          "pageUrl": "https://transcripts.un.org/en/sc/10277?t=1:24:02"
-        },
-        {
-          "date": "2026-11-23",
-          "country": "Bahrain",
-          "text": "… the Republic of Latvia, Edgar Rinkiewicz to our meeting today, and I wish to extend my thanks to Ms. Rosemary DeCarlo, Under-Secretary-General for Political and Peacebuilding Affairs, Mr. Luke Lindberg, Executive Director of the WFP, and …",
-          "t": "109:06",
-          "pageUrl": "https://transcripts.un.org/en/sc/10277?t=1:49:06"
-        },
-        {
-          "date": "2026-12-02",
-          "country": "Liberia",
-          "text": "… on behalf of the Council, to Her Excellency, Ms. Zanita Pavluta-Deslandes, Permanent Representative of Latvia, for her service as President of the Council for the month of November. I am sure I speak for all members of the Council in …",
-          "t": "0:17",
-          "pageUrl": "https://transcripts.un.org/en/sc/10281?t=0:17"
-        },
-        {
-          "date": "2026-12-02",
-          "country": "Colombia",
-          "text": "Thank you, Mr. President. I want to, first of all, congratulate Latvia for a successful presidency. and welcome you as a new President of the Security Council. You can count on with our support. I thank as well the Special Envoy, Grunberg, …",
-          "t": "42:00",
-          "pageUrl": "https://transcripts.un.org/en/sc/10281?t=42:00"
-        },
-        {
-          "date": "2026-11-09",
-          "country": "DR Congo",
-          "text": "Madam Minister for Foreign Affairs of Latvia, the Democratic Republic of the Congo applauds your presidency of the Security Council, and we wish you a very warm welcome to this Security Council meeting, which we are pleased to witness you …",
-          "t": "108:23",
-          "pageUrl": "https://transcripts.un.org/en/sc/10267?t=1:48:23"
-        },
-        {
-          "date": "2026-11-24",
-          "country": "Panama",
-          "text": "Gracias. Thank you. Your Excellency, Mr. Edgars Rinkēvičs, the President of the Republic of Latvia. We'd like to thank you for your leadership and we are pleased to welcome you here for this important meeting. Furthermore, we express our …",
-          "t": "108:17",
-          "pageUrl": "https://transcripts.un.org/en/sc/10278?t=1:48:17"
-        },
-        {
-          "date": "2026-11-23",
-          "country": "France",
-          "text": "Thank you, Mr. President, President of the Republic of Latvia. Welcome to New York. Welcome to the Security Council. Your presence during the Latvian presidency of the Security Council attest to the importance of this meeting and the …",
-          "t": "49:01",
-          "pageUrl": "https://transcripts.un.org/en/sc/10277?t=49:01"
-        },
-        {
-          "date": "2026-11-19",
-          "country": "DR Congo",
-          "text": "Madam President, the Democratic Republic of the Congo would like to congratulate Latvia and welcomes the presentation of the activity reports of the three committees under its chairmanship. My delegation underscores the complementary nature …",
-          "t": "85:14",
-          "pageUrl": "https://transcripts.un.org/en/sc/10276?t=1:25:14"
-        },
-        {
-          "date": "2026-10-26",
-          "country": "Liberia",
-          "text": "Thank you, Your Excellency. Liberia thanks Greece for convening this briefing and welcomes His Excellency, the Minister of Foreign Affairs of Greece, Her Excellency, the Vice Minister for Foreign Affairs of Latvia. We are grateful to the …",
-          "t": "140:21",
-          "pageUrl": "https://transcripts.un.org/en/sc/10251?t=2:20:21"
-        },
-        {
-          "date": "2026-10-09",
-          "country": "Ukraine",
-          "text": "Madam President, distinguished members of the Security Council. I thank the presidency of Greece for convening today's meeting, as well as Denmark, France, Latvia, and the United Kingdom for their support of Ukraine's emergency request. As …",
-          "t": "89:14",
-          "pageUrl": "https://transcripts.un.org/en/sc/10237?t=1:29:14"
-        },
-        {
-          "date": "2026-08-19",
-          "country": "Liberia",
-          "text": "Thank you. Thank you, Madam President. I have the honor to deliver this statement on behalf of the 10 elected members of the Security Council. Bahrain, Colombia, the Democratic Republic of the Congo, Denmark, Greece, Latvia, Liberia, …",
-          "t": "16:40",
-          "pageUrl": "https://transcripts.un.org/en/sc/10210?t=16:40"
-        },
-        {
-          "date": "2026-08-11",
-          "country": "Latvia",
-          "text": "Thank you, Madam President. I thank Deputy Special Coordinator Remzi Zalakhbarov and Deputy Executive Director of UNICEF Hanan Suleiman for their informative briefings. Together with Denmark, France, Greece and the United Kingdom, Latvia …",
-          "t": "32:34",
-          "pageUrl": "https://transcripts.un.org/en/sc/10207?t=32:34"
-        },
-        {
-          "date": "2026-06-22",
-          "country": "Ukraine",
-          "text": "Madam President, distinguished members of the Security Council, let me foremost thank the Colombian Presidency for convening this meeting and express my gratitude to the delegation of Denmark, France, Greece, Latvia, and the United Kingdom …",
-          "t": "96:35",
-          "pageUrl": "https://transcripts.un.org/en/sc/10179?t=1:36:35"
-        }
-      ]
-    },
-    {
       "id": "sdn",
       "name": "Sudan",
       "lon": 30,
       "lat": 15,
-      "volume": 9,
+      "volume": 11,
       "level": "elevated",
       "trend": [
         1,
         0,
         4,
         0,
-        0,
-        7,
+        3,
+        4,
         4,
         2,
         1,
         1,
         2,
-        4
+        6
       ],
-      "top": "… in Blue Nile, but much more is needed. An estimated 11,000 additional tents are urgently required across the state. OCHA warns that overcrowding, inadequate sanitation, and limited access to healthcare are also increasing the risks of …",
+      "top": "No, it is here in New York. Okay. But our colleagues at OCHA will be delighted to give you more details.",
       "briefings": [
+        {
+          "date": "2026-12-03",
+          "speaker": "Spokesperson for the SG (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson for the SG",
+          "text": "No, it is here in New York. Okay. But our colleagues at OCHA will be delighted to give you more details.",
+          "t": "62:12",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-12-03?t=1:02:12"
+        },
         {
           "date": "2026-12-02",
           "speaker": "Spokesperson (UN)",
@@ -2629,6 +2501,15 @@
           "text": "… and logistical operations. On the humanitarian front, UNIFIL, through its liaison branch and its coordination with OCHA, facilitated 8 humanitarian missions in Sector West yesterday. This week, UNIFIL also scaled up delivery of food and …",
           "t": "46:44",
           "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-06-19?t=46:44"
+        },
+        {
+          "date": "2026-12-03",
+          "speaker": "Spokesperson for the SG (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson for the SG",
+          "text": "… Just a programming note, tomorrow our guest will be Rein Polson, Director of the Food and Agriculture Organization's Emergency and Resilience Division. He will be here to he will brief you virtually on the launch of the FAO's 2027 Global …",
+          "t": "37:39",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-12-03?t=37:39"
         },
         {
           "date": "2026-10-27",
@@ -2845,24 +2726,6 @@
           "text": "… cold room. This morning, the Secretary General delivered remarks at the high level event marking the 25th anniversary of the Durban Declaration and Program of Action. He stressed that the fight against racism and the fight against …",
           "t": "29:28",
           "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-09-28?t=29:28"
-        },
-        {
-          "date": "2026-09-09",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "… is, but I'm not. Yeah. Yeah, Benno is much more qualified for that, too. No, no, I see. You've missed the best part of the hair discussion. Good afternoon to you all. In a short while, we will be joined by Leela Peters Yaha, who is, you …",
-          "t": "27:07",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-09-09?t=27:07"
-        },
-        {
-          "date": "2026-06-18",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "and civilian infrastructure. The Secretary-General is particularly alarmed by reports of deployment by the Rapid Support Forces of substantial military reinforcements around El-Obeid, which may indicate an imminent ground offensive into the …",
-          "t": "33:07",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-06-18?t=33:07"
         }
       ],
       "leadership": [],
@@ -3056,6 +2919,170 @@
           "text": "… Under-Secretary-General for Political Affairs and Peacebuilding, Ms. Rosemary DiCarlo, as well as Deputy Executive Director of UNICEF, Ms. Hanan Suleiman for their briefings. We welcome the participation of Sudan's permanent representative, …",
           "t": "36:48",
           "pageUrl": "https://transcripts.un.org/en/sc/10184?t=36:48"
+        }
+      ]
+    },
+    {
+      "id": "lva",
+      "name": "Latvia",
+      "lon": 24.6,
+      "lat": 56.9,
+      "volume": 10,
+      "level": "elevated",
+      "trend": [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        2,
+        0,
+        1,
+        1,
+        4,
+        4
+      ],
+      "top": "… of Latvia to the United Nations, and she'll be here because she will be the President of the Security Council for the month of November. She'll speak to you about the of work. That briefing will be in person only, so if you want to ask …",
+      "briefings": [
+        {
+          "date": "2026-10-30",
+          "speaker": "Spokesperson for the SG (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson for the SG",
+          "text": "… of Latvia to the United Nations, and she'll be here because she will be the President of the Security Council for the month of November. She'll speak to you about the of work. That briefing will be in person only, so if you want to ask …",
+          "t": "24:48",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-10-30?t=24:48"
+        }
+      ],
+      "leadership": [],
+      "sc": [],
+      "onOcha": [
+        {
+          "date": "2026-10-09",
+          "country": "Latvia",
+          "text": "Thank you, Madam President. and I thank Assistant Secretary-General Khalid Khari and OCHA Director Connell for their briefings. Latvia supported Ukraine's call for meeting of this Council in response to Russia's relentless attacks against …",
+          "t": "18:15",
+          "pageUrl": "https://transcripts.un.org/en/sc/10237?t=18:15"
+        },
+        {
+          "date": "2026-06-22",
+          "country": "Latvia",
+          "text": "Thank you, Madam President. I thank the Assistant Secretary General Khaled Kihari and the OCHA Director Adem Warsornu for for their factual briefings. Latvia strongly condemns the massive Russian missile and drone assaults against Ukrainian …",
+          "t": "15:51",
+          "pageUrl": "https://transcripts.un.org/en/sc/10179?t=15:51"
+        },
+        {
+          "date": "2026-08-24",
+          "country": "Greece",
+          "text": "… this important briefing for European security. I would also like to thank Under Secretary General Di Carlo and Emergency Relief Coordinator Tom Fletcher for their remarks. I also welcome the presence of the Vice Minister of Latvia and the …",
+          "t": "55:11",
+          "pageUrl": "https://transcripts.un.org/en/sc/10212?t=55:11"
+        },
+        {
+          "date": "2026-12-02",
+          "country": "France",
+          "text": "… at the beginning of your presidency of the Security Council. And I also would like to convey congratulations to Latvia for the way they presided over the Council during the month of November. I thank the Secretary-General’s Special Envoy, …",
+          "t": "53:35",
+          "pageUrl": "https://transcripts.un.org/en/sc/10281?t=53:35"
+        },
+        {
+          "date": "2026-11-30",
+          "country": "DR Congo",
+          "text": "Thank you, Madam President. Democratic Republic of the Congo would like to thank Latvia for convening this meeting on the situation in the Middle East, including the Palestinian question. I'd like to take this opportunity to congratulate …",
+          "t": "103:57",
+          "pageUrl": "https://transcripts.un.org/en/sc/10279?t=1:43:57"
+        },
+        {
+          "date": "2026-11-23",
+          "country": "DR Congo",
+          "text": "Mr. President, the DRC welcomes and thanks Latvia for the stewardship of the Council's proceedings this month of November, and we welcome your presence during this high-level debate. We thank Madame Rosemary DiCarlo, Under-Secretary-General …",
+          "t": "84:02",
+          "pageUrl": "https://transcripts.un.org/en/sc/10277?t=1:24:02"
+        },
+        {
+          "date": "2026-11-23",
+          "country": "Bahrain",
+          "text": "… the Republic of Latvia, Edgar Rinkiewicz to our meeting today, and I wish to extend my thanks to Ms. Rosemary DeCarlo, Under-Secretary-General for Political and Peacebuilding Affairs, Mr. Luke Lindberg, Executive Director of the WFP, and …",
+          "t": "109:06",
+          "pageUrl": "https://transcripts.un.org/en/sc/10277?t=1:49:06"
+        },
+        {
+          "date": "2026-12-02",
+          "country": "Liberia",
+          "text": "… on behalf of the Council, to Her Excellency, Ms. Zanita Pavluta-Deslandes, Permanent Representative of Latvia, for her service as President of the Council for the month of November. I am sure I speak for all members of the Council in …",
+          "t": "0:17",
+          "pageUrl": "https://transcripts.un.org/en/sc/10281?t=0:17"
+        },
+        {
+          "date": "2026-12-02",
+          "country": "Colombia",
+          "text": "Thank you, Mr. President. I want to, first of all, congratulate Latvia for a successful presidency. and welcome you as a new President of the Security Council. You can count on with our support. I thank as well the Special Envoy, Grunberg, …",
+          "t": "42:00",
+          "pageUrl": "https://transcripts.un.org/en/sc/10281?t=42:00"
+        },
+        {
+          "date": "2026-11-09",
+          "country": "DR Congo",
+          "text": "Madam Minister for Foreign Affairs of Latvia, the Democratic Republic of the Congo applauds your presidency of the Security Council, and we wish you a very warm welcome to this Security Council meeting, which we are pleased to witness you …",
+          "t": "108:23",
+          "pageUrl": "https://transcripts.un.org/en/sc/10267?t=1:48:23"
+        },
+        {
+          "date": "2026-11-24",
+          "country": "Panama",
+          "text": "Gracias. Thank you. Your Excellency, Mr. Edgars Rinkēvičs, the President of the Republic of Latvia. We'd like to thank you for your leadership and we are pleased to welcome you here for this important meeting. Furthermore, we express our …",
+          "t": "108:17",
+          "pageUrl": "https://transcripts.un.org/en/sc/10278?t=1:48:17"
+        },
+        {
+          "date": "2026-11-23",
+          "country": "France",
+          "text": "Thank you, Mr. President, President of the Republic of Latvia. Welcome to New York. Welcome to the Security Council. Your presence during the Latvian presidency of the Security Council attest to the importance of this meeting and the …",
+          "t": "49:01",
+          "pageUrl": "https://transcripts.un.org/en/sc/10277?t=49:01"
+        },
+        {
+          "date": "2026-11-19",
+          "country": "DR Congo",
+          "text": "Madam President, the Democratic Republic of the Congo would like to congratulate Latvia and welcomes the presentation of the activity reports of the three committees under its chairmanship. My delegation underscores the complementary nature …",
+          "t": "85:14",
+          "pageUrl": "https://transcripts.un.org/en/sc/10276?t=1:25:14"
+        },
+        {
+          "date": "2026-10-26",
+          "country": "Liberia",
+          "text": "Thank you, Your Excellency. Liberia thanks Greece for convening this briefing and welcomes His Excellency, the Minister of Foreign Affairs of Greece, Her Excellency, the Vice Minister for Foreign Affairs of Latvia. We are grateful to the …",
+          "t": "140:21",
+          "pageUrl": "https://transcripts.un.org/en/sc/10251?t=2:20:21"
+        },
+        {
+          "date": "2026-10-09",
+          "country": "Ukraine",
+          "text": "Madam President, distinguished members of the Security Council. I thank the presidency of Greece for convening today's meeting, as well as Denmark, France, Latvia, and the United Kingdom for their support of Ukraine's emergency request. As …",
+          "t": "89:14",
+          "pageUrl": "https://transcripts.un.org/en/sc/10237?t=1:29:14"
+        },
+        {
+          "date": "2026-08-19",
+          "country": "Liberia",
+          "text": "Thank you. Thank you, Madam President. I have the honor to deliver this statement on behalf of the 10 elected members of the Security Council. Bahrain, Colombia, the Democratic Republic of the Congo, Denmark, Greece, Latvia, Liberia, …",
+          "t": "16:40",
+          "pageUrl": "https://transcripts.un.org/en/sc/10210?t=16:40"
+        },
+        {
+          "date": "2026-08-11",
+          "country": "Latvia",
+          "text": "Thank you, Madam President. I thank Deputy Special Coordinator Remzi Zalakhbarov and Deputy Executive Director of UNICEF Hanan Suleiman for their informative briefings. Together with Denmark, France, Greece and the United Kingdom, Latvia …",
+          "t": "32:34",
+          "pageUrl": "https://transcripts.un.org/en/sc/10207?t=32:34"
+        },
+        {
+          "date": "2026-06-22",
+          "country": "Ukraine",
+          "text": "Madam President, distinguished members of the Security Council, let me foremost thank the Colombian Presidency for convening this meeting and express my gratitude to the delegation of Denmark, France, Greece, Latvia, and the United Kingdom …",
+          "t": "96:35",
+          "pageUrl": "https://transcripts.un.org/en/sc/10179?t=1:36:35"
         }
       ]
     },
@@ -3483,8 +3510,8 @@
         0,
         0,
         0,
-        0,
-        7,
+        3,
+        4,
         0
       ],
       "top": "… Ukrainians through another winter, but also to lay the foundations for longer-term recovery. And on the ground, our OCHA colleagues said they’ve received reports from authorities that between Friday and this morning, nearly 30 civilians …",
@@ -3566,15 +3593,15 @@
       "level": "elevated",
       "trend": [
         0,
+        1,
+        0,
+        0,
         0,
         1,
         0,
         0,
+        6,
         1,
-        0,
-        0,
-        4,
-        3,
         0,
         0
       ],
@@ -3923,8 +3950,8 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0,
         1,
         3,
@@ -4157,12 +4184,12 @@
         0,
         0,
         0,
+        1,
+        1,
         0,
-        2,
         0,
-        0,
-        0,
-        2,
+        1,
+        1,
         1,
         1,
         1
@@ -4453,15 +4480,15 @@
       "trend": [
         1,
         1,
+        2,
+        1,
+        0,
+        1,
+        0,
+        1,
         1,
         2,
         0,
-        1,
-        0,
-        0,
-        1,
-        2,
-        1,
         0
       ],
       "top": "… in support. Nutrition surveys also continue to show emergency levels of acute malnutrition across much of the region. OCHA once again calls for the protection of civilians and civilian infrastructure, and for rapid, flexible, and sustained …",
@@ -4698,8 +4725,8 @@
         1,
         0,
         0,
-        0,
-        2,
+        1,
+        1,
         1,
         0,
         1
@@ -4909,6 +4936,125 @@
       ]
     },
     {
+      "id": "lbr",
+      "name": "Liberia",
+      "lon": -9.4,
+      "lat": 6.4,
+      "volume": 4,
+      "level": "elevated",
+      "trend": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        4
+      ],
+      "top": "… the A3, namely the Democratic Republic of the Congo, Liberia, and my own country, Somalia. We thank ASG Khayyari and OCHA Acting ASG Ratwathe for their comprehensive briefing. We also welcome the participation of the Permanent …",
+      "briefings": [],
+      "leadership": [],
+      "sc": [],
+      "onOcha": [
+        {
+          "date": "2026-07-13",
+          "country": "Somalia",
+          "text": "… the A3, namely the Democratic Republic of the Congo, Liberia, and my own country, Somalia. We thank ASG Khayyari and OCHA Acting ASG Ratwathe for their comprehensive briefing. We also welcome the participation of the Permanent …",
+          "t": "43:49",
+          "pageUrl": "https://transcripts.un.org/en/sc/10193?t=43:49"
+        },
+        {
+          "date": "2026-10-12",
+          "country": "DR Congo",
+          "text": "Madam President, it is an honour for me to deliver this statement on behalf of the A3: Liberia, Somalia, and my own country, the Democratic Republic of the Congo. We'd like to thank the Special Representative of the Secretary-General, Mr. …",
+          "t": "63:12",
+          "pageUrl": "https://transcripts.un.org/en/sc/10238?t=1:03:12"
+        },
+        {
+          "date": "2026-08-07",
+          "country": "China",
+          "text": "Chair, I thank Somalia, DRC and Liberia for jointly organizing this AREA Formula meeting. I thank Deputy Secretary-General Amina, Deputy Executive Director Suleiman and Executive Director Banda for their briefings. Amid continued armed …",
+          "t": "65:04",
+          "pageUrl": "https://transcripts.un.org/en/asset/k1w/k1weks0au8?t=1:05:04"
+        },
+        {
+          "date": "2026-12-03",
+          "country": "Panama",
+          "text": "Thank you, Your Excellency. Joseph N'Boakai, President of the Republic of Liberia, we warmly welcome you to the chamber. We are grateful for the important statement made by the Secretary-General of the United Nations, Antonio Guterres, and …",
+          "t": "78:09",
+          "pageUrl": "https://transcripts.un.org/en/sc/10282?t=1:18:09"
+        },
+        {
+          "date": "2026-12-03",
+          "country": "Greece",
+          "text": "Thank you, Mr. President. Greece warmly welcomed His Excellency Mr. Joseph Nima Boakai, President of the Republic of Liberia, to the Council. We thank you for presiding over this timely high-level open debate. We thank Secretary-General for …",
+          "t": "95:35",
+          "pageUrl": "https://transcripts.un.org/en/sc/10282?t=1:35:35"
+        },
+        {
+          "date": "2026-12-03",
+          "country": "Algeria",
+          "text": "… At the outset, I wish to extend Algeria’s warm congratulation to His Excellency, Mr. Joseph N’Mouh’Boakai, President of the Republic of Liberia. and assuming the presidency of the Security Council for the month of December. We also express …",
+          "t": "32:06",
+          "pageUrl": "https://transcripts.un.org/en/asset/k1o/k1o0pe8y9m?t=32:06"
+        },
+        {
+          "date": "2026-12-03",
+          "country": "Côte d'Ivoire",
+          "text": "Thank you, Mr. President. President of the Republic of Liberia, at the outset, I'd like to extend to you the brotherly greetings of the President of the Republic, His Excellency Alassane Ouattara. We would also like to extend to you his …",
+          "t": "144:46",
+          "pageUrl": "https://transcripts.un.org/en/asset/k1o/k1o0pe8y9m?t=2:24:46"
+        },
+        {
+          "date": "2026-10-26",
+          "country": "Liberia",
+          "text": "Thank you, Your Excellency. Liberia thanks Greece for convening this briefing and welcomes His Excellency, the Minister of Foreign Affairs of Greece, Her Excellency, the Vice Minister for Foreign Affairs of Latvia. We are grateful to the …",
+          "t": "140:21",
+          "pageUrl": "https://transcripts.un.org/en/sc/10251?t=2:20:21"
+        },
+        {
+          "date": "2026-09-03",
+          "country": "Somalia",
+          "text": "Thank you, Mr. President. I have the honor to deliver this statement on behalf of the A3, namely the Democratic Republic of the Congo, Liberia, and my own country, Somalia. On behalf of the group, allow me, Mr. President, to congratulate …",
+          "t": "35:05",
+          "pageUrl": "https://transcripts.un.org/en/sc/10217?t=35:05"
+        },
+        {
+          "date": "2026-08-19",
+          "country": "Liberia",
+          "text": "Thank you. Thank you, Madam President. I have the honor to deliver this statement on behalf of the 10 elected members of the Security Council. Bahrain, Colombia, the Democratic Republic of the Congo, Denmark, Greece, Latvia, Liberia, …",
+          "t": "16:40",
+          "pageUrl": "https://transcripts.un.org/en/sc/10210?t=16:40"
+        },
+        {
+          "date": "2026-08-07",
+          "country": "Russia",
+          "text": "Chair, we welcome the initiative of Somalia to convene a meeting of the African Union. this informal discussion and we're also to the delegation of DRC and Liberia who co-sponsored it. We're grateful for the views shared by the DSG Amina …",
+          "t": "53:35",
+          "pageUrl": "https://transcripts.un.org/en/asset/k1w/k1weks0au8?t=53:35"
+        },
+        {
+          "date": "2026-08-07",
+          "country": "China",
+          "text": "… and Liberia for jointly organizing this AREA Formula meeting. I thank Deputy Secretary-General Amina, Deputy Executive Director Suleiman and Executive Director Banda for their briefings. Amid continued armed conflict and worsening …",
+          "t": "65:12",
+          "pageUrl": "https://transcripts.un.org/en/asset/k1w/k1weks0au8?t=1:05:12"
+        },
+        {
+          "date": "2026-06-22",
+          "country": "Colombia",
+          "text": "… Thank you, Liberia, very much for your statement. I shall now make a statement in my capacity as representative of Colombia. I thank the Assistant Secretary General, Mr. Khalid Hiyari, and the Director of the Crisis Response Division in …",
+          "t": "87:38",
+          "pageUrl": "https://transcripts.un.org/en/sc/10179?t=1:27:38"
+        }
+      ]
+    },
+    {
       "id": "col",
       "name": "Colombia",
       "lon": -74.3,
@@ -4922,8 +5068,8 @@
         0,
         0,
         0,
-        1,
-        2,
+        3,
+        0,
         0,
         0,
         3,
@@ -5383,8 +5529,8 @@
         0,
         0,
         8,
-        0,
         2,
+        0,
         1,
         0,
         0,
@@ -5704,8 +5850,8 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0,
         1
       ],
@@ -5846,8 +5992,8 @@
         0,
         0,
         5,
-        0,
         2,
+        0,
         1,
         1,
         0,
@@ -5992,8 +6138,8 @@
         0,
         0,
         0,
-        0,
         2,
+        0,
         0,
         0,
         0
@@ -6075,6 +6221,62 @@
           "text": "… prison officers, doctors and public officials, amongst others. What we can tell you is that pursuant to Article 10 of the Convention Against Torture, Angola provides training courses in the area of human rights and torture prevention for …",
           "t": "2:11",
           "pageUrl": "https://transcripts.un.org/en/cat/2282?t=2:11"
+        }
+      ]
+    },
+    {
+      "id": "mex",
+      "name": "Mexico",
+      "lon": -102.5,
+      "lat": 23.6,
+      "volume": 2,
+      "level": "standard",
+      "trend": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "top": "Thank you, Florian. Thank you, the Executive Director Melissa Park as well. Let me begin by thanking Austria International Campaign to Abolish Nuclear Weapons, ACICAN, for co-organizing together with Mexico, my country, this timely event. …",
+      "briefings": [],
+      "leadership": [],
+      "sc": [],
+      "onOcha": [
+        {
+          "date": "2026-12-03",
+          "country": "Mexico",
+          "text": "Thank you, Florian. Thank you, the Executive Director Melissa Park as well. Let me begin by thanking Austria International Campaign to Abolish Nuclear Weapons, ACICAN, for co-organizing together with Mexico, my country, this timely event. …",
+          "t": "17:45",
+          "pageUrl": "https://transcripts.un.org/en/asset/k12/k12a8e3u6t?t=17:45"
+        },
+        {
+          "date": "2026-11-27",
+          "country": "Mexico",
+          "text": "Thank you very much indeed, Co-Chair, and a very good morning, Excellencies, colleagues. Mexico welcomes the report of the Executive Director and her team on progress made towards establishing a housing knowledge platform, as well as the …",
+          "t": "105:01",
+          "pageUrl": "https://transcripts.un.org/en/asset/k11/k11hnf5jl1?t=1:45:01"
+        },
+        {
+          "date": "2026-06-25",
+          "country": "Dominican Republic",
+          "text": "Thank you. Thank you, Mr. Chairman, distinguished executive directors, distinguished delegates. I state this on behalf of Antigua and Barbuda, Mexico, Peru, and my own country, the Dominican Republic. As we come closer to 2030, with only a …",
+          "t": "24:46",
+          "pageUrl": "https://transcripts.un.org/en/asset/k1x/k1xgn0b9l9?t=24:46"
+        },
+        {
+          "date": "2026-06-17",
+          "country": "Dominican Republic",
+          "text": "Madam President, Executive Director, distinguished delegates, it's my honor to make this statement on behalf of Antigua and Barbuda, Cuba, El Salvador, Guatemala, Mexico, Panama, and my own country, the Dominican Republic. As we approach …",
+          "t": "17:55",
+          "pageUrl": "https://transcripts.un.org/en/asset/k1n/k1n5lmbspn?t=17:55"
         }
       ]
     },
@@ -6224,14 +6426,14 @@
       "volume": 1,
       "level": "standard",
       "trend": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
         3,
         0,
-        0,
-        0,
-        0,
-        2,
-        2,
-        1,
         1,
         0,
         0,
@@ -6717,6 +6919,191 @@
           "text": "… I would like to begin by congratulating you on your election, and I would like to congratulate Ambassador Malik of Pakistan for the excellent way in which he led our work. On behalf of Switzerland, I would like to wish you, Lido, a happy …",
           "t": "54:03",
           "pageUrl": "https://transcripts.un.org/en/asset/k10/k102mr3k09?t=54:03"
+        }
+      ]
+    },
+    {
+      "id": "grc",
+      "name": "Greece",
+      "lon": 22,
+      "lat": 39,
+      "volume": 1,
+      "level": "standard",
+      "trend": [
+        1,
+        5,
+        1,
+        3,
+        1,
+        0,
+        4,
+        2,
+        0,
+        0,
+        0,
+        1
+      ],
+      "top": "… representative of Greece to the United Nations, will be here to speak to as president of the Security Council for the month of October, she will -- and just as a note for those of you who are watching this via Zoom, they will only take …",
+      "briefings": [
+        {
+          "date": "2026-09-30",
+          "speaker": "Spokesperson (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson",
+          "text": "… representative of Greece to the United Nations, will be here to speak to as president of the Security Council for the month of October, she will -- and just as a note for those of you who are watching this via Zoom, they will only take …",
+          "t": "31:22",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-09-30?t=31:22"
+        }
+      ],
+      "leadership": [],
+      "sc": [],
+      "onOcha": [
+        {
+          "date": "2026-09-18",
+          "country": "Greece",
+          "text": "… has been compounded by June's devastating earthquakes. Greece has contributed to the humanitarian response through OCHA. We welcome the steps taken to release political prisoners. The adoption of the amnesty law offers an opportunity to …",
+          "t": "169:48",
+          "pageUrl": "https://transcripts.un.org/en/hrc/63/18?t=2:49:48"
+        },
+        {
+          "date": "2026-10-16",
+          "country": "Greece",
+          "text": "I thank the representative of Pakistan for the statement. I shall now make a statement in my capacity as the representative of Greece. I would like to thank Under-Secretary-General Rosemary DiCarlo for her comprehensive briefing and her …",
+          "t": "73:00",
+          "pageUrl": "https://transcripts.un.org/en/sc/10245?t=1:13:00"
+        },
+        {
+          "date": "2026-09-25",
+          "country": "Greece",
+          "text": "His Excellency the Minister of Foreign Affairs of Greece, Mr. George Gerapetritis, and His Excellency the External Affairs Minister of India, Dr. S. Jaishankar. We are privileged to have with us two distinguished UN briefers, …",
+          "t": "19:52",
+          "pageUrl": "https://transcripts.un.org/en/asset/k10/k10t9uuo2e?t=19:52"
+        },
+        {
+          "date": "2026-09-24",
+          "country": "Greece",
+          "text": "Thank you. Thank you, Mr. President. Ladies and gentlemen, it is a great honor to address the General Assembly for the eighth time as Prime Minister of Greece, and I do so at a moment of particular importance, as Greece reaches the end of …",
+          "t": "626:56",
+          "pageUrl": "https://transcripts.un.org/en/asset/k18/k18iyhzwip?t=10:26:56"
+        },
+        {
+          "date": "2026-12-03",
+          "country": "Greece",
+          "text": "Thank you, Mr. President. Greece warmly welcomed His Excellency Mr. Joseph Nima Boakai, President of the Republic of Liberia, to the Council. We thank you for presiding over this timely high-level open debate. We thank Secretary-General for …",
+          "t": "95:35",
+          "pageUrl": "https://transcripts.un.org/en/sc/10282?t=1:35:35"
+        },
+        {
+          "date": "2026-11-02",
+          "country": "Greece",
+          "text": "Mr. President, Excellencies, I am deeply honored to present Greece's national report in the fourth cycle of the Universal Periodic Review. For my country, this is no formality, but a meaningful opportunity to account for our action, to …",
+          "t": "17:13",
+          "pageUrl": "https://transcripts.un.org/en/asset/k1n/k1nw31cru0?t=17:13"
+        },
+        {
+          "date": "2026-11-02",
+          "country": "Greece",
+          "text": "… the Community-Oriented Policing Directorate coordinates specialized actions against racist violence. Two departments of 67 offices operate nationwide, supported by trained personnel and a dedicated reporting hotline. Regarding gender-based …",
+          "t": "184:46",
+          "pageUrl": "https://transcripts.un.org/en/asset/k1n/k1nw31cru0?t=3:04:46"
+        },
+        {
+          "date": "2026-10-30",
+          "country": "Fiji",
+          "text": "Mr. President, members of the Council, Fiji thanks Greece for convening this debate and thanks the Secretary-General, the Executive Director of UN Women, and our civil society briefer for their briefings earlier this week. Twenty-six years …",
+          "t": "17:43",
+          "pageUrl": "https://transcripts.un.org/en/sc/10254/3?t=17:43"
+        },
+        {
+          "date": "2026-10-28",
+          "country": "Palestine",
+          "text": "… Mr. President. Sayyid al-Rais. President, we wish to extend our thanks to you and to your delegation, the delegation of Greece. as President of the Council for the month for convening this very important meeting on the WPS agenda. We …",
+          "t": "121:40",
+          "pageUrl": "https://transcripts.un.org/en/sc/10254/2?t=2:01:40"
+        },
+        {
+          "date": "2026-10-26",
+          "country": "France",
+          "text": "… mandate throughout its Security Council presidency. On this note, I'd like to congratulate Greece on the adoption of resolution 2832. Unanimously so, and this just a week ago. I also wish to thank SRSG Ms. Vanessa Frazier, the Executive …",
+          "t": "78:37",
+          "pageUrl": "https://transcripts.un.org/en/sc/10251?t=1:18:37"
+        },
+        {
+          "date": "2026-10-26",
+          "country": "Liberia",
+          "text": "Thank you, Your Excellency. Liberia thanks Greece for convening this briefing and welcomes His Excellency, the Minister of Foreign Affairs of Greece, Her Excellency, the Vice Minister for Foreign Affairs of Latvia. We are grateful to the …",
+          "t": "140:21",
+          "pageUrl": "https://transcripts.un.org/en/sc/10251?t=2:20:21"
+        },
+        {
+          "date": "2026-10-09",
+          "country": "Ukraine",
+          "text": "Madam President, distinguished members of the Security Council. I thank the presidency of Greece for convening today's meeting, as well as Denmark, France, Latvia, and the United Kingdom for their support of Ukraine's emergency request. As …",
+          "t": "89:14",
+          "pageUrl": "https://transcripts.un.org/en/sc/10237?t=1:29:14"
+        },
+        {
+          "date": "2026-10-06",
+          "country": "Greece",
+          "text": "… is a real pleasure to be here with you today and to have the opportunity to present the Security Council's programme of work to the broader civil society community. We value the relationship and it's not only words, it's actions, because we …",
+          "t": "3:00",
+          "pageUrl": "https://transcripts.un.org/en/asset/k1o/k1oj2b9eg1?t=3:00"
+        },
+        {
+          "date": "2026-10-06",
+          "country": "Security Women",
+          "text": "Thank you very much. My name is Juliette Coleman from Security Women. I'm the director of Security Women, which is an advocacy and research organization for a greater participation of women in the security and defense sector. You said that …",
+          "t": "29:32",
+          "pageUrl": "https://transcripts.un.org/en/asset/k1o/k1oj2b9eg1?t=29:32"
+        },
+        {
+          "date": "2026-09-25",
+          "country": "Greece",
+          "text": "Thank you, Ambassador. Dear colleagues, dear friends, it's a great honor to welcome you today to the joint side event of Greece and India on artificial intelligence, emerging technologies, and international peace and security. I am …",
+          "t": "22:38",
+          "pageUrl": "https://transcripts.un.org/en/asset/k10/k10t9uuo2e?t=22:38"
+        },
+        {
+          "date": "2026-09-23",
+          "country": "ICCROM",
+          "text": "Thank you very much, Ms. Barbara Faedda, for giving me the floor. And of course, let me echo the colleagues speaking before me. to sincerely thank the government of Greece and the government of Italy through their permanent representations …",
+          "t": "34:33",
+          "pageUrl": "https://transcripts.un.org/en/asset/k1o/k1oe85ln8d?t=34:33"
+        },
+        {
+          "date": "2026-09-23",
+          "country": "Greece",
+          "text": "… guests, ladies and gentlemen, it's a great honor to be here today to present Greece's experience and that of the Hellenic Ministry of Culture in combating the theft and the illicit trafficking of cultural property. The illicit trafficking …",
+          "t": "40:26",
+          "pageUrl": "https://transcripts.un.org/en/asset/k1o/k1oe85ln8d?t=40:26"
+        },
+        {
+          "date": "2026-08-19",
+          "country": "Liberia",
+          "text": "Thank you. Thank you, Madam President. I have the honor to deliver this statement on behalf of the 10 elected members of the Security Council. Bahrain, Colombia, the Democratic Republic of the Congo, Denmark, Greece, Latvia, Liberia, …",
+          "t": "16:40",
+          "pageUrl": "https://transcripts.un.org/en/sc/10210?t=16:40"
+        },
+        {
+          "date": "2026-08-11",
+          "country": "Latvia",
+          "text": "Thank you, Madam President. I thank Deputy Special Coordinator Remzi Zalakhbarov and Deputy Executive Director of UNICEF Hanan Suleiman for their informative briefings. Together with Denmark, France, Greece and the United Kingdom, Latvia …",
+          "t": "32:34",
+          "pageUrl": "https://transcripts.un.org/en/sc/10207?t=32:34"
+        },
+        {
+          "date": "2026-06-22",
+          "country": "Ukraine",
+          "text": "Madam President, distinguished members of the Security Council, let me foremost thank the Colombian Presidency for convening this meeting and express my gratitude to the delegation of Denmark, France, Greece, Latvia, and the United Kingdom …",
+          "t": "96:35",
+          "pageUrl": "https://transcripts.un.org/en/sc/10179?t=1:36:35"
+        },
+        {
+          "date": "2026-06-16",
+          "country": "Belgium",
+          "text": "Thank you, Mr. President, Madam Executive Director, colleagues. I deliver this statement on behalf of Australia, Canada, Denmark, Finland, France, Germany, Greece, the Kingdom of the Netherlands, Norway, Liechtenstein, Luxembourg, Iceland, …",
+          "t": "95:13",
+          "pageUrl": "https://transcripts.un.org/en/asset/k1h/k1hxbtx2ow?t=1:35:13"
         }
       ]
     },
@@ -7237,48 +7624,6 @@
       ]
     },
     {
-      "id": "vct",
-      "name": "Saint Vincent and the Grenadines",
-      "lon": -61.2,
-      "lat": 13.2,
-      "volume": 1,
-      "level": "standard",
-      "trend": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0
-      ],
-      "top": "… Every commitment we report on today was pursued against that backdrop, and against the diversion of public funds to relief and reconstruction that it demanded. This fourth report was prepared by the Ministry of Foreign Affairs, Foreign …",
-      "briefings": [],
-      "leadership": [],
-      "sc": [],
-      "onOcha": [
-        {
-          "date": "2026-11-03",
-          "country": "Saint Vincent and the Grenadines",
-          "text": "… Every commitment we report on today was pursued against that backdrop, and against the diversion of public funds to relief and reconstruction that it demanded. This fourth report was prepared by the Ministry of Foreign Affairs, Foreign …",
-          "t": "22:03",
-          "pageUrl": "https://transcripts.un.org/en/asset/k1w/k1w36n9r0l?t=22:03"
-        },
-        {
-          "date": "2026-07-09",
-          "country": "Saint Vincent and the Grenadines",
-          "text": "… I'm delighted to have been given this opportunity to moderate this session. My name is Vinette Frederick, for those of you who may not yet know me, and I am the new Permanent Representative of Saint Vincent and the Grenadines, Small Island …",
-          "t": "20:19",
-          "pageUrl": "https://transcripts.un.org/en/asset/k1u/k1uk4nqg95?t=20:19"
-        }
-      ]
-    },
-    {
       "id": "mar",
       "name": "Morocco",
       "lon": -7.1,
@@ -7349,9 +7694,9 @@
       "volume": 1,
       "level": "standard",
       "trend": [
-        1,
         0,
         2,
+        0,
         0,
         0,
         0,
@@ -7637,137 +7982,25 @@
       ]
     },
     {
-      "id": "mne",
-      "name": "Montenegro",
-      "lon": 19.3,
-      "lat": 42.7,
-      "volume": 1,
-      "level": "standard",
-      "trend": [
-        0,
-        0,
-        2,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0
-      ],
-      "top": "Thank you, Chair, for giving me the floor. I have the honor to speak on behalf of the European Union and its member states. The candidate countries North Macedonia, Montenegro, Albania, Ukraine, the Republic of Moldova, Bosnia and …",
-      "briefings": [],
-      "leadership": [],
-      "sc": [],
-      "onOcha": [
-        {
-          "date": "2026-10-22",
-          "country": "EU",
-          "text": "Thank you, Chair, for giving me the floor. I have the honor to speak on behalf of the European Union and its member states. The candidate countries North Macedonia, Montenegro, Albania, Ukraine, the Republic of Moldova, Bosnia and …",
-          "t": "170:02",
-          "pageUrl": "https://transcripts.un.org/en/ga/c6/81/25?t=2:50:02"
-        },
-        {
-          "date": "2026-11-16",
-          "country": "EU",
-          "text": "Madam Chair, I have the honour to speak on behalf of the European Union and its member states. The candidate countries Türkiye, North Macedonia, Montenegro, Serbia, Albania, Ukraine, the Republic of Moldova, Bosnia and Herzegovina, as well …",
-          "t": "30:50",
-          "pageUrl": "https://transcripts.un.org/en/ga/c5/81/11?t=30:50"
-        },
-        {
-          "date": "2026-10-01",
-          "country": "EU",
-          "text": "Mr. President, I have the honor to speak on behalf of the European Union and its member states. The candidate countries North Macedonia, Montenegro, Albania, the Republic of Moldova, and Bosnia and Herzegovina align themselves with this …",
-          "t": "18:10",
-          "pageUrl": "https://transcripts.un.org/en/ga/81/16?t=18:10"
-        },
-        {
-          "date": "2026-09-26",
-          "country": "EU",
-          "text": "Thank you, Mr. President. Mr. President, Madam Executive Director, Ministers, Excellencies, Distinguished Delegates, I have the honor to speak on behalf of the European Union and its member states, Albania, Armenia, Iceland, Montenegro, …",
-          "t": "190:07",
-          "pageUrl": "https://transcripts.un.org/en/asset/k1x/k1xqwpgerg?t=3:10:07"
-        },
-        {
-          "date": "2026-06-23",
-          "country": "Montenegro",
-          "text": "Thank you, Madam President. We thank the Executive Director for the update on UN Women's engagement in the UNAID Initiative. Montenegro supports efforts to make the organizations more efficient and responsive. In the current financial …",
-          "t": "27:08",
-          "pageUrl": "https://transcripts.un.org/en/asset/k18/k1802pumad?t=27:08"
-        }
-      ]
-    },
-    {
-      "id": "mkd",
-      "name": "North Macedonia",
-      "lon": 21.7,
-      "lat": 41.6,
-      "volume": 1,
-      "level": "standard",
-      "trend": [
-        0,
-        0,
-        1,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0
-      ],
-      "top": "Thank you, Chair, for giving me the floor. I have the honor to speak on behalf of the European Union and its member states. The candidate countries North Macedonia, Montenegro, Albania, Ukraine, the Republic of Moldova, Bosnia and …",
-      "briefings": [],
-      "leadership": [],
-      "sc": [],
-      "onOcha": [
-        {
-          "date": "2026-10-22",
-          "country": "EU",
-          "text": "Thank you, Chair, for giving me the floor. I have the honor to speak on behalf of the European Union and its member states. The candidate countries North Macedonia, Montenegro, Albania, Ukraine, the Republic of Moldova, Bosnia and …",
-          "t": "170:02",
-          "pageUrl": "https://transcripts.un.org/en/ga/c6/81/25?t=2:50:02"
-        },
-        {
-          "date": "2026-11-16",
-          "country": "EU",
-          "text": "Madam Chair, I have the honour to speak on behalf of the European Union and its member states. The candidate countries Türkiye, North Macedonia, Montenegro, Serbia, Albania, Ukraine, the Republic of Moldova, Bosnia and Herzegovina, as well …",
-          "t": "30:50",
-          "pageUrl": "https://transcripts.un.org/en/ga/c5/81/11?t=30:50"
-        },
-        {
-          "date": "2026-10-01",
-          "country": "EU",
-          "text": "Mr. President, I have the honor to speak on behalf of the European Union and its member states. The candidate countries North Macedonia, Montenegro, Albania, the Republic of Moldova, and Bosnia and Herzegovina align themselves with this …",
-          "t": "18:10",
-          "pageUrl": "https://transcripts.un.org/en/ga/81/16?t=18:10"
-        }
-      ]
-    },
-    {
       "id": "global",
       "name": "Global / not country-specific",
       "lon": null,
       "lat": null,
-      "volume": 75,
+      "volume": 79,
       "level": "elevated",
       "trend": [
-        16,
-        58,
-        34,
-        16,
-        48,
-        22,
-        29,
-        13,
-        6,
+        15,
+        71,
+        20,
+        19,
+        45,
+        23,
+        30,
+        9,
+        9,
         21,
-        26,
-        17
+        25,
+        19
       ],
       "top": "… for example, by developing triggers for funding to be released in anticipation of forecasted events. So since 2020, OCHA has been turning forecasts into action by identifying triggers to release funding and pre-agreeing the actions. The …",
       "briefings": [
@@ -8901,6 +9134,13 @@
           "pageUrl": "https://transcripts.un.org/en/asset/k1q/k1qt9vfgcl?t=4:10"
         },
         {
+          "date": "2026-12-03",
+          "country": "South Korea",
+          "text": "… coordination among states, ship owners, and seafarers organizations is also crucial to facilitating safe crew relief and emergency evacuations during hostilities. We also strongly support the complementary mandates of the IMO and the ILO. …",
+          "t": "170:42",
+          "pageUrl": "https://transcripts.un.org/en/sc/10282?t=2:50:42"
+        },
+        {
           "date": "2026-12-02",
           "country": "United Kingdom",
           "text": "… More than 22 million people need assistance, and more than 380,000 have been displaced since August alone. As Emergency Relief Coordinator Tom Fletcher said during his recent visit, “the scale of humanitarian need is immense.” In Tais, …",
@@ -9517,6 +9757,13 @@
           "pageUrl": "https://transcripts.un.org/en/sc/10167?t=1:46"
         },
         {
+          "date": "2026-12-03",
+          "country": "DR Congo",
+          "text": "… the issue of protecting seafarers and maritime security. We also wish to take this opportunity to pay tribute to the Secretary-General of the United Nations, Mr. Antonio Guterres. We welcome the participation of the Foreign Affairs Minister …",
+          "t": "123:00",
+          "pageUrl": "https://transcripts.un.org/en/sc/10282?t=2:03:00"
+        },
+        {
           "date": "2026-12-02",
           "country": "Russia",
           "text": "… conducted by the Latvian delegation when they presided over the Council in November. We thank the Special Envoy, the Secretary-General Hans Grundberg, and the Assistant Secretary-General for Humanitarian Affairs, Mohammed Yahya, for their …",
@@ -9881,6 +10128,20 @@
           "pageUrl": "https://transcripts.un.org/en/asset/k12/k1245mo77w?t=1:41:42"
         },
         {
+          "date": "2026-12-03",
+          "country": "Nuclear Ban US",
+          "text": "… President and distinguished delegates. Thank you for the opportunity to contribute to this discussion about Article V of the Treaty. My name is Timon Wallace, and I am the Executive Director of Nuclear Ban US, which is a small NGO …",
+          "t": "69:15",
+          "pageUrl": "https://transcripts.un.org/en/asset/k14/k14sabshxh?t=1:09:15"
+        },
+        {
+          "date": "2026-12-03",
+          "country": "Pakistan",
+          "text": "… for organizing today's high-level open debate on a topic which has gained increasing relevance for the protection of human rights and international peace and security. Your presence, Honorable President, reflects the cardinal importance …",
+          "t": "72:46",
+          "pageUrl": "https://transcripts.un.org/en/sc/10282?t=1:12:46"
+        },
+        {
           "date": "2026-12-02",
           "country": "Japan",
           "text": "… Chair, Ambassador, for your very kind introduction. So, as introduced, I've been directly involved in the follow-up of the Kyoto Declaration to strengthen regional cooperation and working on capacity building. So drawing on this experience, …",
@@ -9912,8 +10173,8 @@
           "date": "2026-12-01",
           "country": "Assistant Professor",
           "text": "Yes, greetings, everyone. Greetings, I hope you are well. The title of my talk. Today is \"Land as a Pillar of Reparations: Historical Injustice, Resilience, and Territorial Claims Among People of African Descent.\" But first, I want to thank …",
-          "t": "49:12",
-          "pageUrl": "https://transcripts.un.org/en/asset/k1z/k1zv9gepir?t=49:12"
+          "t": "12:35",
+          "pageUrl": "https://transcripts.un.org/en/asset/k1z/k1zv9gepir?t=12:35"
         },
         {
           "date": "2026-11-30",
