@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T09:26:10.548Z",
+  "generatedAt": "2026-12-04T20:09:54.909Z",
   "dataQuality": "ok",
   "crises": [
     {
@@ -7,7 +7,7 @@
       "name": "Palestine",
       "lon": 35.2,
       "lat": 31.9,
-      "volume": 31,
+      "volume": 34,
       "level": "elevated",
       "trend": [
         0,
@@ -21,7 +21,7 @@
         7,
         7,
         3,
-        12
+        15
       ],
       "top": "… that is devastating. And your story, I think, brings reality to what's happening on the ground. Last year, the Emergency Relief Coordinator spoke here, and he feared that we will meet again to think about new words to describe the suffering …",
       "briefings": [
@@ -427,6 +427,13 @@
         }
       ],
       "onOcha": [
+        {
+          "date": "2026-12-04",
+          "country": "FAO",
+          "text": "… concentrated on those elements that are embedded within the interagency humanitarian needs and response plans that OCHA does such an incredible job of coordinating on our collective behalf. But we also have emergency requirements in …",
+          "t": "39:39",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-12-04?t=39:39"
+        },
         {
           "date": "2026-11-30",
           "country": "Russia",
@@ -924,7 +931,7 @@
       "name": "Yemen",
       "lon": 48,
       "lat": 15,
-      "volume": 20,
+      "volume": 24,
       "level": "elevated",
       "trend": [
         7,
@@ -938,10 +945,19 @@
         6,
         2,
         1,
-        7
+        11
       ],
       "top": "… the Special Envoy for his sobering briefing and his tireless efforts to advance a political path for Yemen. So this is OCHA's sixth briefing to this Council this year on Yemen, and I wish I could report a more positive shift, but the …",
       "briefings": [
+        {
+          "date": "2026-12-04",
+          "speaker": "Spokesperson (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson",
+          "text": "… Thani, Emir of the State of Qatar, as well as with the country’s Prime Minister. Turning to Yemen, our colleagues at OCHA report that the first UN-organized humanitarian convoy to Taiz city since the escalation of hostilities has set off …",
+          "t": "22:32",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-12-04?t=22:32"
+        },
         {
           "date": "2026-12-02",
           "speaker": "Spokesperson (UN)",
@@ -1240,6 +1256,15 @@
           "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-08-13?t=28:53"
         },
         {
+          "date": "2026-12-04",
+          "speaker": "Spokesperson (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson",
+          "text": "… Weapons; Richard Leneine, Representative of the International Committee of the Red Cross; and the High Representative for Disarmament Affairs, Izumi Nakamitsu. Then at 2:45 PM, there will be a Security Council stakeout by members of the …",
+          "t": "20:44",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-12-04?t=20:44"
+        },
+        {
           "date": "2026-12-02",
           "speaker": "Spokesperson (UN)",
           "speakerAffiliation": "UN",
@@ -1283,24 +1308,6 @@
           "text": "… you yesterday, happy Monday nonetheless. Tomorrow, 11 o'clock, be in this room if you want to ask a question of the Secretary-General. He will be here to brief you ahead of the 81st session of the General Assembly. We will have the briefing …",
           "t": "34:48",
           "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-09-15?t=34:48"
-        },
-        {
-          "date": "2026-09-10",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "… Moving to the situation in Yemen, our colleagues there confirmed that eight UN vehicles were seized from our humanitarian hub in Mocha this morning, amid recent developments in the city. The Office for the Coordination of Humanitarian …",
-          "t": "17:06",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-09-10?t=17:06"
-        },
-        {
-          "date": "2026-12-02",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "How's it going? How are you doing? I'm okay. Getting heavy. She's the, I call her the thermostat of the house. If she's happy, everybody's happy. If she's not happy, screw. That sounds right. No, real travel. Yeah, yeah. It's not fake …",
-          "t": "28:01",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-12-02?t=28:01"
         }
       ],
       "leadership": [],
@@ -1316,6 +1323,13 @@
         }
       ],
       "onOcha": [
+        {
+          "date": "2026-12-04",
+          "country": "FAO",
+          "text": "… concentrated on those elements that are embedded within the interagency humanitarian needs and response plans that OCHA does such an incredible job of coordinating on our collective behalf. But we also have emergency requirements in …",
+          "t": "39:39",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-12-04?t=39:39"
+        },
         {
           "date": "2026-12-02",
           "country": "Latvia",
@@ -4471,6 +4485,83 @@
       ]
     },
     {
+      "id": "qat",
+      "name": "Qatar",
+      "lon": 51.2,
+      "lat": 25.4,
+      "volume": 4,
+      "level": "elevated",
+      "trend": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4
+      ],
+      "top": "… Thani, Emir of the State of Qatar, as well as with the country’s Prime Minister. Turning to Yemen, our colleagues at OCHA report that the first UN-organized humanitarian convoy to Taiz city since the escalation of hostilities has set off …",
+      "briefings": [
+        {
+          "date": "2026-12-04",
+          "speaker": "Spokesperson (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson",
+          "text": "… Thani, Emir of the State of Qatar, as well as with the country’s Prime Minister. Turning to Yemen, our colleagues at OCHA report that the first UN-organized humanitarian convoy to Taiz city since the escalation of hostilities has set off …",
+          "t": "22:32",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-12-04?t=22:32"
+        },
+        {
+          "date": "2026-12-04",
+          "speaker": "Spokesperson (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson",
+          "text": "… Weapons; Richard Leneine, Representative of the International Committee of the Red Cross; and the High Representative for Disarmament Affairs, Izumi Nakamitsu. Then at 2:45 PM, there will be a Security Council stakeout by members of the …",
+          "t": "20:44",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-12-04?t=20:44"
+        },
+        {
+          "date": "2026-12-04",
+          "speaker": "Spokesperson (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson",
+          "text": "All right, good afternoon and happy Friday. In a short while, I will be joined virtually by Rain Paulson, Director of the Food and Agriculture Organization's Emergencies and Resilience Division. He will be connecting from Rome to brief you …",
+          "t": "20:17",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-12-04?t=20:17"
+        }
+      ],
+      "leadership": [],
+      "sc": [],
+      "onOcha": [
+        {
+          "date": "2026-12-04",
+          "country": "FAO",
+          "text": "… concentrated on those elements that are embedded within the interagency humanitarian needs and response plans that OCHA does such an incredible job of coordinating on our collective behalf. But we also have emergency requirements in …",
+          "t": "39:39",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-12-04?t=39:39"
+        },
+        {
+          "date": "2026-06-25",
+          "country": "Bahrain",
+          "text": "… the State of Qatar, and the United Arab Emirates rank 2nd, 3rd, and 5th among the top donor countries according to the OCHA Financial Tracking Service for 2025. The United Arab Emirates implements sustainable support programs through a …",
+          "t": "78:55",
+          "pageUrl": "https://transcripts.un.org/en/ga/80/93?t=1:18:55"
+        },
+        {
+          "date": "2026-06-29",
+          "country": "Indonesia",
+          "text": "Your Excellencies, Co-Chair Excellencies, the Permanent Representatives of the State of Qatar and Germany to the United Nations. Distinguished panelists, ladies and gentlemen, I'm Mira Kusumarini, founder and director of Empatico Foundation …",
+          "t": "17:02",
+          "pageUrl": "https://transcripts.un.org/en/asset/k1l/k1lzio06j0?t=17:02"
+        }
+      ]
+    },
+    {
       "id": "afg",
       "name": "Afghanistan",
       "lon": 66,
@@ -6881,6 +6972,62 @@
       ]
     },
     {
+      "id": "cub",
+      "name": "Cuba",
+      "lon": -77.8,
+      "lat": 21.5,
+      "volume": 1,
+      "level": "standard",
+      "trend": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "top": "… fuel shortages and power outages disrupt water distribution, food production, health care, and sanitation. OCHA’s August 2026 monitoring report recorded water shortages affecting approximately 3.5 million people in Cuba, an increase from …",
+      "briefings": [],
+      "leadership": [],
+      "sc": [],
+      "onOcha": [
+        {
+          "date": "2026-10-27",
+          "country": "Malaysia",
+          "text": "… fuel shortages and power outages disrupt water distribution, food production, health care, and sanitation. OCHA’s August 2026 monitoring report recorded water shortages affecting approximately 3.5 million people in Cuba, an increase from …",
+          "t": "114:57",
+          "pageUrl": "https://transcripts.un.org/en/ga/81/27?t=1:54:57"
+        },
+        {
+          "date": "2026-12-04",
+          "country": "Cuba",
+          "text": "… a recent visit to Cuba in November of 2026, described the situation of the sanitary situation as being critical. Humanitarian. There is no humanitarian justification of this system. This is an act undermining the principles of the United …",
+          "t": "52:05",
+          "pageUrl": "https://transcripts.un.org/en/asset/k10/k10sws5nsu?t=52:05"
+        },
+        {
+          "date": "2026-09-26",
+          "country": "Cuba",
+          "text": "Senor President, distinguished delegates, we thank the government of the United Arab Emirates for the warm hospitality provided and for their efforts in organizing this event. Cuba joins this 15th Congress of the United Nations on crime …",
+          "t": "230:28",
+          "pageUrl": "https://transcripts.un.org/en/asset/k1m/k1mqdvzist?t=3:50:28"
+        },
+        {
+          "date": "2026-06-17",
+          "country": "Dominican Republic",
+          "text": "Madam President, Executive Director, distinguished delegates, it's my honor to make this statement on behalf of Antigua and Barbuda, Cuba, El Salvador, Guatemala, Mexico, Panama, and my own country, the Dominican Republic. As we approach …",
+          "t": "17:55",
+          "pageUrl": "https://transcripts.un.org/en/asset/k1n/k1n5lmbspn?t=17:55"
+        }
+      ]
+    },
+    {
       "id": "che",
       "name": "Switzerland",
       "lon": 8.2,
@@ -7767,6 +7914,48 @@
       ]
     },
     {
+      "id": "cmr",
+      "name": "Cameroon",
+      "lon": 12.5,
+      "lat": 5.7,
+      "volume": 1,
+      "level": "standard",
+      "trend": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "top": "… regions, delivering hygiene supplies, first aid kits, and foods. And now turning to Cameroon, Tom Fletcher, the Emergency Relief Coordinator, has allocated $1 million from the UN Center Emergency Response Fund to support the cholera …",
+      "briefings": [],
+      "leadership": [],
+      "sc": [],
+      "onOcha": [
+        {
+          "date": "2026-08-14",
+          "country": "UN",
+          "text": "… regions, delivering hygiene supplies, first aid kits, and foods. And now turning to Cameroon, Tom Fletcher, the Emergency Relief Coordinator, has allocated $1 million from the UN Center Emergency Response Fund to support the cholera …",
+          "t": "59:12",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-08-14?t=59:12"
+        },
+        {
+          "date": "2026-12-03",
+          "country": "Moderator",
+          "text": "… you our five panelists. First, Madame Angélique Gouzié, directrice des normes. Who is working within the Ministry of Labor and Social Security of Cameroon. Welcome to you. We also have Mr. Festo Fute. At the Prime Minister Office from the …",
+          "t": "0:13",
+          "pageUrl": "https://transcripts.un.org/en/asset/k19/k19nkvx2sa?t=0:13"
+        }
+      ]
+    },
+    {
       "id": "rwa",
       "name": "Rwanda",
       "lon": 29.9,
@@ -7804,189 +7993,11 @@
       "onOcha": []
     },
     {
-      "id": "sle",
-      "name": "Sierra Leone",
-      "lon": -11.8,
-      "lat": 8.5,
-      "volume": 1,
-      "level": "standard",
-      "trend": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1
-      ],
-      "top": "… has been shared with you. The Secretary-General also held a bilateral meeting with Foreign Minister Wang Yi. The Deputy Secretary-General, Amina Mohammed, will be arriving shortly in Sierra Leone at the invitation of the Government to …",
-      "briefings": [
-        {
-          "date": "2026-07-17",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "… has been shared with you. The Secretary-General also held a bilateral meeting with Foreign Minister Wang Yi. The Deputy Secretary-General, Amina Mohammed, will be arriving shortly in Sierra Leone at the invitation of the Government to …",
-          "t": "2:37",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-17?t=2:37"
-        }
-      ],
-      "leadership": [],
-      "sc": [],
-      "onOcha": [
-        {
-          "date": "2026-11-30",
-          "country": "Uruguay",
-          "text": "Thank you, Mr. Chair. I have the honor to speak on behalf of the Group of 77 and China on agenda item 138, proposed program budget for 2027 concerning the request for a subvention to the residual Special Court for Sierra Leone. The Group …",
-          "t": "22:36",
-          "pageUrl": "https://transcripts.un.org/en/ga/c5/81/13?t=22:36"
-        }
-      ]
-    },
-    {
-      "id": "khm",
-      "name": "Cambodia",
-      "lon": 105,
-      "lat": 12.6,
-      "volume": 1,
-      "level": "standard",
-      "trend": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0
-      ],
-      "top": "… reconciliation and recovery, lessons from Colombia and Cambodia. Before proceeding further, I should like to submit for your consideration the adoption of the agenda as set out in the concept note circulated for today's meeting. I see no …",
-      "briefings": [],
-      "leadership": [],
-      "sc": [],
-      "onOcha": [
-        {
-          "date": "2026-07-29",
-          "country": "Morocco",
-          "text": "… reconciliation and recovery, lessons from Colombia and Cambodia. Before proceeding further, I should like to submit for your consideration the adoption of the agenda as set out in the concept note circulated for today's meeting. I see no …",
-          "t": "0:30",
-          "pageUrl": "https://transcripts.un.org/en/asset/k1l/k1ls9dbep2?t=0:30"
-        },
-        {
-          "date": "2026-11-23",
-          "country": "Uruguay",
-          "text": "Thank you, Mr. Chair. Good morning. I have the honor to deliver this statement on behalf of the Group of 77 and China on the request for a subvention to the Extraordinary Chambers in the Courts of Cambodia under agenda item 138. The group …",
-          "t": "28:02",
-          "pageUrl": "https://transcripts.un.org/en/ga/c5/81/12?t=28:02"
-        },
-        {
-          "date": "2026-07-29",
-          "country": "Colombia",
-          "text": "Allow me to extend my special greetings to His Excellency Mr. Omar J. Lall, Chair of the United Nations Peacebuilding Commission, His Excellency Mr. Chan Sophian, Deputy Permanent Representative of Cambodia to the United Nations, Ms. Kazumi …",
-          "t": "16:57",
-          "pageUrl": "https://transcripts.un.org/en/asset/k1l/k1ls9dbep2?t=16:57"
-        }
-      ]
-    },
-    {
-      "id": "alb",
-      "name": "Albania",
-      "lon": 20,
-      "lat": 41,
-      "volume": 1,
-      "level": "standard",
-      "trend": [
-        0,
-        0,
-        2,
-        0,
-        0,
-        2,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0
-      ],
-      "top": "Thank you, Chair, for giving me the floor. I have the honor to speak on behalf of the European Union and its member states. The candidate countries North Macedonia, Montenegro, Albania, Ukraine, the Republic of Moldova, Bosnia and …",
-      "briefings": [],
-      "leadership": [],
-      "sc": [],
-      "onOcha": [
-        {
-          "date": "2026-10-22",
-          "country": "EU",
-          "text": "Thank you, Chair, for giving me the floor. I have the honor to speak on behalf of the European Union and its member states. The candidate countries North Macedonia, Montenegro, Albania, Ukraine, the Republic of Moldova, Bosnia and …",
-          "t": "170:02",
-          "pageUrl": "https://transcripts.un.org/en/ga/c6/81/25?t=2:50:02"
-        },
-        {
-          "date": "2026-11-16",
-          "country": "EU",
-          "text": "Madam Chair, I have the honour to speak on behalf of the European Union and its member states. The candidate countries Türkiye, North Macedonia, Montenegro, Serbia, Albania, Ukraine, the Republic of Moldova, Bosnia and Herzegovina, as well …",
-          "t": "30:50",
-          "pageUrl": "https://transcripts.un.org/en/ga/c5/81/11?t=30:50"
-        },
-        {
-          "date": "2026-10-19",
-          "country": "EU",
-          "text": "Thank you, President. Madam Executive Director, Ministers, Excellencies, distinguished delegates, ladies and gentlemen. I have the honor to speak on behalf of the European Union and its member states. Albania, Bosnia and Herzegovina, …",
-          "t": "99:37",
-          "pageUrl": "https://transcripts.un.org/en/asset/k1g/k1ge15pjyc?t=1:39:37"
-        },
-        {
-          "date": "2026-10-01",
-          "country": "EU",
-          "text": "Mr. President, I have the honor to speak on behalf of the European Union and its member states. The candidate countries North Macedonia, Montenegro, Albania, the Republic of Moldova, and Bosnia and Herzegovina align themselves with this …",
-          "t": "18:10",
-          "pageUrl": "https://transcripts.un.org/en/ga/81/16?t=18:10"
-        },
-        {
-          "date": "2026-09-26",
-          "country": "EU",
-          "text": "Thank you, Mr. President. Mr. President, Madam Executive Director, Ministers, Excellencies, Distinguished Delegates, I have the honor to speak on behalf of the European Union and its member states, Albania, Armenia, Iceland, Montenegro, …",
-          "t": "190:07",
-          "pageUrl": "https://transcripts.un.org/en/asset/k1x/k1xqwpgerg?t=3:10:07"
-        },
-        {
-          "date": "2026-07-21",
-          "country": "Albania",
-          "text": "… remarks in its national capacity. Albania remains deeply concerned by the evolving threat landscape in the sphere of information and communication technologies. The current environment is characterized by increasingly sophisticated, …",
-          "t": "52:34",
-          "pageUrl": "https://transcripts.un.org/en/asset/k1t/k1taz4l7ox?t=52:34"
-        },
-        {
-          "date": "2026-06-24",
-          "country": "Switzerland",
-          "text": "Vice President, distinguished members and observers of the Board, dear colleagues, I deliver this statement on behalf of Albania, Australia, Belgium, Canada, Croatia, Denmark, Finland, France, Germany, Iceland, Ireland, Kingdom of the …",
-          "t": "22:55",
-          "pageUrl": "https://transcripts.un.org/en/asset/k1j/k1j4ujp34q?t=22:55"
-        },
-        {
-          "date": "2026-06-23",
-          "country": "Albania",
-          "text": "Thank you, Mr. President. At the outset, I would like to thank the Executive Director, Ms. Sima Bahus, for the comprehensive presentation of the annual report and the achievements delivered under the 2022-2025 Strategic Plan. Albania …",
-          "t": "51:03",
-          "pageUrl": "https://transcripts.un.org/en/asset/k16/k1600irpix?t=51:03"
-        }
-      ]
-    },
-    {
       "id": "global",
       "name": "Global / not country-specific",
       "lon": null,
       "lat": null,
-      "volume": 79,
+      "volume": 83,
       "level": "elevated",
       "trend": [
         15,
@@ -8000,7 +8011,7 @@
         9,
         21,
         25,
-        19
+        23
       ],
       "top": "… for example, by developing triggers for funding to be released in anticipation of forecasted events. So since 2020, OCHA has been turning forecasts into action by identifying triggers to release funding and pre-agreeing the actions. The …",
       "briefings": [
@@ -9757,6 +9768,13 @@
           "pageUrl": "https://transcripts.un.org/en/sc/10167?t=1:46"
         },
         {
+          "date": "2026-12-04",
+          "country": "GA",
+          "text": "… segment, and a plenary segment. I will now make a statement on behalf of the President of the General Assembly. Mr. Secretary-General, Excellencies, Distinguished Delegates, I am pleased to deliver these remarks on behalf of the President …",
+          "t": "22:33",
+          "pageUrl": "https://transcripts.un.org/en/asset/k1b/k1bws8wjay?t=22:33"
+        },
+        {
           "date": "2026-12-03",
           "country": "DR Congo",
           "text": "… the issue of protecting seafarers and maritime security. We also wish to take this opportunity to pay tribute to the Secretary-General of the United Nations, Mr. Antonio Guterres. We welcome the participation of the Foreign Affairs Minister …",
@@ -10107,6 +10125,20 @@
           "pageUrl": "https://transcripts.un.org/en/sc/10167?t=1:03:58"
         },
         {
+          "date": "2026-12-04",
+          "country": "UNODC",
+          "text": "… many familiar faces. And for those who may not know me, my name is Matteo Pasquali and I'm the Deputy Representative of the Office of the United Nations Office on Drugs and Crime in New York. And I'm immensely delighted that you decided to …",
+          "t": "20:43",
+          "pageUrl": "https://transcripts.un.org/en/asset/k13/k13fmz6rtq?t=20:43"
+        },
+        {
+          "date": "2026-12-04",
+          "country": "South Korea",
+          "text": "Thank you, Matteo. At the outset, I would like to congratulate UNODC on the launch of the ninth edition of the Global Report. With data from 152 countries, this report remains the most comprehensive evidence base we have on trafficking …",
+          "t": "74:29",
+          "pageUrl": "https://transcripts.un.org/en/asset/k13/k13fmz6rtq?t=1:14:29"
+        },
+        {
           "date": "2026-12-03",
           "country": "Mexico",
           "text": "… person who chairs the Standing Intergovernmental Working Group on the Improving the Governance and Financial Situation of UNODC, FINGOV, to report to both commissions on the work that has been done in the course of the year. I am very …",
@@ -10140,6 +10172,13 @@
           "text": "… for organizing today's high-level open debate on a topic which has gained increasing relevance for the protection of human rights and international peace and security. Your presence, Honorable President, reflects the cardinal importance …",
           "t": "72:46",
           "pageUrl": "https://transcripts.un.org/en/sc/10282?t=1:12:46"
+        },
+        {
+          "date": "2026-12-03",
+          "country": "Cornell University",
+          "text": "Wonderful to be here. My name's Joseph Amseli. the director of the Soil Health Program at Cornell University. And today I'm going to be providing a short overview of soil health compaction, some of the key challenges and opportunities that …",
+          "t": "21:35",
+          "pageUrl": "https://transcripts.un.org/en/asset/k17/k17c3msy31?t=21:35"
         },
         {
           "date": "2026-12-02",
