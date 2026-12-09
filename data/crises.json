@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T22:53:05.883Z",
+  "generatedAt": "2026-12-09T08:52:12.688Z",
   "dataQuality": "ok",
   "crises": [
     {
@@ -10,15 +10,15 @@
       "volume": 32,
       "level": "elevated",
       "trend": [
-        1,
-        6,
         4,
         4,
-        6,
-        6,
-        1,
+        4,
         3,
-        11,
+        7,
+        5,
+        3,
+        4,
+        8,
         5,
         12,
         3
@@ -940,12 +940,12 @@
         8,
         2,
         1,
+        10,
+        5,
+        3,
+        2,
         7,
-        6,
-        4,
-        2,
-        2,
-        10
+        4
       ],
       "top": "… the Special Envoy for his sobering briefing and his tireless efforts to advance a political path for Yemen. So this is OCHA's sixth briefing to this Council this year on Yemen, and I wish I could report a more positive shift, but the …",
       "briefings": [
@@ -1550,10 +1550,10 @@
       "volume": 18,
       "level": "elevated",
       "trend": [
-        0,
+        2,
+        5,
+        4,
         7,
-        0,
-        11,
         1,
         4,
         7,
@@ -2315,8 +2315,8 @@
       "volume": 11,
       "level": "elevated",
       "trend": [
-        6,
-        1,
+        7,
+        0,
         0,
         7,
         0,
@@ -2733,8 +2733,8 @@
       "volume": 10,
       "level": "elevated",
       "trend": [
-        0,
         1,
+        0,
         0,
         0,
         0,
@@ -2894,13 +2894,13 @@
         0,
         0,
         5,
-        5,
-        2,
+        6,
+        1,
         2,
         0,
-        2,
-        1,
-        6
+        3,
+        4,
+        2
       ],
       "top": "No, it is here in New York. Okay. But our colleagues at OCHA will be delighted to give you more details.",
       "briefings": [
@@ -3220,15 +3220,6 @@
           "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-06-23?t=0:05"
         },
         {
-          "date": "2026-06-11",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "… Happy to be back with you. Just a programming note, 3 PM today in the Chamber of the Economic and Social Council, the Secretary-General will deliver remarks on the launch of the Muscat Plan of Action. Which for those of you who don't know …",
-          "t": "0:10",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-06-11?t=0:10"
-        },
-        {
           "date": "2026-12-02",
           "speaker": "Spokesperson (UN)",
           "speakerAffiliation": "UN",
@@ -3263,6 +3254,15 @@
           "text": "… cold room. This morning, the Secretary General delivered remarks at the high level event marking the 25th anniversary of the Durban Declaration and Program of Action. He stressed that the fight against racism and the fight against …",
           "t": "29:28",
           "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-09-28?t=29:28"
+        },
+        {
+          "date": "2026-09-09",
+          "speaker": "Spokesperson (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson",
+          "text": "… is, but I'm not. Yeah. Yeah, Benno is much more qualified for that, too. No, no, I see. You've missed the best part of the hair discussion. Good afternoon to you all. In a short while, we will be joined by Leela Peters Yaha, who is, you …",
+          "t": "27:07",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-09-09?t=27:07"
         }
       ],
       "leadership": [],
@@ -3477,8 +3477,8 @@
         1,
         0,
         5,
-        1,
-        3
+        4,
+        0
       ],
       "top": "… of Latvia to the United Nations, and she'll be here because she will be the President of the Security Council for the month of November. She'll speak to you about the of work. That briefing will be in person only, so if you want to ask …",
       "briefings": [
@@ -3726,11 +3726,11 @@
         1,
         0,
         0,
-        0,
         1,
         0,
-        2,
-        5,
+        0,
+        3,
+        4,
         0,
         0,
         0
@@ -3856,11 +3856,11 @@
         1,
         1,
         1,
-        0,
         2,
         0,
-        2,
-        3,
+        0,
+        4,
+        1,
         1
       ],
       "top": "… 412,000 people remain displaced across the country, including some 30,000 people still living in collective shelters. OCHA warns that humanitarian needs remain high. Many displaced and returning families continue to face financial pressures …",
@@ -4077,10 +4077,10 @@
         0,
         0,
         4,
-        0,
         1,
         0,
-        1
+        1,
+        0
       ],
       "top": "… complications. Ebola infection during pregnancy remains associated with almost universal fetal loss. OCHA stresses that restoring community confidence is key. Together with the Ministry of Public Health, the World Health Organization, and …",
       "briefings": [
@@ -4809,8 +4809,8 @@
       "volume": 4,
       "level": "elevated",
       "trend": [
-        0,
-        2,
+        1,
+        1,
         1,
         1,
         0,
@@ -4819,8 +4819,8 @@
         0,
         0,
         0,
-        0,
-        4
+        1,
+        3
       ],
       "top": "… good afternoon. In a short while, we will be joined remotely from Mogadishu by Gemma Connell, who is the Director of OCHA’s Crisis Response Division. She’ll brief you on the humanitarian situation in Somalia, including the challenges facing …",
       "briefings": [
@@ -5423,7 +5423,7 @@
       "volume": 4,
       "level": "elevated",
       "trend": [
-        2,
+        1,
         1,
         2,
         0,
@@ -5431,8 +5431,8 @@
         0,
         0,
         1,
-        1,
         2,
+        1,
         0,
         1
       ],
@@ -5852,15 +5852,15 @@
       "trend": [
         0,
         0,
-        2,
-        6,
+        7,
+        1,
         2,
         1,
         0,
         0,
         0,
-        2,
-        1,
+        3,
+        0,
         0
       ],
       "top": "I would, our OCHA colleagues have very useful and extensive web pages with all the money issues are found. We can share the link with you. Okay, Abu Sufyan.",
@@ -7185,8 +7185,8 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0,
         0,
         0,
@@ -7287,13 +7287,6 @@
           "text": "Thank you, Madam President, Madam Executive Director, distinguished members of the Executive Board and observers. I deliver this statement on behalf of Australia, Armenia, Belgium, Bulgaria, Canada, Croatia, the Czech Republic, Denmark, …",
           "t": "19:21",
           "pageUrl": "https://transcripts.un.org/en/asset/k18/k1802pumad?t=19:21"
-        },
-        {
-          "date": "2026-06-11",
-          "country": "Armenia",
-          "text": "Thank you, Mr. President, Madam Executive Director, colleagues. I would like to thank Executive Director Geita for her presentation and for her outstanding leadership in guiding UNFPA's crucial work. Armenia reaffirms its strong support for …",
-          "t": "39:28",
-          "pageUrl": "https://transcripts.un.org/en/asset/k19/k19nkqrbaw?t=39:28"
         }
       ]
     },
@@ -7305,13 +7298,13 @@
       "volume": 1,
       "level": "standard",
       "trend": [
-        1,
-        5,
         3,
-        1,
-        1,
-        2,
         4,
+        2,
+        1,
+        1,
+        3,
+        3,
         0,
         0,
         0,
@@ -7700,8 +7693,8 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0,
         0
       ],
@@ -7819,8 +7812,8 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0
       ],
       "top": "… within its various institutions. Morocco also renews its support for the pivotal role of the United Nations Relief and Works Agency for Palestine Refugees in the Near East, UNRWA. In keeping with its approach of supporting initiatives aimed …",
@@ -7946,18 +7939,18 @@
       "volume": 87,
       "level": "elevated",
       "trend": [
-        50,
-        50,
-        15,
+        56,
+        41,
+        17,
+        40,
         29,
-        35,
-        28,
-        21,
-        9,
-        20,
-        19,
+        26,
         18,
-        26
+        7,
+        19,
+        26,
+        17,
+        20
       ],
       "top": "… for example, by developing triggers for funding to be released in anticipation of forecasted events. So since 2020, OCHA has been turning forecasts into action by identifying triggers to release funding and pre-agreeing the actions. The …",
       "briefings": [
@@ -12085,34 +12078,6 @@
           "text": "Well, first of all, a big thanks to all of you. I think when we have these exchanges, we learn from each other, including, I think, I hope my colleagues have taken good note of some of the arguments that you have given to us to make even a …",
           "t": "71:58",
           "pageUrl": "https://transcripts.un.org/en/asset/k18/k183hg21fy?t=1:11:58"
-        },
-        {
-          "date": "2026-06-11",
-          "country": "Poland",
-          "text": "Honorable Chair, distinguished delegates, at the outset on behalf of the Polish delegation, let me congratulate you, Mr. Chair, and all the members of the Bureau on your election and wish you a constructive and successful session. We would …",
-          "t": "28:17",
-          "pageUrl": "https://transcripts.un.org/en/asset/k17/k17mimt2me?t=28:17"
-        },
-        {
-          "date": "2026-06-11",
-          "country": "Saudi Arabia",
-          "text": "Thank you. Good afternoon, distinguished delegates. My name is Mashallah Shememry. I'm the managing director for the Center for Space Futures. The center is a global platform established by the Saudi Space Agency in collaboration with the …",
-          "t": "140:15",
-          "pageUrl": "https://transcripts.un.org/en/asset/k17/k17mimt2me?t=2:20:15"
-        },
-        {
-          "date": "2026-06-11",
-          "country": "UNFPA",
-          "text": "Good morning. Ni hao. Salaam alaikum. Buongiorno. Mr. President, Excellencies, distinguished members of the board, it is A pleasure to join you for this annual session of the Executive Board and to present my first annual report as …",
-          "t": "3:47",
-          "pageUrl": "https://transcripts.un.org/en/asset/k19/k19nkqrbaw?t=3:47"
-        },
-        {
-          "date": "2026-06-11",
-          "country": "UNFPA",
-          "text": "… much, Mr. President, Excellencies, and distinguished delegates. I'm pleased to provide remarks at this formal session of the Executive Board on UNFPA country programmes and related matters. Today we have two country programme extensions …",
-          "t": "68:19",
-          "pageUrl": "https://transcripts.un.org/en/asset/k1d/k1dyiq6sqz?t=1:08:19"
         }
       ]
     }
