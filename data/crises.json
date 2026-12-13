@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T09:00:48.019Z",
+  "generatedAt": "2026-12-13T03:38:57.225Z",
   "dataQuality": "ok",
   "crises": [
     {
@@ -7,7 +7,7 @@
       "name": "Palestine",
       "lon": 35.2,
       "lat": 31.9,
-      "volume": 28,
+      "volume": 27,
       "level": "elevated",
       "trend": [
         4,
@@ -260,15 +260,6 @@
           "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-01?t=42:53"
         },
         {
-          "date": "2026-06-15",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "… and sustained humanitarian access to all who for all who need it. Turning to the occupied Palestinian Territory, our OCHA colleagues report multiple incidents of airstrikes, shelling, and gunfire in populated areas over the weekend. On …",
-          "t": "45:03",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-06-15?t=45:03"
-        },
-        {
           "date": "2026-11-19",
           "speaker": "Spokesperson (UN)",
           "speakerAffiliation": "UN",
@@ -384,6 +375,15 @@
           "text": "… we good? Great. Good afternoon. Today, I will be joined here by our guests, Naveed Hanif, Assistant Secretary General for Economic Development, and Vincenzo Acquaro, Chief of Digital Government Branch, Division of Public Institutions and …",
           "t": "22:14",
           "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-11-19?t=22:14"
+        },
+        {
+          "date": "2026-11-17",
+          "speaker": "Spokesperson (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson",
+          "text": "… We'll get started now, and other people can join in as they so choose. Tomorrow, my guest will be Lee Jun-hwa, Under-Secretary-General for Economic and Social Affairs. and Secretary General of the 2026 UN Water Conference, as well as the …",
+          "t": "0:50",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-11-17?t=0:50"
         }
       ],
       "leadership": [
@@ -931,7 +931,7 @@
       "name": "Yemen",
       "lon": 48,
       "lat": 15,
-      "volume": 18,
+      "volume": 17,
       "level": "elevated",
       "trend": [
         1,
@@ -3542,15 +3542,6 @@
           "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-02?t=4:35"
         },
         {
-          "date": "2026-06-15",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "… and critical civilian infrastructure. The attacks also impacted spiritual and cultural landmarks. The Humanitarian Coordinator for Ukraine, Matthias Schmale, said that beyond the tragic loss of life and destruction of homes, damage to sites …",
-          "t": "47:23",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-06-15?t=47:23"
-        },
-        {
           "date": "2026-11-17",
           "speaker": "Spokesperson (UN)",
           "speakerAffiliation": "UN",
@@ -5781,11 +5772,74 @@
       ]
     },
     {
+      "id": "mex",
+      "name": "Mexico",
+      "lon": -102.5,
+      "lat": 23.6,
+      "volume": 3,
+      "level": "elevated",
+      "trend": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "top": "… of the core missions of the United Nations. Mexico recognizes the work of the thousands of humanitarian workers who in OCHA, the UNHCR, the World Food Programme, UNICEF, and other agencies are making this possible, often at the risk of …",
+      "briefings": [],
+      "leadership": [],
+      "sc": [],
+      "onOcha": [
+        {
+          "date": "2026-12-09",
+          "country": "Mexico",
+          "text": "… of the core missions of the United Nations. Mexico recognizes the work of the thousands of humanitarian workers who in OCHA, the UNHCR, the World Food Programme, UNICEF, and other agencies are making this possible, often at the risk of …",
+          "t": "14:25",
+          "pageUrl": "https://transcripts.un.org/en/ga/81/51?t=14:25"
+        },
+        {
+          "date": "2026-12-03",
+          "country": "Mexico",
+          "text": "Thank you, Florian. Thank you, the Executive Director Melissa Park as well. Let me begin by thanking Austria International Campaign to Abolish Nuclear Weapons, ACICAN, for co-organizing together with Mexico, my country, this timely event. …",
+          "t": "17:45",
+          "pageUrl": "https://transcripts.un.org/en/asset/k12/k12a8e3u6t?t=17:45"
+        },
+        {
+          "date": "2026-11-27",
+          "country": "Mexico",
+          "text": "Thank you very much indeed, Co-Chair, and a very good morning, Excellencies, colleagues. Mexico welcomes the report of the Executive Director and her team on progress made towards establishing a housing knowledge platform, as well as the …",
+          "t": "105:01",
+          "pageUrl": "https://transcripts.un.org/en/asset/k11/k11hnf5jl1?t=1:45:01"
+        },
+        {
+          "date": "2026-06-25",
+          "country": "Dominican Republic",
+          "text": "Thank you. Thank you, Mr. Chairman, distinguished executive directors, distinguished delegates. I state this on behalf of Antigua and Barbuda, Mexico, Peru, and my own country, the Dominican Republic. As we come closer to 2030, with only a …",
+          "t": "24:46",
+          "pageUrl": "https://transcripts.un.org/en/asset/k1x/k1xgn0b9l9?t=24:46"
+        },
+        {
+          "date": "2026-06-17",
+          "country": "Dominican Republic",
+          "text": "Madam President, Executive Director, distinguished delegates, it's my honor to make this statement on behalf of Antigua and Barbuda, Cuba, El Salvador, Guatemala, Mexico, Panama, and my own country, the Dominican Republic. As we approach …",
+          "t": "17:55",
+          "pageUrl": "https://transcripts.un.org/en/asset/k1n/k1n5lmbspn?t=17:55"
+        }
+      ]
+    },
+    {
       "id": "tur",
       "name": "Turkey",
       "lon": 35.2,
       "lat": 39,
-      "volume": 4,
+      "volume": 3,
       "level": "elevated",
       "trend": [
         1,
@@ -5909,12 +5963,266 @@
       ]
     },
     {
+      "id": "pak",
+      "name": "Pakistan",
+      "lon": 69.3,
+      "lat": 30.4,
+      "volume": 3,
+      "level": "elevated",
+      "trend": [
+        0,
+        0,
+        8,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      "top": "I would, our OCHA colleagues have very useful and extensive web pages with all the money issues are found. We can share the link with you. Okay, Abu Sufyan.",
+      "briefings": [
+        {
+          "date": "2026-10-07",
+          "speaker": "Spokesperson (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson",
+          "text": "I would, our OCHA colleagues have very useful and extensive web pages with all the money issues are found. We can share the link with you. Okay, Abu Sufyan.",
+          "t": "50:27",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-10-07?t=50:27"
+        },
+        {
+          "date": "2026-07-17",
+          "speaker": "Spokesperson (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson",
+          "text": "… 412,000 people remain displaced across the country, including some 30,000 people still living in collective shelters. OCHA warns that humanitarian needs remain high. Many displaced and returning families continue to face financial pressures …",
+          "t": "4:50",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-17?t=4:50"
+        },
+        {
+          "date": "2026-07-17",
+          "speaker": "Spokesperson (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson",
+          "text": "… communities in need wherever possible. Since the escalation of hostilities, nearly 840,000 people have received emergency cash assistance at least once. OCHA continues to call for the protection of civilians and for sustained humanitarian …",
+          "t": "5:10",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-17?t=5:10"
+        },
+        {
+          "date": "2026-07-15",
+          "speaker": "Spokesperson (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson",
+          "text": "… at the time, Justin Trudeau. Prime Minister Motley will continue her role as co-chair. Our colleague Tom Fletcher, the Emergency Relief Coordinator, has begun a visit to Pakistan to spotlight the growing impacts of the climate crisis and …",
+          "t": "2:17",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-15?t=2:17"
+        },
+        {
+          "date": "2026-10-05",
+          "speaker": "Spokesperson (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson",
+          "text": "All right. Good morning, everyone. The Secretary-General has left New York for a previously scheduled trip to Pakistan, where he is expected to arrive on Tuesday morning. During his visit, he will have meetings in Islamabad with senior …",
+          "t": "22:33",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-10-05?t=22:33"
+        },
+        {
+          "date": "2026-07-17",
+          "speaker": "Spokesperson (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson",
+          "text": "… be governed by a handful of countries or a handful of companies. He pointed out that few areas hold greater promise for our common future than the application of AI to sustainable development, but it won't happen if the historical …",
+          "t": "0:54",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-17?t=0:54"
+        },
+        {
+          "date": "2026-10-07",
+          "speaker": "Spokesperson (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson",
+          "text": "… and there'll be a number of briefings by them next week, some of them in person and some of them virtual. Our Secretary-General is wrapping up his visit to Pakistan. A short while ago, he concluded a meeting with Prime Minister Muhammad …",
+          "t": "30:27",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-10-07?t=30:27"
+        },
+        {
+          "date": "2026-07-17",
+          "speaker": "Spokesperson (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson",
+          "text": "… it'll be better tomorrow as well. All right. Let's get started. Happy Friday, everyone. This morning in Shanghai, the Secretary-General addressed the opening ceremony of the World Artificial Intelligence Conference. He said that artificial …",
+          "t": "0:27",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-17?t=0:27"
+        },
+        {
+          "date": "2026-10-07",
+          "speaker": "Spokesperson (GA)",
+          "speakerAffiliation": "GA",
+          "speakerFunction": "Spokesperson",
+          "text": "Okay. Thanks. I think we're still waiting for a couple of folks, but no? Okay. I'll go ahead and get started. Thanks for coming, everybody. I just wanted to take this chance to relay some of the recent activities of the GA and the …",
+          "t": "15:43",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-10-07?t=15:43"
+        },
+        {
+          "date": "2026-10-07",
+          "speaker": "Spokesperson (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson",
+          "text": "… causes and its consequences, and that'll be the inaugural briefing by special rapporteurs, and there'll be a number of briefings by them next week, some of them in person and some of them virtual. Our Secretary-General is wrapping up his …",
+          "t": "30:05",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-10-07?t=30:05"
+        },
+        {
+          "date": "2026-10-07",
+          "speaker": "Spokesperson (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson",
+          "text": "Look, the FAO is led by a Director-General who is elected and accountable to the FAO conference, which is their General Assembly. So the Secretary General has will not comment on the ongoing case. I think the Secretary General's own …",
+          "t": "52:11",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-10-07?t=52:11"
+        }
+      ],
+      "leadership": [],
+      "sc": [],
+      "onOcha": [
+        {
+          "date": "2026-10-16",
+          "country": "Uganda",
+          "text": "… the requisite experience for partnership in the UN family, considering that he also doubles as the focal point of IOM, OCHA, ICRC, IFRC and UNDRR. Additionally, Fayaz is a diplomat of Pakistan that currently serves as the coordinator of the …",
+          "t": "70:39",
+          "pageUrl": "https://transcripts.un.org/en/asset/k1i/k1iaao7gaw?t=1:10:39"
+        },
+        {
+          "date": "2026-10-06",
+          "country": "UN",
+          "text": "… As you know, the Secretary-General is in Pakistan, where today he held discussions with Muhammad Ishaq Dar, the Deputy Prime Minister and Foreign Minister of Pakistan. In a joint press stakeout afterwards, the Secretary-General said he …",
+          "t": "26:19",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-10-06?t=26:19"
+        },
+        {
+          "date": "2026-10-16",
+          "country": "Greece",
+          "text": "I thank the representative of Pakistan for the statement. I shall now make a statement in my capacity as the representative of Greece. I would like to thank Under-Secretary-General Rosemary DiCarlo for her comprehensive briefing and her …",
+          "t": "73:00",
+          "pageUrl": "https://transcripts.un.org/en/sc/10245?t=1:13:00"
+        },
+        {
+          "date": "2026-11-25",
+          "country": "Pakistan",
+          "text": "Thank you, Mr. President. In the interest of time, our statement will cover agenda items 16 and 17. Pakistan thanks the Chair and members of the Independent Oversight Advisory Committee for their report contained in document IDB.54/25, and …",
+          "t": "64:24",
+          "pageUrl": "https://transcripts.un.org/en/asset/k1c/k1c303uvmf?t=1:04:24"
+        },
+        {
+          "date": "2026-11-23",
+          "country": "Italy",
+          "text": "… Allow me to congratulate, as all the others, you and the newly elected Vice Presidents, and to thank Ambassador Malik of Pakistan and the outgoing Bureau for their leadership during the Board's 53rd session. We also warmly welcome the …",
+          "t": "143:30",
+          "pageUrl": "https://transcripts.un.org/en/asset/k1j/k1jjfofyfw?t=2:23:30"
+        },
+        {
+          "date": "2026-11-23",
+          "country": "Switzerland",
+          "text": "… I would like to begin by congratulating you on your election, and I would like to congratulate Ambassador Malik of Pakistan for the excellent way in which he led our work. On behalf of Switzerland, I would like to wish you, Lido, a happy …",
+          "t": "54:03",
+          "pageUrl": "https://transcripts.un.org/en/asset/k10/k102mr3k09?t=54:03"
+        },
+        {
+          "date": "2026-10-27",
+          "country": "Iran",
+          "text": "In the name of Allah, the most compassionate and most merciful. Thank you, Mr. President. At the outset, we thank Russia and China for their reaction to this illegal meeting. We also thank Pakistan and Somalia for their abstention vote to …",
+          "t": "91:18",
+          "pageUrl": "https://transcripts.un.org/en/sc/10253?t=1:31:18"
+        },
+        {
+          "date": "2026-10-08",
+          "country": "Challenges Forum International Secretariat",
+          "text": "… and friends, good afternoon and welcome to the Challenges Annual Forum 2026, co-hosted by the Permanent Missions of Sweden, Pakistan and Denmark. My name is Benoit Pillisier, and I serve as the Director of the Challenges Forum International …",
+          "t": "0:32",
+          "pageUrl": "https://transcripts.un.org/en/asset/k1e/k1edn7n4l8?t=0:32"
+        },
+        {
+          "date": "2026-08-19",
+          "country": "AU",
+          "text": "Madam President, I congratulate and thank Denmark for successful presidency of Security Council, for convening this important debate, and able co-chairing with Pakistan the IWG. As well, I appreciate the insightful briefing of Ms. Shamila …",
+          "t": "149:35",
+          "pageUrl": "https://transcripts.un.org/en/sc/10210?t=2:29:35"
+        }
+      ]
+    },
+    {
+      "id": "mda",
+      "name": "Moldova",
+      "lon": 28.4,
+      "lat": 47.4,
+      "volume": 3,
+      "level": "elevated",
+      "trend": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0
+      ],
+      "top": "… lead our delegation today. Allow me to introduce the member of our delegation present here in Geneva. Mr. Sergiu Rusu, Deputy Prosecutor General of the Republic of Moldova. Corina Zamfirov, Head of the Legal Department, National …",
+      "briefings": [],
+      "leadership": [],
+      "sc": [],
+      "onOcha": [
+        {
+          "date": "2026-11-17",
+          "country": "Moldova",
+          "text": "… lead our delegation today. Allow me to introduce the member of our delegation present here in Geneva. Mr. Sergiu Rusu, Deputy Prosecutor General of the Republic of Moldova. Corina Zamfirov, Head of the Legal Department, National …",
+          "t": "16:29",
+          "pageUrl": "https://transcripts.un.org/en/cat/2267?t=16:29"
+        },
+        {
+          "date": "2026-10-22",
+          "country": "EU",
+          "text": "Thank you, Chair, for giving me the floor. I have the honor to speak on behalf of the European Union and its member states. The candidate countries North Macedonia, Montenegro, Albania, Ukraine, the Republic of Moldova, Bosnia and …",
+          "t": "170:02",
+          "pageUrl": "https://transcripts.un.org/en/ga/c6/81/25?t=2:50:02"
+        },
+        {
+          "date": "2026-11-17",
+          "country": "Moldova",
+          "text": "Honourable Chair, distinguished members of the Committee, ladies and gentlemen, it's an honour for me, on behalf of the Government of Republic of Moldova, to address the Committee against Torture and present our fourth periodic report on …",
+          "t": "15:59",
+          "pageUrl": "https://transcripts.un.org/en/cat/2267?t=15:59"
+        },
+        {
+          "date": "2026-11-16",
+          "country": "EU",
+          "text": "Madam Chair, I have the honour to speak on behalf of the European Union and its member states. The candidate countries Türkiye, North Macedonia, Montenegro, Serbia, Albania, Ukraine, the Republic of Moldova, Bosnia and Herzegovina, as well …",
+          "t": "30:50",
+          "pageUrl": "https://transcripts.un.org/en/ga/c5/81/11?t=30:50"
+        },
+        {
+          "date": "2026-10-01",
+          "country": "EU",
+          "text": "Mr. President, I have the honor to speak on behalf of the European Union and its member states. The candidate countries North Macedonia, Montenegro, Albania, the Republic of Moldova, and Bosnia and Herzegovina align themselves with this …",
+          "t": "18:10",
+          "pageUrl": "https://transcripts.un.org/en/ga/81/16?t=18:10"
+        }
+      ]
+    },
+    {
       "id": "lbn",
       "name": "Lebanon",
       "lon": 35.9,
       "lat": 33.9,
-      "volume": 3,
-      "level": "elevated",
+      "volume": 2,
+      "level": "standard",
       "trend": [
         0,
         0,
@@ -6305,323 +6613,6 @@
           "text": "… with Security Council Resolution 2793. While there, the Secretary-General was also briefed by the Force Commander of the Gang Suppression Force, Before the day is over, the Secretary-General will have met with the Prime Minister. He will …",
           "t": "15:42",
           "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-06-16?t=15:42"
-        }
-      ]
-    },
-    {
-      "id": "mex",
-      "name": "Mexico",
-      "lon": -102.5,
-      "lat": 23.6,
-      "volume": 3,
-      "level": "elevated",
-      "trend": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        1,
-        1
-      ],
-      "top": "… of the core missions of the United Nations. Mexico recognizes the work of the thousands of humanitarian workers who in OCHA, the UNHCR, the World Food Programme, UNICEF, and other agencies are making this possible, often at the risk of …",
-      "briefings": [],
-      "leadership": [],
-      "sc": [],
-      "onOcha": [
-        {
-          "date": "2026-12-09",
-          "country": "Mexico",
-          "text": "… of the core missions of the United Nations. Mexico recognizes the work of the thousands of humanitarian workers who in OCHA, the UNHCR, the World Food Programme, UNICEF, and other agencies are making this possible, often at the risk of …",
-          "t": "14:25",
-          "pageUrl": "https://transcripts.un.org/en/ga/81/51?t=14:25"
-        },
-        {
-          "date": "2026-12-03",
-          "country": "Mexico",
-          "text": "Thank you, Florian. Thank you, the Executive Director Melissa Park as well. Let me begin by thanking Austria International Campaign to Abolish Nuclear Weapons, ACICAN, for co-organizing together with Mexico, my country, this timely event. …",
-          "t": "17:45",
-          "pageUrl": "https://transcripts.un.org/en/asset/k12/k12a8e3u6t?t=17:45"
-        },
-        {
-          "date": "2026-11-27",
-          "country": "Mexico",
-          "text": "Thank you very much indeed, Co-Chair, and a very good morning, Excellencies, colleagues. Mexico welcomes the report of the Executive Director and her team on progress made towards establishing a housing knowledge platform, as well as the …",
-          "t": "105:01",
-          "pageUrl": "https://transcripts.un.org/en/asset/k11/k11hnf5jl1?t=1:45:01"
-        },
-        {
-          "date": "2026-06-25",
-          "country": "Dominican Republic",
-          "text": "Thank you. Thank you, Mr. Chairman, distinguished executive directors, distinguished delegates. I state this on behalf of Antigua and Barbuda, Mexico, Peru, and my own country, the Dominican Republic. As we come closer to 2030, with only a …",
-          "t": "24:46",
-          "pageUrl": "https://transcripts.un.org/en/asset/k1x/k1xgn0b9l9?t=24:46"
-        },
-        {
-          "date": "2026-06-17",
-          "country": "Dominican Republic",
-          "text": "Madam President, Executive Director, distinguished delegates, it's my honor to make this statement on behalf of Antigua and Barbuda, Cuba, El Salvador, Guatemala, Mexico, Panama, and my own country, the Dominican Republic. As we approach …",
-          "t": "17:55",
-          "pageUrl": "https://transcripts.un.org/en/asset/k1n/k1n5lmbspn?t=17:55"
-        }
-      ]
-    },
-    {
-      "id": "pak",
-      "name": "Pakistan",
-      "lon": 69.3,
-      "lat": 30.4,
-      "volume": 3,
-      "level": "elevated",
-      "trend": [
-        0,
-        0,
-        8,
-        2,
-        0,
-        1,
-        0,
-        0,
-        0,
-        3,
-        0,
-        0
-      ],
-      "top": "I would, our OCHA colleagues have very useful and extensive web pages with all the money issues are found. We can share the link with you. Okay, Abu Sufyan.",
-      "briefings": [
-        {
-          "date": "2026-10-07",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "I would, our OCHA colleagues have very useful and extensive web pages with all the money issues are found. We can share the link with you. Okay, Abu Sufyan.",
-          "t": "50:27",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-10-07?t=50:27"
-        },
-        {
-          "date": "2026-07-17",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "… 412,000 people remain displaced across the country, including some 30,000 people still living in collective shelters. OCHA warns that humanitarian needs remain high. Many displaced and returning families continue to face financial pressures …",
-          "t": "4:50",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-17?t=4:50"
-        },
-        {
-          "date": "2026-07-17",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "… communities in need wherever possible. Since the escalation of hostilities, nearly 840,000 people have received emergency cash assistance at least once. OCHA continues to call for the protection of civilians and for sustained humanitarian …",
-          "t": "5:10",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-17?t=5:10"
-        },
-        {
-          "date": "2026-07-15",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "… at the time, Justin Trudeau. Prime Minister Motley will continue her role as co-chair. Our colleague Tom Fletcher, the Emergency Relief Coordinator, has begun a visit to Pakistan to spotlight the growing impacts of the climate crisis and …",
-          "t": "2:17",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-15?t=2:17"
-        },
-        {
-          "date": "2026-10-05",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "All right. Good morning, everyone. The Secretary-General has left New York for a previously scheduled trip to Pakistan, where he is expected to arrive on Tuesday morning. During his visit, he will have meetings in Islamabad with senior …",
-          "t": "22:33",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-10-05?t=22:33"
-        },
-        {
-          "date": "2026-07-17",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "… be governed by a handful of countries or a handful of companies. He pointed out that few areas hold greater promise for our common future than the application of AI to sustainable development, but it won't happen if the historical …",
-          "t": "0:54",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-17?t=0:54"
-        },
-        {
-          "date": "2026-10-07",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "… and there'll be a number of briefings by them next week, some of them in person and some of them virtual. Our Secretary-General is wrapping up his visit to Pakistan. A short while ago, he concluded a meeting with Prime Minister Muhammad …",
-          "t": "30:27",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-10-07?t=30:27"
-        },
-        {
-          "date": "2026-07-17",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "… it'll be better tomorrow as well. All right. Let's get started. Happy Friday, everyone. This morning in Shanghai, the Secretary-General addressed the opening ceremony of the World Artificial Intelligence Conference. He said that artificial …",
-          "t": "0:27",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-17?t=0:27"
-        },
-        {
-          "date": "2026-10-07",
-          "speaker": "Spokesperson (GA)",
-          "speakerAffiliation": "GA",
-          "speakerFunction": "Spokesperson",
-          "text": "Okay. Thanks. I think we're still waiting for a couple of folks, but no? Okay. I'll go ahead and get started. Thanks for coming, everybody. I just wanted to take this chance to relay some of the recent activities of the GA and the …",
-          "t": "15:43",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-10-07?t=15:43"
-        },
-        {
-          "date": "2026-10-07",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "… causes and its consequences, and that'll be the inaugural briefing by special rapporteurs, and there'll be a number of briefings by them next week, some of them in person and some of them virtual. Our Secretary-General is wrapping up his …",
-          "t": "30:05",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-10-07?t=30:05"
-        },
-        {
-          "date": "2026-10-07",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "Look, the FAO is led by a Director-General who is elected and accountable to the FAO conference, which is their General Assembly. So the Secretary General has will not comment on the ongoing case. I think the Secretary General's own …",
-          "t": "52:11",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-10-07?t=52:11"
-        }
-      ],
-      "leadership": [],
-      "sc": [],
-      "onOcha": [
-        {
-          "date": "2026-10-16",
-          "country": "Uganda",
-          "text": "… the requisite experience for partnership in the UN family, considering that he also doubles as the focal point of IOM, OCHA, ICRC, IFRC and UNDRR. Additionally, Fayaz is a diplomat of Pakistan that currently serves as the coordinator of the …",
-          "t": "70:39",
-          "pageUrl": "https://transcripts.un.org/en/asset/k1i/k1iaao7gaw?t=1:10:39"
-        },
-        {
-          "date": "2026-10-06",
-          "country": "UN",
-          "text": "… As you know, the Secretary-General is in Pakistan, where today he held discussions with Muhammad Ishaq Dar, the Deputy Prime Minister and Foreign Minister of Pakistan. In a joint press stakeout afterwards, the Secretary-General said he …",
-          "t": "26:19",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-10-06?t=26:19"
-        },
-        {
-          "date": "2026-10-16",
-          "country": "Greece",
-          "text": "I thank the representative of Pakistan for the statement. I shall now make a statement in my capacity as the representative of Greece. I would like to thank Under-Secretary-General Rosemary DiCarlo for her comprehensive briefing and her …",
-          "t": "73:00",
-          "pageUrl": "https://transcripts.un.org/en/sc/10245?t=1:13:00"
-        },
-        {
-          "date": "2026-11-25",
-          "country": "Pakistan",
-          "text": "Thank you, Mr. President. In the interest of time, our statement will cover agenda items 16 and 17. Pakistan thanks the Chair and members of the Independent Oversight Advisory Committee for their report contained in document IDB.54/25, and …",
-          "t": "64:24",
-          "pageUrl": "https://transcripts.un.org/en/asset/k1c/k1c303uvmf?t=1:04:24"
-        },
-        {
-          "date": "2026-11-23",
-          "country": "Italy",
-          "text": "… Allow me to congratulate, as all the others, you and the newly elected Vice Presidents, and to thank Ambassador Malik of Pakistan and the outgoing Bureau for their leadership during the Board's 53rd session. We also warmly welcome the …",
-          "t": "143:30",
-          "pageUrl": "https://transcripts.un.org/en/asset/k1j/k1jjfofyfw?t=2:23:30"
-        },
-        {
-          "date": "2026-11-23",
-          "country": "Switzerland",
-          "text": "… I would like to begin by congratulating you on your election, and I would like to congratulate Ambassador Malik of Pakistan for the excellent way in which he led our work. On behalf of Switzerland, I would like to wish you, Lido, a happy …",
-          "t": "54:03",
-          "pageUrl": "https://transcripts.un.org/en/asset/k10/k102mr3k09?t=54:03"
-        },
-        {
-          "date": "2026-10-27",
-          "country": "Iran",
-          "text": "In the name of Allah, the most compassionate and most merciful. Thank you, Mr. President. At the outset, we thank Russia and China for their reaction to this illegal meeting. We also thank Pakistan and Somalia for their abstention vote to …",
-          "t": "91:18",
-          "pageUrl": "https://transcripts.un.org/en/sc/10253?t=1:31:18"
-        },
-        {
-          "date": "2026-10-08",
-          "country": "Challenges Forum International Secretariat",
-          "text": "… and friends, good afternoon and welcome to the Challenges Annual Forum 2026, co-hosted by the Permanent Missions of Sweden, Pakistan and Denmark. My name is Benoit Pillisier, and I serve as the Director of the Challenges Forum International …",
-          "t": "0:32",
-          "pageUrl": "https://transcripts.un.org/en/asset/k1e/k1edn7n4l8?t=0:32"
-        },
-        {
-          "date": "2026-08-19",
-          "country": "AU",
-          "text": "Madam President, I congratulate and thank Denmark for successful presidency of Security Council, for convening this important debate, and able co-chairing with Pakistan the IWG. As well, I appreciate the insightful briefing of Ms. Shamila …",
-          "t": "149:35",
-          "pageUrl": "https://transcripts.un.org/en/sc/10210?t=2:29:35"
-        }
-      ]
-    },
-    {
-      "id": "mda",
-      "name": "Moldova",
-      "lon": 28.4,
-      "lat": 47.4,
-      "volume": 3,
-      "level": "elevated",
-      "trend": [
-        0,
-        1,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0,
-        3,
-        0,
-        0,
-        0
-      ],
-      "top": "… lead our delegation today. Allow me to introduce the member of our delegation present here in Geneva. Mr. Sergiu Rusu, Deputy Prosecutor General of the Republic of Moldova. Corina Zamfirov, Head of the Legal Department, National …",
-      "briefings": [],
-      "leadership": [],
-      "sc": [],
-      "onOcha": [
-        {
-          "date": "2026-11-17",
-          "country": "Moldova",
-          "text": "… lead our delegation today. Allow me to introduce the member of our delegation present here in Geneva. Mr. Sergiu Rusu, Deputy Prosecutor General of the Republic of Moldova. Corina Zamfirov, Head of the Legal Department, National …",
-          "t": "16:29",
-          "pageUrl": "https://transcripts.un.org/en/cat/2267?t=16:29"
-        },
-        {
-          "date": "2026-10-22",
-          "country": "EU",
-          "text": "Thank you, Chair, for giving me the floor. I have the honor to speak on behalf of the European Union and its member states. The candidate countries North Macedonia, Montenegro, Albania, Ukraine, the Republic of Moldova, Bosnia and …",
-          "t": "170:02",
-          "pageUrl": "https://transcripts.un.org/en/ga/c6/81/25?t=2:50:02"
-        },
-        {
-          "date": "2026-11-17",
-          "country": "Moldova",
-          "text": "Honourable Chair, distinguished members of the Committee, ladies and gentlemen, it's an honour for me, on behalf of the Government of Republic of Moldova, to address the Committee against Torture and present our fourth periodic report on …",
-          "t": "15:59",
-          "pageUrl": "https://transcripts.un.org/en/cat/2267?t=15:59"
-        },
-        {
-          "date": "2026-11-16",
-          "country": "EU",
-          "text": "Madam Chair, I have the honour to speak on behalf of the European Union and its member states. The candidate countries Türkiye, North Macedonia, Montenegro, Serbia, Albania, Ukraine, the Republic of Moldova, Bosnia and Herzegovina, as well …",
-          "t": "30:50",
-          "pageUrl": "https://transcripts.un.org/en/ga/c5/81/11?t=30:50"
-        },
-        {
-          "date": "2026-10-01",
-          "country": "EU",
-          "text": "Mr. President, I have the honor to speak on behalf of the European Union and its member states. The candidate countries North Macedonia, Montenegro, Albania, the Republic of Moldova, and Bosnia and Herzegovina align themselves with this …",
-          "t": "18:10",
-          "pageUrl": "https://transcripts.un.org/en/ga/81/16?t=18:10"
         }
       ]
     },
@@ -7108,8 +7099,8 @@
       "volume": 2,
       "level": "standard",
       "trend": [
-        3,
-        1,
+        4,
+        0,
         1,
         0,
         0,
@@ -7987,15 +7978,15 @@
       "name": "Global / not country-specific",
       "lon": null,
       "lat": null,
-      "volume": 118,
+      "volume": 117,
       "level": "elevated",
       "trend": [
-        77,
-        16,
+        78,
+        15,
         19,
         45,
-        23,
-        30,
+        25,
+        28,
         9,
         9,
         21,
@@ -9167,27 +9158,6 @@
           "pageUrl": "https://transcripts.un.org/en/ecosoc/2026/27?t=2:04:01"
         },
         {
-          "date": "2026-06-15",
-          "country": "Moderator",
-          "text": "… the sum of its parts. So my first question for the Forum is: how far did UNGA Resolution 46182, and the creation of OCHA succeed not only in formalizing this system, but producing greater accountability, standardization, and coherence? Or, …",
-          "t": "10:01",
-          "pageUrl": "https://transcripts.un.org/en/asset/k15/k15g5o0twt?t=10:01"
-        },
-        {
-          "date": "2026-06-15",
-          "country": "Founder and Director",
-          "text": "… be, you know, sort of fragmenting in front of us. And I think it'd be a real loss to lose the sense, particularly of OCHA's coordination role in the system and how it can assure things that other— that NGOs can't do. They can't assure …",
-          "t": "46:59",
-          "pageUrl": "https://transcripts.un.org/en/asset/k15/k15g5o0twt?t=46:59"
-        },
-        {
-          "date": "2026-06-15",
-          "country": "Unknown speaker",
-          "text": "… community levels to protect their families, children, and community. And while gender has always been involved in the OCHA program, I wonder now that this kind of crisis is happening and it's communities that really have to solve it …",
-          "t": "52:21",
-          "pageUrl": "https://transcripts.un.org/en/asset/k15/k15g5o0twt?t=52:21"
-        },
-        {
           "date": "2026-12-11",
           "country": "UNICEF",
           "text": "… crisis came together and engaged collectively with maritime carriers and avoided approximately $2 million worth of emergency surcharges on the transport of goods and commodities because we came together and engaged collectively with global …",
@@ -10152,13 +10122,6 @@
           "text": "Thank you, Ambassador. It's an honor to moderate the panel discussion on advancing durable solutions for internally displaced persons. Over recent years, ECOSOC has become an increasingly important platform to take stock of collective …",
           "t": "8:33",
           "pageUrl": "https://transcripts.un.org/en/ecosoc/2026/27?t=8:33"
-        },
-        {
-          "date": "2026-06-15",
-          "country": "Moderator",
-          "text": "… My name's Andrew Thompson. I'm Professor of Global History at Oxford University, where I co-direct the Nuffield Humanitarian Forum, and I'm your moderator for this Global Humanitarian Policy Forum for 2026. Navigating Global Risks: …",
-          "t": "0:28",
-          "pageUrl": "https://transcripts.un.org/en/asset/k15/k15g5o0twt?t=0:28"
         },
         {
           "date": "2026-12-11",
@@ -12329,34 +12292,6 @@
           "text": "… internally displaced persons. Over recent years, ECOSOC has become an increasingly important platform to take stock of collective progress towards solutions to internal displacement. In particular, the transitions meeting from relief to …",
           "t": "8:40",
           "pageUrl": "https://transcripts.un.org/en/ecosoc/2026/27?t=8:40"
-        },
-        {
-          "date": "2026-06-15",
-          "country": "ESO",
-          "text": "… Organization for Astronomical Research in the Southern Hemisphere is honored to continue contributing to the work of this committee. As this is our first time taking the floor, we wish to extend our warm congratulations to you, Chair, on …",
-          "t": "43:41",
-          "pageUrl": "https://transcripts.un.org/en/asset/k14/k14p39xbxv?t=43:41"
-        },
-        {
-          "date": "2026-06-15",
-          "country": "SKAO",
-          "text": "… SKAO, thanks COPUOS for its continued leadership in advancing the peaceful, sustainable, and cooperative use of outer space. SKAO is a global intergovernmental partnership built on collaboration across continents —disciplines and …",
-          "t": "52:06",
-          "pageUrl": "https://transcripts.un.org/en/asset/k14/k14p39xbxv?t=52:06"
-        },
-        {
-          "date": "2026-06-15",
-          "country": "ASI",
-          "text": "… Italian Space Agency International Affairs Directorate. It is an honor to— for me to present the Italian initiative of innovative and sustainable space factories. This project represents our vision for the future of scalable satellite …",
-          "t": "160:52",
-          "pageUrl": "https://transcripts.un.org/en/asset/k14/k14p39xbxv?t=2:40:52"
-        },
-        {
-          "date": "2026-06-15",
-          "country": "France",
-          "text": "… 19 countries and 6 international organizations. It also has 5 observers. The Alliance held its, uh, second— one of its 2 annual steering committee meetings on the sidelines of this meeting of COPROS on June 11th. A ceremony was organized to …",
-          "t": "89:33",
-          "pageUrl": "https://transcripts.un.org/en/asset/k1d/k1dosllcu7?t=1:29:33"
         }
       ]
     }
