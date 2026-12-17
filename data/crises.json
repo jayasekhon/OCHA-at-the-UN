@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T12:10:51.098Z",
+  "generatedAt": "2026-12-17T21:40:19.413Z",
   "dataQuality": "ok",
   "crises": [
     {
@@ -7,7 +7,7 @@
       "name": "Palestine",
       "lon": 35.2,
       "lat": 31.9,
-      "volume": 27,
+      "volume": 32,
       "level": "elevated",
       "trend": [
         5,
@@ -21,7 +21,7 @@
         3,
         12,
         3,
-        3
+        8
       ],
       "top": "… that is devastating. And your story, I think, brings reality to what's happening on the ground. Last year, the Emergency Relief Coordinator spoke here, and he feared that we will meet again to think about new words to describe the suffering …",
       "briefings": [
@@ -428,6 +428,34 @@
       ],
       "onOcha": [
         {
+          "date": "2026-12-17",
+          "country": "United Kingdom",
+          "text": "… are living in tents or makeshift shelters, exposed to heavy rain, flooding, and often freezing temperatures. And OCHA has confirmed that 100% of Gaza's population is in need of assistance. We call on the new government of Israel to deliver …",
+          "t": "105:02",
+          "pageUrl": "https://transcripts.un.org/en/sc/10301/2?t=1:45:02"
+        },
+        {
+          "date": "2026-12-17",
+          "country": "United Kingdom",
+          "text": "… are living in tents or makeshift shelters, exposed to heavy rain, flooding, and often freezing temperatures. And OCHA has confirmed that 100% of Gaza's population is in need of assistance. We call on the new government of Israel to deliver …",
+          "t": "89:57",
+          "pageUrl": "https://transcripts.un.org/en/sc/10302?t=1:29:57"
+        },
+        {
+          "date": "2026-12-17",
+          "country": "Panama",
+          "text": "… communities and to jeopardize the territorial conditions necessary for a negotiated political solution. According to OCHA, between 1 September and 7 December, 474 attacks related to the olive harvest were documented. These produced victims …",
+          "t": "134:47",
+          "pageUrl": "https://transcripts.un.org/en/sc/10302?t=2:14:47"
+        },
+        {
+          "date": "2026-12-17",
+          "country": "Liberia",
+          "text": "… December, Gaza's Ministry of Health had reported 1,745 deaths since the October 2025 ceasefire agreement, according to OCHA. Nearly 900,000 people live in displacement sites. identified as being at risk of flooding. The Secretary General …",
+          "t": "167:02",
+          "pageUrl": "https://transcripts.un.org/en/sc/10302?t=2:47:02"
+        },
+        {
           "date": "2026-12-04",
           "country": "FAO",
           "text": "… concentrated on those elements that are embedded within the interagency humanitarian needs and response plans that OCHA does such an incredible job of coordinating on our collective behalf. But we also have emergency requirements in …",
@@ -776,6 +804,13 @@
           "text": "… Palestinians in Gaza are concentrated in increasingly limited areas, living amid insecurity and violence. As the Emergency Relief Coordinator briefed this Council on 18 June, Since the adoption of Security Council Resolution 2803, there …",
           "t": "3:53",
           "pageUrl": "https://transcripts.un.org/en/sc/10186/2?t=3:53"
+        },
+        {
+          "date": "2026-12-17",
+          "country": "Russia",
+          "text": "Ms. Mr. President, we wish to thank the Assistant Secretary-General, Mr. Khalid Khairy, for his briefing. We listened attentively to the statement delivered by Budur Hassan. Since the adoption of Security Council Resolution 2334, 10 years …",
+          "t": "125:32",
+          "pageUrl": "https://transcripts.un.org/en/sc/10302?t=2:05:32"
         },
         {
           "date": "2026-11-30",
@@ -4230,10 +4265,10 @@
         },
         {
           "date": "2026-12-16",
-          "country": "UN Secretariat",
+          "country": "UN",
           "text": "… years of rebuilding, including the Ebola crisis. International partners supported Liberia's recovery and debt relief. Civil society pressed for action to curb timber and diamond trade that helped finance the war. And more than 140,000 …",
-          "t": "28:23",
-          "pageUrl": "https://transcripts.un.org/en/sc/10301?t=28:23"
+          "t": "5:57",
+          "pageUrl": "https://transcripts.un.org/en/sc/10301?t=5:57"
         },
         {
           "date": "2026-12-14",
@@ -6145,6 +6180,79 @@
       ]
     },
     {
+      "id": "isr",
+      "name": "Israel",
+      "lon": 34.9,
+      "lat": 31,
+      "volume": 2,
+      "level": "standard",
+      "trend": [
+        0,
+        2,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "top": "… to be very busy, I must say. At 1:00 PM today, there will be a briefing by the Independent International Commission of Inquiry on the Occupied Palestinian Territory, including East Jerusalem and Israel. The members are Srinivasan …",
+      "briefings": [
+        {
+          "date": "2026-10-27",
+          "speaker": "Spokesperson (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson",
+          "text": "… to be very busy, I must say. At 1:00 PM today, there will be a briefing by the Independent International Commission of Inquiry on the Occupied Palestinian Territory, including East Jerusalem and Israel. The members are Srinivasan …",
+          "t": "0:13",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-10-27?t=0:13"
+        }
+      ],
+      "leadership": [],
+      "sc": [],
+      "onOcha": [
+        {
+          "date": "2026-12-17",
+          "country": "United Kingdom",
+          "text": "… are living in tents or makeshift shelters, exposed to heavy rain, flooding, and often freezing temperatures. And OCHA has confirmed that 100% of Gaza's population is in need of assistance. We call on the new government of Israel to deliver …",
+          "t": "105:02",
+          "pageUrl": "https://transcripts.un.org/en/sc/10301/2?t=1:45:02"
+        },
+        {
+          "date": "2026-12-17",
+          "country": "United Kingdom",
+          "text": "… are living in tents or makeshift shelters, exposed to heavy rain, flooding, and often freezing temperatures. And OCHA has confirmed that 100% of Gaza's population is in need of assistance. We call on the new government of Israel to deliver …",
+          "t": "89:57",
+          "pageUrl": "https://transcripts.un.org/en/sc/10302?t=1:29:57"
+        },
+        {
+          "date": "2026-09-23",
+          "country": "Syria",
+          "text": "… for mentioning the new displacements with areas newly occupied by Israel, the families there. We're grateful to our OCHA colleagues for doing an assessment. And it's costing money because there are families who are having to move from those …",
+          "t": "95:16",
+          "pageUrl": "https://transcripts.un.org/en/asset/k1h/k1hosrsro6?t=1:35:16"
+        },
+        {
+          "date": "2026-10-06",
+          "country": "UN",
+          "text": "… was shared with you in full much earlier today. We also have statements available online from Tom Fletcher, our Emergency Relief Coordinator, and Dr. Ramiz Alabkarov, the acting special coordinator for the Middle East peace process. Turning …",
+          "t": "30:12",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-10-06?t=30:12"
+        },
+        {
+          "date": "2026-10-08",
+          "country": "Israel",
+          "text": "You're assuming the chairmanship. Mr. Chair, allow me to congratulate you on assuming the chairmanship and assure you of my delegation's full cooperation. Three years ago, on October 7, 2023, Israel suffered the bloodiest massacre since its …",
+          "t": "122:38",
+          "pageUrl": "https://transcripts.un.org/en/ga/c1/81/4?t=2:02:38"
+        }
+      ]
+    },
+    {
       "id": "fin",
       "name": "Finland",
       "lon": 26,
@@ -7811,6 +7919,69 @@
       ]
     },
     {
+      "id": "pan",
+      "name": "Panama",
+      "lon": -80.8,
+      "lat": 8.5,
+      "volume": 2,
+      "level": "standard",
+      "trend": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "top": "Mr. President, Excellencies, Panama thanks the Under-Secretary-General for Political and Peacebuilding Affairs, Ms. Rosemary DiCarlo, for her invaluable briefing. We also welcome the distinguished authorities that accompany us today in this …",
+      "briefings": [],
+      "leadership": [],
+      "sc": [],
+      "onOcha": [
+        {
+          "date": "2026-09-23",
+          "country": "Panama",
+          "text": "Mr. President, Excellencies, Panama thanks the Under-Secretary-General for Political and Peacebuilding Affairs, Ms. Rosemary DiCarlo, for her invaluable briefing. We also welcome the distinguished authorities that accompany us today in this …",
+          "t": "38:52",
+          "pageUrl": "https://transcripts.un.org/en/sc/10227?t=38:52"
+        },
+        {
+          "date": "2026-12-17",
+          "country": "Panama",
+          "text": "Thank you, Mr. President. Panama is grateful for the convening of this quarterly briefing on the implementation of resolution 2334 of 2016. We take note of the briefing delivered by Mr. Caliciari, Assistant Secretary-General at the …",
+          "t": "133:26",
+          "pageUrl": "https://transcripts.un.org/en/sc/10302?t=2:13:26"
+        },
+        {
+          "date": "2026-08-28",
+          "country": "Panama",
+          "text": "Thank you, Madam President. We thank you for convening this meeting, which Panama considers to be important. We also thank the Special Representative of the Secretary-General in Haiti, Carlos Ruiz Massieu. and the Acting Assistant Secretary …",
+          "t": "16:50",
+          "pageUrl": "https://transcripts.un.org/en/sc/10216?t=16:50"
+        },
+        {
+          "date": "2026-08-28",
+          "country": "Colombia",
+          "text": "Thank you, Madam President. We thank the Presidency for having responded so rapidly to the request by Panama, the United States and Colombia to convene this meeting. I thank the Special Representative of the Secretary-General, Carlos Ruiz …",
+          "t": "26:46",
+          "pageUrl": "https://transcripts.un.org/en/sc/10216?t=26:46"
+        },
+        {
+          "date": "2026-12-10",
+          "country": "Panama",
+          "text": "Madam Chair. Director General, Your Excellencies, distinguished delegates, Panama would like to congratulate you on your election, as well as the other members of the Bureau, and we would like to express to you our greatest wishes for every …",
+          "t": "51:13",
+          "pageUrl": "https://transcripts.un.org/en/asset/k18/k18ceu8kg4?t=51:13"
+        }
+      ]
+    },
+    {
       "id": "moz",
       "name": "Mozambique",
       "lon": 35.5,
@@ -7898,10 +8069,10 @@
       ]
     },
     {
-      "id": "ven",
-      "name": "Venezuela",
-      "lon": -66.9,
-      "lat": 6.4,
+      "id": "bdi",
+      "name": "Burundi",
+      "lon": 30,
+      "lat": -3.4,
       "volume": 1,
       "level": "standard",
       "trend": [
@@ -7909,7 +8080,7 @@
         0,
         0,
         0,
-        0,
+        1,
         0,
         0,
         0,
@@ -7918,344 +8089,36 @@
         0,
         1
       ],
-      "top": "… before the earthquake. This leaves us now with a $627 million funding gap. To address those urgent needs. And the OCHA-managed Venezuela Humanitarian Fund is a crucial tool for that response, which allows us to get the support that comes in …",
+      "top": "… in Uvira territory, forcing more people to flee the border with Burundi. Insecurity has also delayed efforts by OCHA and our partners to assess humanitarian needs in the area this week. And in Ituri province, our peacekeeping colleagues …",
       "briefings": [
         {
-          "date": "2026-08-28",
+          "date": "2026-12-17",
+          "speaker": "Spokesperson for the SG (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson for the SG",
+          "text": "… in Uvira territory, forcing more people to flee the border with Burundi. Insecurity has also delayed efforts by OCHA and our partners to assess humanitarian needs in the area this week. And in Ituri province, our peacekeeping colleagues …",
+          "t": "44:45",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-12-17?t=44:45"
+        },
+        {
+          "date": "2026-08-26",
           "speaker": "Spokesperson (UN)",
           "speakerAffiliation": "UN",
           "speakerFunction": "Spokesperson",
-          "text": "… General for Humanitarian Affairs, Tom Fletcher, said today that humanitarians are moving at speed to save lives with OCHA and partners from the World Health Organization, the World Food Program, UNICEF, and various NGOs assisting national …",
-          "t": "34:01",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-08-28?t=34:01"
-        },
-        {
-          "date": "2026-07-24",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "… WFP You'll hear a bit more, a lot more from Venezuela from our guests, but I just wanted to flag some things from OCHA that tell us that humanitarian needs remain immense for tens of thousands of families. Since the first hours of the …",
-          "t": "42:28",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-24?t=42:28"
-        },
-        {
-          "date": "2026-07-08",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "… Venezuelan government officials. Also joined— he was joined by the resident humanitarian coordinator and the head of OCHA in Venezuela, Gianluca Rampolla. To discuss the ongoing response efforts and how we can continue to support affected …",
-          "t": "38:32",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-08?t=38:32"
-        },
-        {
-          "date": "2026-06-26",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "… international assistance is scaling up rapidly with urban search and rescue teams deploying from multiple countries. OCHA is supporting coordination efforts on the ground, facilitating information sharing, and working with partners to help …",
-          "t": "36:25",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-06-26?t=36:25"
-        },
-        {
-          "date": "2026-06-25",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "… efforts on the ground to ensure that assistance reaches those most in need as quickly and effectively as possible. OCHA is also supporting the coordination of incoming international search and rescue teams, which we expect will arrive or …",
-          "t": "31:45",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-06-25?t=31:45"
-        },
-        {
-          "date": "2026-07-08",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "… Turning to the situation in the occupied Palestinian territory, earlier today our colleague Tom Fletcher, the Emergency Relief Coordinator, who, as you know, is in Venezuela. But he did also have a virtual meeting from Venezuela with the …",
-          "t": "33:46",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-08?t=33:46"
-        },
-        {
-          "date": "2026-06-26",
-          "speaker": "OCHA",
-          "speakerAffiliation": "OCHA",
-          "speakerFunction": "",
-          "text": "No, just to, just to add that, um, the Emergency Relief Coordinator released $15 million from the Central Emergency Emergency Response Fund yesterday for the Venezuela response.",
-          "t": "41:26",
-          "pageUrl": "https://transcripts.un.org/en/briefing/geneva/2026-06-26?t=41:26"
-        },
-        {
-          "date": "2026-06-26",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "… Sorry about that. Just to flag that on Monday we will have Gianluca Rampolla del Tindaro, who's the resident coordinator coordinator and humanitarian coordinator in Venezuela. He will join you via video link from Caracas to speak to you …",
-          "t": "34:55",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-06-26?t=34:55"
-        },
-        {
-          "date": "2026-06-25",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "… solidarity with the people and government of Venezuela. As you know, the, the government has declared a state state of emergency in Venezuela, and while international support is rapidly mobilizing, including incoming urban search and rescue …",
-          "t": "30:47",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-06-25?t=30:47"
-        },
-        {
-          "date": "2026-06-26",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "… you an update on that before I move to other things. The Secretary-General last night spoke to the acting president of Venezuela, Delcy Rodriguez. In the call, he expressed his solidarity with the people and government of Venezuela …",
-          "t": "35:20",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-06-26?t=35:20"
+          "text": "… We're also supporting efforts to rapidly assess the scale of the disaster. The resident coordinator's office and OCHA's regional office are helping secure satellite imagery and analysis over the area that was impacted by these floods. Our …",
+          "t": "39:12",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-08-26?t=39:12"
         }
       ],
-      "leadership": [
-        {
-          "date": "2026-07-08",
-          "speaker": "USG Humanitarian Affairs and Emergency Relief Coordinator (OCHA)",
-          "speakerAffiliation": "OCHA",
-          "speakerFunction": "USG Humanitarian Affairs and Emergency Relief Coordinator",
-          "text": "… before the earthquake. This leaves us now with a $627 million funding gap. To address those urgent needs. And the OCHA-managed Venezuela Humanitarian Fund is a crucial tool for that response, which allows us to get the support that comes in …",
-          "t": "30:47",
-          "pageUrl": "https://transcripts.un.org/en/asset/k1r/k1rd9ufa5p?t=30:47"
-        },
-        {
-          "date": "2026-07-08",
-          "speaker": "Chair (OCHA)",
-          "speakerAffiliation": "OCHA",
-          "speakerFunction": "Chair",
-          "text": "… Affairs of the Bolivian Republic of Venezuela, Mr. Tom Fletcher, Under-Secretary-General for Humanitarian Affairs and Emergency Relief Coordinator, who is currently in Caracas, Venezuela, undertaking a mission at the core of the impact …",
-          "t": "1:41",
-          "pageUrl": "https://transcripts.un.org/en/asset/k1r/k1rd9ufa5p?t=1:41"
-        },
-        {
-          "date": "2026-07-08",
-          "speaker": "USG Humanitarian Affairs and Emergency Relief Coordinator (OCHA)",
-          "speakerAffiliation": "OCHA",
-          "speakerFunction": "USG Humanitarian Affairs and Emergency Relief Coordinator",
-          "text": "… levels of the buildings and they're inches apart. And then, as yesterday, after a couple of minutes of silence, the emergency worker raises two arms to signify that they haven't heard a sound. And the digging and the Searching continues. …",
-          "t": "23:34",
-          "pageUrl": "https://transcripts.un.org/en/asset/k1r/k1rd9ufa5p?t=23:34"
-        },
-        {
-          "date": "2026-07-08",
-          "speaker": "Chair (OCHA)",
-          "speakerAffiliation": "OCHA",
-          "speakerFunction": "Chair",
-          "text": "Excellencies, distinguished representatives and colleagues, good afternoon and thank you for joining us today. It's my great pleasure to welcome you to this ministerial-level member states briefing on the humanitarian response to the …",
-          "t": "0:01",
-          "pageUrl": "https://transcripts.un.org/en/asset/k1r/k1rd9ufa5p?t=0:01"
-        }
-      ],
-      "sc": [],
-      "onOcha": [
-        {
-          "date": "2026-12-16",
-          "country": "FUNVAP",
-          "text": "… very large barrier. In the example of the earthquake in Venezuela, We had been working for many years to collect data. OCHA in Venezuela also has been working with us to help us understand the population that's going to be impacted, which …",
-          "t": "51:57",
-          "pageUrl": "https://transcripts.un.org/en/asset/k1j/k1jchdwk2t?t=51:57"
-        },
-        {
-          "date": "2026-08-28",
-          "country": "UN",
-          "text": "… last week. Today, I'm in a visit also with WFP, the regional director and the national representative, as well as OCHA head of office. And the whole point is also to see how we can continue supporting teams on the ground. We have had …",
-          "t": "64:01",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-08-28?t=1:04:01"
-        },
-        {
-          "date": "2026-07-24",
-          "country": "UNFPA",
-          "text": "… health kits, and providing 16 health facilities with medical equipment and supplies. We are working closely with OCHA, IOM, UNHCR, and UNICEF to make temporary shelters safer for women and girls and providing psychosocial support, case …",
-          "t": "4:51",
-          "pageUrl": "https://transcripts.un.org/en/asset/k1z/k1zpymvha9?t=4:51"
-        },
-        {
-          "date": "2026-07-08",
-          "country": "Brazil",
-          "text": "… It is a result of years of collective investment, preparation, and investment we must protect, especially now, as OCHA and the humanitarian community. Facing the challenges and obstacles, ongoing reform of the global age architectures, uh, …",
-          "t": "47:45",
-          "pageUrl": "https://transcripts.un.org/en/asset/k1r/k1rd9ufa5p?t=47:45"
-        },
-        {
-          "date": "2026-07-08",
-          "country": "Turkey",
-          "text": "… Do you hear me now? Very well. Okay. Excellencies, distinguished colleagues, dear participants. I would like to thank OCHA for organizing this timely and important meeting. It was with deep sorrow that we learned of the devastating …",
-          "t": "52:30",
-          "pageUrl": "https://transcripts.un.org/en/asset/k1r/k1rd9ufa5p?t=52:30"
-        },
-        {
-          "date": "2026-07-07",
-          "country": "UN",
-          "text": "… as well as international financial institutions. So yesterday I guessed the answer to a question and I was wrong. OCHA also wants to clarify that the current status of humanitarian funding for Venezuela, which as you know had a response …",
-          "t": "29:46",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-07/2?t=29:46"
-        },
-        {
-          "date": "2026-06-26",
-          "country": "UNOG",
-          "text": "… the people and government of Venezuela. So we have a number of briefers. We'll start off immediately with Jens from OCHA, and then we'll go down the line with UNHCR, IFRC, WHO, and IOM. So starting off with Jens, over to you.",
-          "t": "1:01",
-          "pageUrl": "https://transcripts.un.org/en/briefing/geneva/2026-06-26?t=1:01"
-        },
-        {
-          "date": "2026-07-08",
-          "country": "EU",
-          "text": "… it's really on action. First, from the very first hours, we mobilized every tool And to help save lives and bring relief to the victims of this tragedy, we activated our Copernicus satellite service, giving rescuers emergency maps to …",
-          "t": "35:01",
-          "pageUrl": "https://transcripts.un.org/en/asset/k1r/k1rd9ufa5p?t=35:01"
-        },
-        {
-          "date": "2026-07-07",
-          "country": "UN",
-          "text": "… and projects. Full report is available to you on the internet. Uh, also want to flag that, uh, Tom Fletcher, our emergency relief coordinator, Michael Fletcher is arriving today in Venezuela. He'll be on a 4-day visit to meet with survivors …",
-          "t": "28:29",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-07/2?t=28:29"
-        },
-        {
-          "date": "2026-07-07",
-          "country": "UN",
-          "text": "… 12:45, there'll be a briefing here on the Sustainable Development Goals Report 2026. It will be launched by our Deputy Secretary-General, Amina Mohammed. Joining her will be the Under-Secretary-General for Economic and Social Affairs, Lee …",
-          "t": "26:39",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-07/2?t=26:39"
-        },
-        {
-          "date": "2026-07-16",
-          "country": "UN",
-          "text": "Good afternoon. In a short while, we'll be joined virtually by our guest, Lia Poggio, the Chief of Mission in Venezuela for the International Organization of Migration. She will be briefing us live from Caracas, where IOM, as you know, is …",
-          "t": "31:54",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-16?t=31:54"
-        },
-        {
-          "date": "2026-07-08",
-          "country": "Interpreter",
-          "text": "And we would like to thank again the United Nations Under-Secretary-General for Humanitarian Affairs, Mr. Tom Fletcher, as well as other institutions and ministers for all of their support, especially of those 170 nations that one way or …",
-          "t": "17:46",
-          "pageUrl": "https://transcripts.un.org/en/asset/k1r/k1rd9ufa5p?t=17:46"
-        },
-        {
-          "date": "2026-07-07",
-          "country": "UN",
-          "text": "Sorry, bear with me 2 seconds. Alright, good afternoon. Thank you for joining us, and I'm sure you're all watching the game on your laptops. No? No? Okay. All right. You would never. Thank you. Yeah. I won't check. Just a reminder, 12:45, …",
-          "t": "26:19",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-07/2?t=26:19"
-        },
-        {
-          "date": "2026-06-30",
-          "country": "UN",
-          "text": "… They will be presenting the findings ahead of the inaugural Global Dialogue on AI Governance, which is scheduled for Geneva the 6th and 7th of July. The two co-chairs will be participating virtually, but the Secretary General will be here …",
-          "t": "0:44",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-06-30?t=0:44"
-        },
-        {
-          "date": "2026-07-07",
-          "country": "UN",
-          "text": "… Mohammed. Joining her will be the Under-Secretary-General for Economic and Social Affairs, Lee Jun-hwa, and the Acting Director of the Statistics Division of the Department of Economic and Social Affairs, our friend Shantanu Mukherjee. Then …",
-          "t": "26:43",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-07/2?t=26:43"
-        },
-        {
-          "date": "2026-06-30",
-          "country": "UN",
-          "text": "Greetings. Just a short while, I will be joined online by Stephanie Hochstatter, the World Food Program's country director in Venezuela. She will be briefing you from the port city of La Guardia to speak to you about obviously the situation …",
-          "t": "0:01",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-06-30?t=0:01"
-        }
-      ]
-    },
-    {
-      "id": "tcd",
-      "name": "Chad",
-      "lon": 19,
-      "lat": 15.5,
-      "volume": 1,
-      "level": "standard",
-      "trend": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0
-      ],
-      "top": "My name is Claudine Joseph, and I serve as a humanitarian affairs officer with OCHA in the Lake region of Chad. Working on the front line means operating in a very difficult context where people face immense suffering. Many families have …",
-      "briefings": [],
-      "leadership": [
-        {
-          "date": "2026-09-24",
-          "speaker": "Humanitarian Affairs Officer (OCHA)",
-          "speakerAffiliation": "OCHA",
-          "speakerFunction": "Humanitarian Affairs Officer",
-          "text": "My name is Claudine Joseph, and I serve as a humanitarian affairs officer with OCHA in the Lake region of Chad. Working on the front line means operating in a very difficult context where people face immense suffering. Many families have …",
-          "t": "32:32",
-          "pageUrl": "https://transcripts.un.org/en/asset/k17/k17s2idvr0?t=32:32"
-        }
-      ],
-      "sc": [],
-      "onOcha": [
-        {
-          "date": "2026-12-10",
-          "country": "UNOCA",
-          "text": "… But also, We know that the UN, two days ago, I had the opportunity to exchange with SG Yahya in Chad, I mean, head of OCHA. We discussed this issue, how we can mobilize resources to support, you know, the Chadian people and government. But …",
-          "t": "3:18",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-12-10?t=3:18"
-        }
-      ]
-    },
-    {
-      "id": "mys",
-      "name": "Malaysia",
-      "lon": 101.9,
-      "lat": 4.2,
-      "volume": 1,
-      "level": "standard",
-      "trend": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        1,
-        0,
-        0
-      ],
-      "top": "… after the October 2025 ceasefire, Palestinians in Gaza continue to be killed and displaced, as at 2 November 2026, OCHA reported that 1,593 Palestinians had been killed and 5,748 injured since the ceasefire. Malaysia calls for the full …",
-      "briefings": [],
       "leadership": [],
       "sc": [],
       "onOcha": [
         {
-          "date": "2026-11-13",
-          "country": "Malaysia",
-          "text": "… after the October 2025 ceasefire, Palestinians in Gaza continue to be killed and displaced, as at 2 November 2026, OCHA reported that 1,593 Palestinians had been killed and 5,748 injured since the ceasefire. Malaysia calls for the full …",
-          "t": "37:24",
-          "pageUrl": "https://transcripts.un.org/en/ga/c4/81/25?t=37:24"
-        },
-        {
-          "date": "2026-11-30",
-          "country": "Palestine",
-          "text": "Thank you. Your Excellency, Director General, Representative of the UN Secretary General, Your Excellency, Ambassador of Malaysia, Representative of the UN Committee on the Exercise of the Inalienable Rights of the Palestinian People, Your …",
-          "t": "47:27",
-          "pageUrl": "https://transcripts.un.org/en/asset/k1e/k1eo8x2c39?t=47:27"
-        },
-        {
-          "date": "2026-06-24",
-          "country": "Malaysia",
-          "text": "Well, thank you, Chair. Thank you to Minister Riyad Mansour of the State of Palestine and Director Contet of UNRWA for your briefings and updates. Malaysia reaffirms our support for UNRWA and its indispensable role in providing humanitarian …",
-          "t": "58:55",
-          "pageUrl": "https://transcripts.un.org/en/asset/k1q/k1qg1ykeeq?t=58:55"
+          "date": "2026-10-28",
+          "country": "UN",
+          "text": "… of the confidence of people in the future of their country and the sustainability of that peace. According to OCHA, around 99,000 people came back to Burundi, returned to Burundi between January and August 2026, most of them from Tanzania, …",
+          "t": "58:35",
+          "pageUrl": "https://transcripts.un.org/en/ga/c3/81/31?t=58:35"
         }
       ]
     },
@@ -8264,7 +8127,7 @@
       "name": "Global / not country-specific",
       "lon": null,
       "lat": null,
-      "volume": 136,
+      "volume": 137,
       "level": "elevated",
       "trend": [
         36,
@@ -8278,7 +8141,7 @@
         26,
         22,
         37,
-        38
+        39
       ],
       "top": "… for example, by developing triggers for funding to be released in anticipation of forecasted events. So since 2020, OCHA has been turning forecasts into action by identifying triggers to release funding and pre-agreeing the actions. The …",
       "briefings": [
@@ -8425,6 +8288,15 @@
           "text": "Yeah, thank you very much. And good morning, everyone. As we just heard from the resident coordinator there, there was an alert this morning and they basically had to abandon their mission. And given the devastation that we have seen from …",
           "t": "28:18",
           "pageUrl": "https://transcripts.un.org/en/briefing/geneva/2026-08-28?t=28:18"
+        },
+        {
+          "date": "2026-12-17",
+          "speaker": "Spokesperson for the SG (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson for the SG",
+          "text": "All right. I’m surprised you still have an appetite for news after the marathon press conference from yesterday. But there we go. All right. Good afternoon. I’ll start off with some updates regarding what happened in the Golan yesterday, …",
+          "t": "29:46",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-12-17?t=29:46"
         },
         {
           "date": "2026-11-10",
@@ -9258,8 +9130,8 @@
           "date": "2026-12-16",
           "country": "China",
           "text": "… and development of post-conflict countries in areas such as economic development, education, health, and debt relief. helping them strengthen their capacity for self-reliant and resilient development, and consolidate the gains of peace. …",
-          "t": "83:48",
-          "pageUrl": "https://transcripts.un.org/en/sc/10301?t=1:23:48"
+          "t": "61:22",
+          "pageUrl": "https://transcripts.un.org/en/sc/10301?t=1:01:22"
         },
         {
           "date": "2026-12-16",
