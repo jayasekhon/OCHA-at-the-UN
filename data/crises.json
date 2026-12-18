@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T17:11:59.116Z",
+  "generatedAt": "2026-12-18T21:28:38.450Z",
   "dataQuality": "ok",
   "crises": [
     {
@@ -4378,6 +4378,106 @@
       ]
     },
     {
+      "id": "cub",
+      "name": "Cuba",
+      "lon": -77.8,
+      "lat": 21.5,
+      "volume": 7,
+      "level": "elevated",
+      "trend": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        6
+      ],
+      "top": "… the six worst affected districts of Taiz governorate are at risk of reducing services or just closing down altogether. OCHA says about 14,000 people with chronic illnesses are affected by medicine shortages, including 8,000 with diabetes …",
+      "briefings": [
+        {
+          "date": "2026-12-18",
+          "speaker": "Spokesperson (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson",
+          "text": "… the six worst affected districts of Taiz governorate are at risk of reducing services or just closing down altogether. OCHA says about 14,000 people with chronic illnesses are affected by medicine shortages, including 8,000 with diabetes …",
+          "t": "52:05",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-12-18?t=52:05"
+        },
+        {
+          "date": "2026-12-15",
+          "speaker": "Spokesperson (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson",
+          "text": "… All right. Good afternoon. In a short while, I will be joined by Pablo Ruiz-Gebre, who is, as you know, our resident coordinator in Cuba. He will be here to brief you virtually from Havana to talk about the humanitarian situation on the …",
+          "t": "26:10",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-12-15?t=26:10"
+        },
+        {
+          "date": "2026-12-18",
+          "speaker": "Spokesperson (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson",
+          "text": "… so in about 15 minutes. The three co-chairs of the Secretary General’s High-Level Panel on Freedom of Transit for Landlocked and Developing Countries will be here to brief you on the panel’s work and the challenges facing landlocked and …",
+          "t": "44:31",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-12-18?t=44:31"
+        },
+        {
+          "date": "2026-12-15",
+          "speaker": "Spokesperson (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson",
+          "text": "… as you know, our resident coordinator in Cuba. He will be here to brief you virtually from Havana to talk about the humanitarian situation on the ground. As a reminder, tomorrow at 11:00 AM, there will be a press conference by Yes, thank …",
+          "t": "26:17",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-12-15?t=26:17"
+        }
+      ],
+      "leadership": [],
+      "sc": [],
+      "onOcha": [
+        {
+          "date": "2026-12-15",
+          "country": "UN",
+          "text": "… year, but 2026 has been exceptionally difficult. Cuba remains part of the 2027 Global Humanitarian Overview, led by OCHA, and we are currently working with the authorities on the scope and modus operandi of a new action plan, ideally for …",
+          "t": "59:39",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-12-15?t=59:39"
+        },
+        {
+          "date": "2026-12-15",
+          "country": "UN",
+          "text": "… year, but 2026 has been exceptionally difficult. Cuba remains part of the 2027 Global Humanitarian Overview, led by OCHA, and we are currently working with the authorities on the scope and modus operandi of a new action plan, ideally for …",
+          "t": "6:14",
+          "pageUrl": "https://transcripts.un.org/en/asset/k1g/k1g2yur0ry?t=6:14"
+        },
+        {
+          "date": "2026-10-27",
+          "country": "Malaysia",
+          "text": "… fuel shortages and power outages disrupt water distribution, food production, health care, and sanitation. OCHA’s August 2026 monitoring report recorded water shortages affecting approximately 3.5 million people in Cuba, an increase from …",
+          "t": "114:57",
+          "pageUrl": "https://transcripts.un.org/en/ga/81/27?t=1:54:57"
+        },
+        {
+          "date": "2026-12-04",
+          "country": "Cuba",
+          "text": "… a recent visit to Cuba in November of 2026, described the situation of the sanitary situation as being critical. Humanitarian. There is no humanitarian. justification of this system. This is an act undermining the principles of the United …",
+          "t": "14:38",
+          "pageUrl": "https://transcripts.un.org/en/asset/k10/k10sws5nsu?t=14:38"
+        },
+        {
+          "date": "2026-09-26",
+          "country": "Cuba",
+          "text": "Senor President, distinguished delegates, we thank the government of the United Arab Emirates for the warm hospitality provided and for their efforts in organizing this event. Cuba joins this 15th Congress of the United Nations on crime …",
+          "t": "230:28",
+          "pageUrl": "https://transcripts.un.org/en/asset/k1m/k1mqdvzist?t=3:50:28"
+        }
+      ]
+    },
+    {
       "id": "brb",
       "name": "Barbados",
       "lon": -59.5,
@@ -4904,88 +5004,6 @@
           "text": "Thank you, Mr. President. At the outset, we'd like to thank Mr. Claudio Cordoni, Deputy Special Envoy of the Secretary-General of the United Nations to the Syrian Arab Republic, and Ms. Idam Wosorno, Director of the Operations— Director of …",
           "t": "89:39",
           "pageUrl": "https://transcripts.un.org/en/sc/10199?t=1:29:39"
-        }
-      ]
-    },
-    {
-      "id": "cub",
-      "name": "Cuba",
-      "lon": -77.8,
-      "lat": 21.5,
-      "volume": 5,
-      "level": "elevated",
-      "trend": [
-        1,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        4
-      ],
-      "top": "… All right. Good afternoon. In a short while, I will be joined by Pablo Ruiz-Gebre, who is, as you know, our resident coordinator in Cuba. He will be here to brief you virtually from Havana to talk about the humanitarian situation on the …",
-      "briefings": [
-        {
-          "date": "2026-12-15",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "… All right. Good afternoon. In a short while, I will be joined by Pablo Ruiz-Gebre, who is, as you know, our resident coordinator in Cuba. He will be here to brief you virtually from Havana to talk about the humanitarian situation on the …",
-          "t": "26:10",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-12-15?t=26:10"
-        },
-        {
-          "date": "2026-12-15",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "… as you know, our resident coordinator in Cuba. He will be here to brief you virtually from Havana to talk about the humanitarian situation on the ground. As a reminder, tomorrow at 11:00 AM, there will be a press conference by Yes, thank …",
-          "t": "26:17",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-12-15?t=26:17"
-        }
-      ],
-      "leadership": [],
-      "sc": [],
-      "onOcha": [
-        {
-          "date": "2026-12-15",
-          "country": "UN",
-          "text": "… year, but 2026 has been exceptionally difficult. Cuba remains part of the 2027 Global Humanitarian Overview, led by OCHA, and we are currently working with the authorities on the scope and modus operandi of a new action plan, ideally for …",
-          "t": "59:39",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-12-15?t=59:39"
-        },
-        {
-          "date": "2026-12-15",
-          "country": "UN",
-          "text": "… year, but 2026 has been exceptionally difficult. Cuba remains part of the 2027 Global Humanitarian Overview, led by OCHA, and we are currently working with the authorities on the scope and modus operandi of a new action plan, ideally for …",
-          "t": "6:14",
-          "pageUrl": "https://transcripts.un.org/en/asset/k1g/k1g2yur0ry?t=6:14"
-        },
-        {
-          "date": "2026-10-27",
-          "country": "Malaysia",
-          "text": "… fuel shortages and power outages disrupt water distribution, food production, health care, and sanitation. OCHA’s August 2026 monitoring report recorded water shortages affecting approximately 3.5 million people in Cuba, an increase from …",
-          "t": "114:57",
-          "pageUrl": "https://transcripts.un.org/en/ga/81/27?t=1:54:57"
-        },
-        {
-          "date": "2026-12-04",
-          "country": "Cuba",
-          "text": "… a recent visit to Cuba in November of 2026, described the situation of the sanitary situation as being critical. Humanitarian. There is no humanitarian. justification of this system. This is an act undermining the principles of the United …",
-          "t": "14:38",
-          "pageUrl": "https://transcripts.un.org/en/asset/k10/k10sws5nsu?t=14:38"
-        },
-        {
-          "date": "2026-09-26",
-          "country": "Cuba",
-          "text": "Senor President, distinguished delegates, we thank the government of the United Arab Emirates for the warm hospitality provided and for their efforts in organizing this event. Cuba joins this 15th Congress of the United Nations on crime …",
-          "t": "230:28",
-          "pageUrl": "https://transcripts.un.org/en/asset/k1m/k1mqdvzist?t=3:50:28"
         }
       ]
     },
@@ -5737,6 +5755,292 @@
       ]
     },
     {
+      "id": "ven",
+      "name": "Venezuela",
+      "lon": -66.9,
+      "lat": 6.4,
+      "volume": 3,
+      "level": "elevated",
+      "trend": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "top": "… before the earthquake. This leaves us now with a $627 million funding gap. To address those urgent needs. And the OCHA-managed Venezuela Humanitarian Fund is a crucial tool for that response, which allows us to get the support that comes in …",
+      "briefings": [
+        {
+          "date": "2026-12-18",
+          "speaker": "Spokesperson (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson",
+          "text": "… the six worst affected districts of Taiz governorate are at risk of reducing services or just closing down altogether. OCHA says about 14,000 people with chronic illnesses are affected by medicine shortages, including 8,000 with diabetes …",
+          "t": "52:05",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-12-18?t=52:05"
+        },
+        {
+          "date": "2026-08-28",
+          "speaker": "Spokesperson (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson",
+          "text": "… General for Humanitarian Affairs, Tom Fletcher, said today that humanitarians are moving at speed to save lives with OCHA and partners from the World Health Organization, the World Food Program, UNICEF, and various NGOs assisting national …",
+          "t": "34:01",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-08-28?t=34:01"
+        },
+        {
+          "date": "2026-07-24",
+          "speaker": "Spokesperson (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson",
+          "text": "… WFP You'll hear a bit more, a lot more from Venezuela from our guests, but I just wanted to flag some things from OCHA that tell us that humanitarian needs remain immense for tens of thousands of families. Since the first hours of the …",
+          "t": "42:28",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-24?t=42:28"
+        },
+        {
+          "date": "2026-07-08",
+          "speaker": "Spokesperson (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson",
+          "text": "… Venezuelan government officials. Also joined— he was joined by the resident humanitarian coordinator and the head of OCHA in Venezuela, Gianluca Rampolla. To discuss the ongoing response efforts and how we can continue to support affected …",
+          "t": "38:32",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-08?t=38:32"
+        },
+        {
+          "date": "2026-06-26",
+          "speaker": "Spokesperson (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson",
+          "text": "… international assistance is scaling up rapidly with urban search and rescue teams deploying from multiple countries. OCHA is supporting coordination efforts on the ground, facilitating information sharing, and working with partners to help …",
+          "t": "36:25",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-06-26?t=36:25"
+        },
+        {
+          "date": "2026-06-25",
+          "speaker": "Spokesperson (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson",
+          "text": "… efforts on the ground to ensure that assistance reaches those most in need as quickly and effectively as possible. OCHA is also supporting the coordination of incoming international search and rescue teams, which we expect will arrive or …",
+          "t": "31:45",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-06-25?t=31:45"
+        },
+        {
+          "date": "2026-07-08",
+          "speaker": "Spokesperson (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson",
+          "text": "… Turning to the situation in the occupied Palestinian territory, earlier today our colleague Tom Fletcher, the Emergency Relief Coordinator, who, as you know, is in Venezuela. But he did also have a virtual meeting from Venezuela with the …",
+          "t": "33:46",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-08?t=33:46"
+        },
+        {
+          "date": "2026-06-26",
+          "speaker": "OCHA",
+          "speakerAffiliation": "OCHA",
+          "speakerFunction": "",
+          "text": "No, just to, just to add that, um, the Emergency Relief Coordinator released $15 million from the Central Emergency Emergency Response Fund yesterday for the Venezuela response.",
+          "t": "41:26",
+          "pageUrl": "https://transcripts.un.org/en/briefing/geneva/2026-06-26?t=41:26"
+        },
+        {
+          "date": "2026-06-26",
+          "speaker": "Spokesperson (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson",
+          "text": "… Sorry about that. Just to flag that on Monday we will have Gianluca Rampolla del Tindaro, who's the resident coordinator coordinator and humanitarian coordinator in Venezuela. He will join you via video link from Caracas to speak to you …",
+          "t": "34:55",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-06-26?t=34:55"
+        },
+        {
+          "date": "2026-06-25",
+          "speaker": "Spokesperson (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson",
+          "text": "… solidarity with the people and government of Venezuela. As you know, the, the government has declared a state state of emergency in Venezuela, and while international support is rapidly mobilizing, including incoming urban search and rescue …",
+          "t": "30:47",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-06-25?t=30:47"
+        },
+        {
+          "date": "2026-12-18",
+          "speaker": "Spokesperson (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson",
+          "text": "… so in about 15 minutes. The three co-chairs of the Secretary General’s High-Level Panel on Freedom of Transit for Landlocked and Developing Countries will be here to brief you on the panel’s work and the challenges facing landlocked and …",
+          "t": "44:31",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-12-18?t=44:31"
+        },
+        {
+          "date": "2026-06-26",
+          "speaker": "Spokesperson (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson",
+          "text": "… you an update on that before I move to other things. The Secretary-General last night spoke to the acting president of Venezuela, Delcy Rodriguez. In the call, he expressed his solidarity with the people and government of Venezuela …",
+          "t": "35:20",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-06-26?t=35:20"
+        }
+      ],
+      "leadership": [
+        {
+          "date": "2026-07-08",
+          "speaker": "USG Humanitarian Affairs and Emergency Relief Coordinator (OCHA)",
+          "speakerAffiliation": "OCHA",
+          "speakerFunction": "USG Humanitarian Affairs and Emergency Relief Coordinator",
+          "text": "… before the earthquake. This leaves us now with a $627 million funding gap. To address those urgent needs. And the OCHA-managed Venezuela Humanitarian Fund is a crucial tool for that response, which allows us to get the support that comes in …",
+          "t": "30:47",
+          "pageUrl": "https://transcripts.un.org/en/asset/k1r/k1rd9ufa5p?t=30:47"
+        },
+        {
+          "date": "2026-07-08",
+          "speaker": "Chair (OCHA)",
+          "speakerAffiliation": "OCHA",
+          "speakerFunction": "Chair",
+          "text": "… Affairs of the Bolivian Republic of Venezuela, Mr. Tom Fletcher, Under-Secretary-General for Humanitarian Affairs and Emergency Relief Coordinator, who is currently in Caracas, Venezuela, undertaking a mission at the core of the impact …",
+          "t": "1:41",
+          "pageUrl": "https://transcripts.un.org/en/asset/k1r/k1rd9ufa5p?t=1:41"
+        },
+        {
+          "date": "2026-07-08",
+          "speaker": "USG Humanitarian Affairs and Emergency Relief Coordinator (OCHA)",
+          "speakerAffiliation": "OCHA",
+          "speakerFunction": "USG Humanitarian Affairs and Emergency Relief Coordinator",
+          "text": "… levels of the buildings and they're inches apart. And then, as yesterday, after a couple of minutes of silence, the emergency worker raises two arms to signify that they haven't heard a sound. And the digging and the Searching continues. …",
+          "t": "23:34",
+          "pageUrl": "https://transcripts.un.org/en/asset/k1r/k1rd9ufa5p?t=23:34"
+        },
+        {
+          "date": "2026-07-08",
+          "speaker": "Chair (OCHA)",
+          "speakerAffiliation": "OCHA",
+          "speakerFunction": "Chair",
+          "text": "Excellencies, distinguished representatives and colleagues, good afternoon and thank you for joining us today. It's my great pleasure to welcome you to this ministerial-level member states briefing on the humanitarian response to the …",
+          "t": "0:01",
+          "pageUrl": "https://transcripts.un.org/en/asset/k1r/k1rd9ufa5p?t=0:01"
+        }
+      ],
+      "sc": [],
+      "onOcha": [
+        {
+          "date": "2026-12-16",
+          "country": "FUNVAP",
+          "text": "… very large barrier. In the example of the earthquake in Venezuela, We had been working for many years to collect data. OCHA in Venezuela also has been working with us to help us understand the population that's going to be impacted, which …",
+          "t": "51:57",
+          "pageUrl": "https://transcripts.un.org/en/asset/k1j/k1jchdwk2t?t=51:57"
+        },
+        {
+          "date": "2026-08-28",
+          "country": "UN",
+          "text": "… last week. Today, I'm in a visit also with WFP, the regional director and the national representative, as well as OCHA head of office. And the whole point is also to see how we can continue supporting teams on the ground. We have had …",
+          "t": "64:01",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-08-28?t=1:04:01"
+        },
+        {
+          "date": "2026-07-24",
+          "country": "UNFPA",
+          "text": "… health kits, and providing 16 health facilities with medical equipment and supplies. We are working closely with OCHA, IOM, UNHCR, and UNICEF to make temporary shelters safer for women and girls and providing psychosocial support, case …",
+          "t": "4:51",
+          "pageUrl": "https://transcripts.un.org/en/asset/k1z/k1zpymvha9?t=4:51"
+        },
+        {
+          "date": "2026-07-08",
+          "country": "Brazil",
+          "text": "… It is a result of years of collective investment, preparation, and investment we must protect, especially now, as OCHA and the humanitarian community. Facing the challenges and obstacles, ongoing reform of the global age architectures, uh, …",
+          "t": "47:45",
+          "pageUrl": "https://transcripts.un.org/en/asset/k1r/k1rd9ufa5p?t=47:45"
+        },
+        {
+          "date": "2026-07-08",
+          "country": "Turkey",
+          "text": "… Do you hear me now? Very well. Okay. Excellencies, distinguished colleagues, dear participants. I would like to thank OCHA for organizing this timely and important meeting. It was with deep sorrow that we learned of the devastating …",
+          "t": "52:30",
+          "pageUrl": "https://transcripts.un.org/en/asset/k1r/k1rd9ufa5p?t=52:30"
+        },
+        {
+          "date": "2026-07-07",
+          "country": "UN",
+          "text": "… as well as international financial institutions. So yesterday I guessed the answer to a question and I was wrong. OCHA also wants to clarify that the current status of humanitarian funding for Venezuela, which as you know had a response …",
+          "t": "29:46",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-07/2?t=29:46"
+        },
+        {
+          "date": "2026-06-26",
+          "country": "UNOG",
+          "text": "… the people and government of Venezuela. So we have a number of briefers. We'll start off immediately with Jens from OCHA, and then we'll go down the line with UNHCR, IFRC, WHO, and IOM. So starting off with Jens, over to you.",
+          "t": "1:01",
+          "pageUrl": "https://transcripts.un.org/en/briefing/geneva/2026-06-26?t=1:01"
+        },
+        {
+          "date": "2026-07-08",
+          "country": "EU",
+          "text": "… it's really on action. First, from the very first hours, we mobilized every tool And to help save lives and bring relief to the victims of this tragedy, we activated our Copernicus satellite service, giving rescuers emergency maps to …",
+          "t": "35:01",
+          "pageUrl": "https://transcripts.un.org/en/asset/k1r/k1rd9ufa5p?t=35:01"
+        },
+        {
+          "date": "2026-07-07",
+          "country": "UN",
+          "text": "… and projects. Full report is available to you on the internet. Uh, also want to flag that, uh, Tom Fletcher, our emergency relief coordinator, Michael Fletcher is arriving today in Venezuela. He'll be on a 4-day visit to meet with survivors …",
+          "t": "28:29",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-07/2?t=28:29"
+        },
+        {
+          "date": "2026-07-07",
+          "country": "UN",
+          "text": "… 12:45, there'll be a briefing here on the Sustainable Development Goals Report 2026. It will be launched by our Deputy Secretary-General, Amina Mohammed. Joining her will be the Under-Secretary-General for Economic and Social Affairs, Lee …",
+          "t": "26:39",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-07/2?t=26:39"
+        },
+        {
+          "date": "2026-07-16",
+          "country": "UN",
+          "text": "Good afternoon. In a short while, we'll be joined virtually by our guest, Lia Poggio, the Chief of Mission in Venezuela for the International Organization of Migration. She will be briefing us live from Caracas, where IOM, as you know, is …",
+          "t": "31:54",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-16?t=31:54"
+        },
+        {
+          "date": "2026-07-08",
+          "country": "Interpreter",
+          "text": "And we would like to thank again the United Nations Under-Secretary-General for Humanitarian Affairs, Mr. Tom Fletcher, as well as other institutions and ministers for all of their support, especially of those 170 nations that one way or …",
+          "t": "17:46",
+          "pageUrl": "https://transcripts.un.org/en/asset/k1r/k1rd9ufa5p?t=17:46"
+        },
+        {
+          "date": "2026-07-07",
+          "country": "UN",
+          "text": "Sorry, bear with me 2 seconds. Alright, good afternoon. Thank you for joining us, and I'm sure you're all watching the game on your laptops. No? No? Okay. All right. You would never. Thank you. Yeah. I won't check. Just a reminder, 12:45, …",
+          "t": "26:19",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-07/2?t=26:19"
+        },
+        {
+          "date": "2026-06-30",
+          "country": "UN",
+          "text": "… They will be presenting the findings ahead of the inaugural Global Dialogue on AI Governance, which is scheduled for Geneva the 6th and 7th of July. The two co-chairs will be participating virtually, but the Secretary General will be here …",
+          "t": "0:44",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-06-30?t=0:44"
+        },
+        {
+          "date": "2026-07-07",
+          "country": "UN",
+          "text": "… Mohammed. Joining her will be the Under-Secretary-General for Economic and Social Affairs, Lee Jun-hwa, and the Acting Director of the Statistics Division of the Department of Economic and Social Affairs, our friend Shantanu Mukherjee. Then …",
+          "t": "26:43",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-07/2?t=26:43"
+        },
+        {
+          "date": "2026-06-30",
+          "country": "UN",
+          "text": "Greetings. Just a short while, I will be joined online by Stephanie Hochstatter, the World Food Program's country director in Venezuela. She will be briefing you from the port city of La Guardia to speak to you about obviously the situation …",
+          "t": "0:01",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-06-30?t=0:01"
+        }
+      ]
+    },
+    {
       "id": "lbn",
       "name": "Lebanon",
       "lon": 35.9,
@@ -6157,6 +6461,235 @@
           "text": "Thank you. Thank you, Mr. Chairman, distinguished executive directors, distinguished delegates. I state this on behalf of Antigua and Barbuda, Mexico, Peru, and my own country, the Dominican Republic. As we come closer to 2030, with only a …",
           "t": "24:46",
           "pageUrl": "https://transcripts.un.org/en/asset/k1x/k1xgn0b9l9?t=24:46"
+        }
+      ]
+    },
+    {
+      "id": "hti",
+      "name": "Haiti",
+      "lon": -72,
+      "lat": 19,
+      "volume": 3,
+      "level": "elevated",
+      "trend": [
+        1,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "top": "… and security actors, including the gang suppression force through civil military coordination cell shared by OCHA is a critical element and we appreciate the close cooperation that exists. Madam President, behind the figures I outlined are …",
+      "briefings": [
+        {
+          "date": "2026-08-25",
+          "speaker": "Spokesperson (UN Secretariat)",
+          "speakerAffiliation": "UN Secretariat",
+          "speakerFunction": "Spokesperson",
+          "text": "… work safely meanwhile unifil continues to support humanitarian access in southern Lebanon with coordination with our OCHA colleagues. Moving to this hemisphere, I have a statement on Haiti. The Secretary-General condemns the latest gang …",
+          "t": "53:43",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-08-25?t=53:43"
+        },
+        {
+          "date": "2026-12-18",
+          "speaker": "Spokesperson (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson",
+          "text": "… to work closely with the Cuban authorities in support of the Cuban people. Turning to Haiti, Tom Fletcher, our Emergency Relief Coordinator, warned in a statement issued today that violence is tightening its grip on Carrefour, on the …",
+          "t": "50:47",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-12-18?t=50:47"
+        },
+        {
+          "date": "2026-07-10",
+          "speaker": "Spokesperson (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson",
+          "text": "… it would be— I'd have bigger problems. All right, it feels like a Friday, doesn't it? Great. All right, thank you for coming. In a short while, we will be joined by Our guests virtually from Haiti, and that is Maria Moïta, the Director of …",
+          "t": "29:20",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-10?t=29:20"
+        },
+        {
+          "date": "2026-07-10",
+          "speaker": "Spokesperson (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson",
+          "text": "… you for coming. In a short while, we will be joined by Our guests virtually from Haiti, and that is Maria Moïta, the Director of the Department of Humanitarian Response and Recovery at the International Organization for Migration, and Yuri …",
+          "t": "29:21",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-10?t=29:21"
+        }
+      ],
+      "leadership": [],
+      "sc": [
+        {
+          "date": "2026-08-28",
+          "speaker": "Acting ASG Humanitarian Affairs and Deputy Emergency Relief Coordinator (OCHA)",
+          "speakerAffiliation": "OCHA",
+          "speakerFunction": "Acting ASG Humanitarian Affairs and Deputy Emergency Relief Coordinator",
+          "text": "… and security actors, including the gang suppression force through civil military coordination cell shared by OCHA is a critical element and we appreciate the close cooperation that exists. Madam President, behind the figures I outlined are …",
+          "t": "14:15",
+          "pageUrl": "https://transcripts.un.org/en/sc/10216?t=14:15"
+        }
+      ],
+      "onOcha": [
+        {
+          "date": "2026-10-19",
+          "country": "UN",
+          "text": "… so I won't go into everything that he said, and he'll be here as well. But just on the humanitarian front, our OCHA colleague, Stella, said hundreds of thousands of children in Haiti are struggling to continue their education under the …",
+          "t": "7:55",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-10-19?t=7:55"
+        },
+        {
+          "date": "2026-08-28",
+          "country": "Panama",
+          "text": "… in Haiti, Carlos Ruiz Massieu. and the Acting Assistant Secretary General for Humanitarian Affairs of OCHA, Indrika Rathwate, for their detailed briefings. Which, of course, were. Very telling and eloquent in their detailed descriptions of …",
+          "t": "17:03",
+          "pageUrl": "https://transcripts.un.org/en/sc/10216?t=17:03"
+        },
+        {
+          "date": "2026-08-28",
+          "country": "DR Congo",
+          "text": "… of the Secretary-General and Head of BINU, Mr Carlos Ruiz Masieu, and the Acting Assistant Secretary General of OCHA, Mr. Endrick Ratwate. We thank them for their comprehensive briefings. We also welcome the participation of the …",
+          "t": "41:50",
+          "pageUrl": "https://transcripts.un.org/en/sc/10216?t=41:50"
+        },
+        {
+          "date": "2026-06-24",
+          "country": "Russia",
+          "text": "… has traditionally been one of the least funded humanitarian sectors. Let me set a concrete example. According to OCHA data from this year, the education component of the humanitarian appeal for Haiti, a country where the destruction of …",
+          "t": "106:17",
+          "pageUrl": "https://transcripts.un.org/en/sc/10182?t=1:46:17"
+        },
+        {
+          "date": "2026-12-15",
+          "country": "Liberia",
+          "text": "… period, the Committee held three informal consultations. On 27 March, the Committee heard a presentation by the Coordinator of the Panel of Experts on the programme of work of the Panel, extended pursuant to resolution 2794 of 2025, and a …",
+          "t": "2:32",
+          "pageUrl": "https://transcripts.un.org/en/sc/10297?t=2:32"
+        },
+        {
+          "date": "2026-09-26",
+          "country": "Jamaica",
+          "text": "… allowed to determine Haiti's future, nor that of the region. Security must create the space for sustained humanitarian relief, developmental and economic progress. But even more foundationally, security must create the space for political …",
+          "t": "490:02",
+          "pageUrl": "https://transcripts.un.org/en/asset/k16/k16g777u83?t=8:10:02"
+        },
+        {
+          "date": "2026-08-28",
+          "country": "Denmark",
+          "text": "… Office in Haiti; and Mr. Indrika Ratwatte, Acting Assistant Secretary-General for Humanitarian Affairs and Deputy Emergency Relief Coordinator. It is so decided. The Security Council will now begin its consideration of item two of the …",
+          "t": "0:37",
+          "pageUrl": "https://transcripts.un.org/en/sc/10216?t=0:37"
+        },
+        {
+          "date": "2026-08-28",
+          "country": "Colombia",
+          "text": "… the Secretary-General, Carlos Ruiz Massieu, and Acting Assistant Secretary-General for Humanitarian Affairs and Deputy Emergency Relief Coordinator, Indrika Ratwatte, for their briefings and their contributions on the ground and to respond …",
+          "t": "26:55",
+          "pageUrl": "https://transcripts.un.org/en/sc/10216?t=26:55"
+        },
+        {
+          "date": "2026-08-28",
+          "country": "Greece",
+          "text": "… for convening this meeting at this critical security juncture for Haiti. I would like to thank SRSG Mathieu and Deputy Emergency Relief Coordinator Atwater for their briefings. The horrific events in Keskov last Sunday are a painful …",
+          "t": "48:47",
+          "pageUrl": "https://transcripts.un.org/en/sc/10216?t=48:47"
+        },
+        {
+          "date": "2026-07-09",
+          "country": "UN",
+          "text": "… of SDG 11 Global Synthesis Report 2026. Tomorrow, I will be joined virtually from Haiti by Yuri Sadala, the Global Emergency Director of the Norwegian Refugee Council, and Maria Moita, the Director of the Department of Humanitarian Response …",
+          "t": "36:57",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-09?t=36:57"
+        },
+        {
+          "date": "2026-12-15",
+          "country": "Liberia",
+          "text": "The 10,297th meeting of the Security Council is called to order. The provisional agenda for this meeting is the question concerning Haiti. The agenda is adopted. In accordance with rule 37 of the Council's provisional rules of procedure, I …",
+          "t": "0:16",
+          "pageUrl": "https://transcripts.un.org/en/sc/10297?t=0:16"
+        },
+        {
+          "date": "2026-08-28",
+          "country": "Bahrain",
+          "text": "… of the Secretary-General and Head of the United Nations Integrated Office in Haiti, and Mr. Ratwatne, Acting Under-Secretary-General for Humanitarian Affairs. and Deputy Emergency Relief Coordinator, we thank them for their valuable …",
+          "t": "53:44",
+          "pageUrl": "https://transcripts.un.org/en/sc/10216?t=53:44"
+        },
+        {
+          "date": "2026-10-19",
+          "country": "UN",
+          "text": "… a brand new week, a brand new Monday. In a short while, we will have Carlos Ruiz Massieu, our special representative. for the Secretary-General in Haiti. He just briefed the Security Council, and he will be joining us here in person. …",
+          "t": "0:17",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-10-19?t=0:17"
+        },
+        {
+          "date": "2026-08-28",
+          "country": "Denmark",
+          "text": "The 10216th meeting of the Security Council is called to order. The provisional agenda for this meeting is the question concerning Haiti. The agenda is adopted. In accordance with Rule 37 of the Council's provisional rules of procedure, I …",
+          "t": "0:09",
+          "pageUrl": "https://transcripts.un.org/en/sc/10216?t=0:09"
+        },
+        {
+          "date": "2026-08-28",
+          "country": "Panama",
+          "text": "Thank you, Madam President. We thank you for convening this meeting, which Panama considers to be important. We also thank the Special Representative of the Secretary-General in Haiti, Carlos Ruiz Massieu. and the Acting Assistant Secretary …",
+          "t": "16:50",
+          "pageUrl": "https://transcripts.un.org/en/sc/10216?t=16:50"
+        },
+        {
+          "date": "2026-07-20",
+          "country": "BINU",
+          "text": "Thank you, Madam President. Madam President, distinguished members of the Council, Excellencies. It is a pleasure for me to brief you on the situation in Haiti together with Jack Christofides, Special Representative of the Gang Suppression …",
+          "t": "2:38",
+          "pageUrl": "https://transcripts.un.org/en/sc/10198?t=2:38"
+        },
+        {
+          "date": "2026-07-20",
+          "country": "Panama",
+          "text": "Thank you, Madam President. We are grateful for the briefings by the Special Representative of the Secretary-General for Haiti, Mr. Carlos Ruiz Massieu, the Executive Director of the United Nations Office on Drugs and Crime, Ms. Monica …",
+          "t": "67:57",
+          "pageUrl": "https://transcripts.un.org/en/sc/10198?t=1:07:57"
+        },
+        {
+          "date": "2026-07-20",
+          "country": "Russia",
+          "text": "We thank the Special Representative of the Secretary-General, Mr. Carlos Ruiz Massieu, as well as the Special Representative of the Secretary-General for Children in Armed Conflict, Ms. Vanessa Frazier, as well as the Executive Director of …",
+          "t": "99:54",
+          "pageUrl": "https://transcripts.un.org/en/sc/10198?t=1:39:54"
+        },
+        {
+          "date": "2026-07-20",
+          "country": "BINU",
+          "text": "Thank you, Madam President. Madam President, distinguished members of the Council, Excellencies. It is a pleasure for me to brief you on the situation in Haiti together with Jack Christofides, Special Representative of the Gang Suppression …",
+          "t": "2:33",
+          "pageUrl": "https://transcripts.un.org/en/sc/10198?t=2:33"
+        },
+        {
+          "date": "2026-07-20",
+          "country": "UNODC",
+          "text": "Madam President, distinguished members of Council, Excellencies. I am honored to address the Security Council for the first time as Executive Director of the United Nations Office on Drugs and Crime and to present UNODC's 11th Report on the …",
+          "t": "12:52",
+          "pageUrl": "https://transcripts.un.org/en/sc/10198?t=12:52"
+        },
+        {
+          "date": "2026-07-20",
+          "country": "GSF",
+          "text": "Madam President, distinguished Council members, thank you for the opportunity to brief you on the progress of the Haiti Gang Suppression Force. I'm honored to do so alongside Special Representatives Carlos Ruiz-Massieu and Vanessa Frazier, …",
+          "t": "39:24",
+          "pageUrl": "https://transcripts.un.org/en/sc/10198?t=39:24"
+        },
+        {
+          "date": "2026-07-10",
+          "country": "NRC",
+          "text": "… humanitarian partners, government representatives, and donors. What we found was clear compared to our last emergency director's visit. Haiti's crisis has become deeper, more complex, and more urgent. Just a few numbers: 6.4 million people, …",
+          "t": "46:36",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-10?t=46:36"
         }
       ]
     },
@@ -7122,226 +7655,6 @@
       ]
     },
     {
-      "id": "hti",
-      "name": "Haiti",
-      "lon": -72,
-      "lat": 19,
-      "volume": 2,
-      "level": "standard",
-      "trend": [
-        1,
-        0,
-        0,
-        2,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        2
-      ],
-      "top": "… and security actors, including the gang suppression force through civil military coordination cell shared by OCHA is a critical element and we appreciate the close cooperation that exists. Madam President, behind the figures I outlined are …",
-      "briefings": [
-        {
-          "date": "2026-08-25",
-          "speaker": "Spokesperson (UN Secretariat)",
-          "speakerAffiliation": "UN Secretariat",
-          "speakerFunction": "Spokesperson",
-          "text": "… work safely meanwhile unifil continues to support humanitarian access in southern Lebanon with coordination with our OCHA colleagues. Moving to this hemisphere, I have a statement on Haiti. The Secretary-General condemns the latest gang …",
-          "t": "53:43",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-08-25?t=53:43"
-        },
-        {
-          "date": "2026-07-10",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "… it would be— I'd have bigger problems. All right, it feels like a Friday, doesn't it? Great. All right, thank you for coming. In a short while, we will be joined by Our guests virtually from Haiti, and that is Maria Moïta, the Director of …",
-          "t": "29:20",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-10?t=29:20"
-        },
-        {
-          "date": "2026-07-10",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "… you for coming. In a short while, we will be joined by Our guests virtually from Haiti, and that is Maria Moïta, the Director of the Department of Humanitarian Response and Recovery at the International Organization for Migration, and Yuri …",
-          "t": "29:21",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-10?t=29:21"
-        }
-      ],
-      "leadership": [],
-      "sc": [
-        {
-          "date": "2026-08-28",
-          "speaker": "Acting ASG Humanitarian Affairs and Deputy Emergency Relief Coordinator (OCHA)",
-          "speakerAffiliation": "OCHA",
-          "speakerFunction": "Acting ASG Humanitarian Affairs and Deputy Emergency Relief Coordinator",
-          "text": "… and security actors, including the gang suppression force through civil military coordination cell shared by OCHA is a critical element and we appreciate the close cooperation that exists. Madam President, behind the figures I outlined are …",
-          "t": "14:15",
-          "pageUrl": "https://transcripts.un.org/en/sc/10216?t=14:15"
-        }
-      ],
-      "onOcha": [
-        {
-          "date": "2026-10-19",
-          "country": "UN",
-          "text": "… so I won't go into everything that he said, and he'll be here as well. But just on the humanitarian front, our OCHA colleague, Stella, said hundreds of thousands of children in Haiti are struggling to continue their education under the …",
-          "t": "7:55",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-10-19?t=7:55"
-        },
-        {
-          "date": "2026-08-28",
-          "country": "Panama",
-          "text": "… in Haiti, Carlos Ruiz Massieu. and the Acting Assistant Secretary General for Humanitarian Affairs of OCHA, Indrika Rathwate, for their detailed briefings. Which, of course, were. Very telling and eloquent in their detailed descriptions of …",
-          "t": "17:03",
-          "pageUrl": "https://transcripts.un.org/en/sc/10216?t=17:03"
-        },
-        {
-          "date": "2026-08-28",
-          "country": "DR Congo",
-          "text": "… of the Secretary-General and Head of BINU, Mr Carlos Ruiz Masieu, and the Acting Assistant Secretary General of OCHA, Mr. Endrick Ratwate. We thank them for their comprehensive briefings. We also welcome the participation of the …",
-          "t": "41:50",
-          "pageUrl": "https://transcripts.un.org/en/sc/10216?t=41:50"
-        },
-        {
-          "date": "2026-06-24",
-          "country": "Russia",
-          "text": "… has traditionally been one of the least funded humanitarian sectors. Let me set a concrete example. According to OCHA data from this year, the education component of the humanitarian appeal for Haiti, a country where the destruction of …",
-          "t": "106:17",
-          "pageUrl": "https://transcripts.un.org/en/sc/10182?t=1:46:17"
-        },
-        {
-          "date": "2026-12-15",
-          "country": "Liberia",
-          "text": "… period, the Committee held three informal consultations. On 27 March, the Committee heard a presentation by the Coordinator of the Panel of Experts on the programme of work of the Panel, extended pursuant to resolution 2794 of 2025, and a …",
-          "t": "2:32",
-          "pageUrl": "https://transcripts.un.org/en/sc/10297?t=2:32"
-        },
-        {
-          "date": "2026-09-26",
-          "country": "Jamaica",
-          "text": "… allowed to determine Haiti's future, nor that of the region. Security must create the space for sustained humanitarian relief, developmental and economic progress. But even more foundationally, security must create the space for political …",
-          "t": "490:02",
-          "pageUrl": "https://transcripts.un.org/en/asset/k16/k16g777u83?t=8:10:02"
-        },
-        {
-          "date": "2026-08-28",
-          "country": "Denmark",
-          "text": "… Office in Haiti; and Mr. Indrika Ratwatte, Acting Assistant Secretary-General for Humanitarian Affairs and Deputy Emergency Relief Coordinator. It is so decided. The Security Council will now begin its consideration of item two of the …",
-          "t": "0:37",
-          "pageUrl": "https://transcripts.un.org/en/sc/10216?t=0:37"
-        },
-        {
-          "date": "2026-08-28",
-          "country": "Colombia",
-          "text": "… the Secretary-General, Carlos Ruiz Massieu, and Acting Assistant Secretary-General for Humanitarian Affairs and Deputy Emergency Relief Coordinator, Indrika Ratwatte, for their briefings and their contributions on the ground and to respond …",
-          "t": "26:55",
-          "pageUrl": "https://transcripts.un.org/en/sc/10216?t=26:55"
-        },
-        {
-          "date": "2026-08-28",
-          "country": "Greece",
-          "text": "… for convening this meeting at this critical security juncture for Haiti. I would like to thank SRSG Mathieu and Deputy Emergency Relief Coordinator Atwater for their briefings. The horrific events in Keskov last Sunday are a painful …",
-          "t": "48:47",
-          "pageUrl": "https://transcripts.un.org/en/sc/10216?t=48:47"
-        },
-        {
-          "date": "2026-07-09",
-          "country": "UN",
-          "text": "… of SDG 11 Global Synthesis Report 2026. Tomorrow, I will be joined virtually from Haiti by Yuri Sadala, the Global Emergency Director of the Norwegian Refugee Council, and Maria Moita, the Director of the Department of Humanitarian Response …",
-          "t": "36:57",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-09?t=36:57"
-        },
-        {
-          "date": "2026-12-15",
-          "country": "Liberia",
-          "text": "The 10,297th meeting of the Security Council is called to order. The provisional agenda for this meeting is the question concerning Haiti. The agenda is adopted. In accordance with rule 37 of the Council's provisional rules of procedure, I …",
-          "t": "0:16",
-          "pageUrl": "https://transcripts.un.org/en/sc/10297?t=0:16"
-        },
-        {
-          "date": "2026-08-28",
-          "country": "Bahrain",
-          "text": "… of the Secretary-General and Head of the United Nations Integrated Office in Haiti, and Mr. Ratwatne, Acting Under-Secretary-General for Humanitarian Affairs. and Deputy Emergency Relief Coordinator, we thank them for their valuable …",
-          "t": "53:44",
-          "pageUrl": "https://transcripts.un.org/en/sc/10216?t=53:44"
-        },
-        {
-          "date": "2026-10-19",
-          "country": "UN",
-          "text": "… a brand new week, a brand new Monday. In a short while, we will have Carlos Ruiz Massieu, our special representative. for the Secretary-General in Haiti. He just briefed the Security Council, and he will be joining us here in person. …",
-          "t": "0:17",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-10-19?t=0:17"
-        },
-        {
-          "date": "2026-08-28",
-          "country": "Denmark",
-          "text": "The 10216th meeting of the Security Council is called to order. The provisional agenda for this meeting is the question concerning Haiti. The agenda is adopted. In accordance with Rule 37 of the Council's provisional rules of procedure, I …",
-          "t": "0:09",
-          "pageUrl": "https://transcripts.un.org/en/sc/10216?t=0:09"
-        },
-        {
-          "date": "2026-08-28",
-          "country": "Panama",
-          "text": "Thank you, Madam President. We thank you for convening this meeting, which Panama considers to be important. We also thank the Special Representative of the Secretary-General in Haiti, Carlos Ruiz Massieu. and the Acting Assistant Secretary …",
-          "t": "16:50",
-          "pageUrl": "https://transcripts.un.org/en/sc/10216?t=16:50"
-        },
-        {
-          "date": "2026-07-20",
-          "country": "BINU",
-          "text": "Thank you, Madam President. Madam President, distinguished members of the Council, Excellencies. It is a pleasure for me to brief you on the situation in Haiti together with Jack Christofides, Special Representative of the Gang Suppression …",
-          "t": "2:38",
-          "pageUrl": "https://transcripts.un.org/en/sc/10198?t=2:38"
-        },
-        {
-          "date": "2026-07-20",
-          "country": "Panama",
-          "text": "Thank you, Madam President. We are grateful for the briefings by the Special Representative of the Secretary-General for Haiti, Mr. Carlos Ruiz Massieu, the Executive Director of the United Nations Office on Drugs and Crime, Ms. Monica …",
-          "t": "67:57",
-          "pageUrl": "https://transcripts.un.org/en/sc/10198?t=1:07:57"
-        },
-        {
-          "date": "2026-07-20",
-          "country": "Russia",
-          "text": "We thank the Special Representative of the Secretary-General, Mr. Carlos Ruiz Massieu, as well as the Special Representative of the Secretary-General for Children in Armed Conflict, Ms. Vanessa Frazier, as well as the Executive Director of …",
-          "t": "99:54",
-          "pageUrl": "https://transcripts.un.org/en/sc/10198?t=1:39:54"
-        },
-        {
-          "date": "2026-07-20",
-          "country": "BINU",
-          "text": "Thank you, Madam President. Madam President, distinguished members of the Council, Excellencies. It is a pleasure for me to brief you on the situation in Haiti together with Jack Christofides, Special Representative of the Gang Suppression …",
-          "t": "2:33",
-          "pageUrl": "https://transcripts.un.org/en/sc/10198?t=2:33"
-        },
-        {
-          "date": "2026-07-20",
-          "country": "UNODC",
-          "text": "Madam President, distinguished members of Council, Excellencies. I am honored to address the Security Council for the first time as Executive Director of the United Nations Office on Drugs and Crime and to present UNODC's 11th Report on the …",
-          "t": "12:52",
-          "pageUrl": "https://transcripts.un.org/en/sc/10198?t=12:52"
-        },
-        {
-          "date": "2026-07-20",
-          "country": "GSF",
-          "text": "Madam President, distinguished Council members, thank you for the opportunity to brief you on the progress of the Haiti Gang Suppression Force. I'm honored to do so alongside Special Representatives Carlos Ruiz-Massieu and Vanessa Frazier, …",
-          "t": "39:24",
-          "pageUrl": "https://transcripts.un.org/en/sc/10198?t=39:24"
-        },
-        {
-          "date": "2026-07-10",
-          "country": "NRC",
-          "text": "… humanitarian partners, government representatives, and donors. What we found was clear compared to our last emergency director's visit. Haiti's crisis has become deeper, more complex, and more urgent. Just a few numbers: 6.4 million people, …",
-          "t": "46:36",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-10?t=46:36"
-        }
-      ]
-    },
-    {
       "id": "lby",
       "name": "Libya",
       "lon": 17.2,
@@ -7927,274 +8240,6 @@
       ]
     },
     {
-      "id": "ven",
-      "name": "Venezuela",
-      "lon": -66.9,
-      "lat": 6.4,
-      "volume": 1,
-      "level": "standard",
-      "trend": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1
-      ],
-      "top": "… before the earthquake. This leaves us now with a $627 million funding gap. To address those urgent needs. And the OCHA-managed Venezuela Humanitarian Fund is a crucial tool for that response, which allows us to get the support that comes in …",
-      "briefings": [
-        {
-          "date": "2026-08-28",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "… General for Humanitarian Affairs, Tom Fletcher, said today that humanitarians are moving at speed to save lives with OCHA and partners from the World Health Organization, the World Food Program, UNICEF, and various NGOs assisting national …",
-          "t": "34:01",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-08-28?t=34:01"
-        },
-        {
-          "date": "2026-07-24",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "… WFP You'll hear a bit more, a lot more from Venezuela from our guests, but I just wanted to flag some things from OCHA that tell us that humanitarian needs remain immense for tens of thousands of families. Since the first hours of the …",
-          "t": "42:28",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-24?t=42:28"
-        },
-        {
-          "date": "2026-07-08",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "… Venezuelan government officials. Also joined— he was joined by the resident humanitarian coordinator and the head of OCHA in Venezuela, Gianluca Rampolla. To discuss the ongoing response efforts and how we can continue to support affected …",
-          "t": "38:32",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-08?t=38:32"
-        },
-        {
-          "date": "2026-06-26",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "… international assistance is scaling up rapidly with urban search and rescue teams deploying from multiple countries. OCHA is supporting coordination efforts on the ground, facilitating information sharing, and working with partners to help …",
-          "t": "36:25",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-06-26?t=36:25"
-        },
-        {
-          "date": "2026-06-25",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "… efforts on the ground to ensure that assistance reaches those most in need as quickly and effectively as possible. OCHA is also supporting the coordination of incoming international search and rescue teams, which we expect will arrive or …",
-          "t": "31:45",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-06-25?t=31:45"
-        },
-        {
-          "date": "2026-07-08",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "… Turning to the situation in the occupied Palestinian territory, earlier today our colleague Tom Fletcher, the Emergency Relief Coordinator, who, as you know, is in Venezuela. But he did also have a virtual meeting from Venezuela with the …",
-          "t": "33:46",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-08?t=33:46"
-        },
-        {
-          "date": "2026-06-26",
-          "speaker": "OCHA",
-          "speakerAffiliation": "OCHA",
-          "speakerFunction": "",
-          "text": "No, just to, just to add that, um, the Emergency Relief Coordinator released $15 million from the Central Emergency Emergency Response Fund yesterday for the Venezuela response.",
-          "t": "41:26",
-          "pageUrl": "https://transcripts.un.org/en/briefing/geneva/2026-06-26?t=41:26"
-        },
-        {
-          "date": "2026-06-26",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "… Sorry about that. Just to flag that on Monday we will have Gianluca Rampolla del Tindaro, who's the resident coordinator coordinator and humanitarian coordinator in Venezuela. He will join you via video link from Caracas to speak to you …",
-          "t": "34:55",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-06-26?t=34:55"
-        },
-        {
-          "date": "2026-06-25",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "… solidarity with the people and government of Venezuela. As you know, the, the government has declared a state state of emergency in Venezuela, and while international support is rapidly mobilizing, including incoming urban search and rescue …",
-          "t": "30:47",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-06-25?t=30:47"
-        },
-        {
-          "date": "2026-06-26",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "… you an update on that before I move to other things. The Secretary-General last night spoke to the acting president of Venezuela, Delcy Rodriguez. In the call, he expressed his solidarity with the people and government of Venezuela …",
-          "t": "35:20",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-06-26?t=35:20"
-        }
-      ],
-      "leadership": [
-        {
-          "date": "2026-07-08",
-          "speaker": "USG Humanitarian Affairs and Emergency Relief Coordinator (OCHA)",
-          "speakerAffiliation": "OCHA",
-          "speakerFunction": "USG Humanitarian Affairs and Emergency Relief Coordinator",
-          "text": "… before the earthquake. This leaves us now with a $627 million funding gap. To address those urgent needs. And the OCHA-managed Venezuela Humanitarian Fund is a crucial tool for that response, which allows us to get the support that comes in …",
-          "t": "30:47",
-          "pageUrl": "https://transcripts.un.org/en/asset/k1r/k1rd9ufa5p?t=30:47"
-        },
-        {
-          "date": "2026-07-08",
-          "speaker": "Chair (OCHA)",
-          "speakerAffiliation": "OCHA",
-          "speakerFunction": "Chair",
-          "text": "… Affairs of the Bolivian Republic of Venezuela, Mr. Tom Fletcher, Under-Secretary-General for Humanitarian Affairs and Emergency Relief Coordinator, who is currently in Caracas, Venezuela, undertaking a mission at the core of the impact …",
-          "t": "1:41",
-          "pageUrl": "https://transcripts.un.org/en/asset/k1r/k1rd9ufa5p?t=1:41"
-        },
-        {
-          "date": "2026-07-08",
-          "speaker": "USG Humanitarian Affairs and Emergency Relief Coordinator (OCHA)",
-          "speakerAffiliation": "OCHA",
-          "speakerFunction": "USG Humanitarian Affairs and Emergency Relief Coordinator",
-          "text": "… levels of the buildings and they're inches apart. And then, as yesterday, after a couple of minutes of silence, the emergency worker raises two arms to signify that they haven't heard a sound. And the digging and the Searching continues. …",
-          "t": "23:34",
-          "pageUrl": "https://transcripts.un.org/en/asset/k1r/k1rd9ufa5p?t=23:34"
-        },
-        {
-          "date": "2026-07-08",
-          "speaker": "Chair (OCHA)",
-          "speakerAffiliation": "OCHA",
-          "speakerFunction": "Chair",
-          "text": "Excellencies, distinguished representatives and colleagues, good afternoon and thank you for joining us today. It's my great pleasure to welcome you to this ministerial-level member states briefing on the humanitarian response to the …",
-          "t": "0:01",
-          "pageUrl": "https://transcripts.un.org/en/asset/k1r/k1rd9ufa5p?t=0:01"
-        }
-      ],
-      "sc": [],
-      "onOcha": [
-        {
-          "date": "2026-12-16",
-          "country": "FUNVAP",
-          "text": "… very large barrier. In the example of the earthquake in Venezuela, We had been working for many years to collect data. OCHA in Venezuela also has been working with us to help us understand the population that's going to be impacted, which …",
-          "t": "51:57",
-          "pageUrl": "https://transcripts.un.org/en/asset/k1j/k1jchdwk2t?t=51:57"
-        },
-        {
-          "date": "2026-08-28",
-          "country": "UN",
-          "text": "… last week. Today, I'm in a visit also with WFP, the regional director and the national representative, as well as OCHA head of office. And the whole point is also to see how we can continue supporting teams on the ground. We have had …",
-          "t": "64:01",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-08-28?t=1:04:01"
-        },
-        {
-          "date": "2026-07-24",
-          "country": "UNFPA",
-          "text": "… health kits, and providing 16 health facilities with medical equipment and supplies. We are working closely with OCHA, IOM, UNHCR, and UNICEF to make temporary shelters safer for women and girls and providing psychosocial support, case …",
-          "t": "4:51",
-          "pageUrl": "https://transcripts.un.org/en/asset/k1z/k1zpymvha9?t=4:51"
-        },
-        {
-          "date": "2026-07-08",
-          "country": "Brazil",
-          "text": "… It is a result of years of collective investment, preparation, and investment we must protect, especially now, as OCHA and the humanitarian community. Facing the challenges and obstacles, ongoing reform of the global age architectures, uh, …",
-          "t": "47:45",
-          "pageUrl": "https://transcripts.un.org/en/asset/k1r/k1rd9ufa5p?t=47:45"
-        },
-        {
-          "date": "2026-07-08",
-          "country": "Turkey",
-          "text": "… Do you hear me now? Very well. Okay. Excellencies, distinguished colleagues, dear participants. I would like to thank OCHA for organizing this timely and important meeting. It was with deep sorrow that we learned of the devastating …",
-          "t": "52:30",
-          "pageUrl": "https://transcripts.un.org/en/asset/k1r/k1rd9ufa5p?t=52:30"
-        },
-        {
-          "date": "2026-07-07",
-          "country": "UN",
-          "text": "… as well as international financial institutions. So yesterday I guessed the answer to a question and I was wrong. OCHA also wants to clarify that the current status of humanitarian funding for Venezuela, which as you know had a response …",
-          "t": "29:46",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-07/2?t=29:46"
-        },
-        {
-          "date": "2026-06-26",
-          "country": "UNOG",
-          "text": "… the people and government of Venezuela. So we have a number of briefers. We'll start off immediately with Jens from OCHA, and then we'll go down the line with UNHCR, IFRC, WHO, and IOM. So starting off with Jens, over to you.",
-          "t": "1:01",
-          "pageUrl": "https://transcripts.un.org/en/briefing/geneva/2026-06-26?t=1:01"
-        },
-        {
-          "date": "2026-07-08",
-          "country": "EU",
-          "text": "… it's really on action. First, from the very first hours, we mobilized every tool And to help save lives and bring relief to the victims of this tragedy, we activated our Copernicus satellite service, giving rescuers emergency maps to …",
-          "t": "35:01",
-          "pageUrl": "https://transcripts.un.org/en/asset/k1r/k1rd9ufa5p?t=35:01"
-        },
-        {
-          "date": "2026-07-07",
-          "country": "UN",
-          "text": "… and projects. Full report is available to you on the internet. Uh, also want to flag that, uh, Tom Fletcher, our emergency relief coordinator, Michael Fletcher is arriving today in Venezuela. He'll be on a 4-day visit to meet with survivors …",
-          "t": "28:29",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-07/2?t=28:29"
-        },
-        {
-          "date": "2026-07-07",
-          "country": "UN",
-          "text": "… 12:45, there'll be a briefing here on the Sustainable Development Goals Report 2026. It will be launched by our Deputy Secretary-General, Amina Mohammed. Joining her will be the Under-Secretary-General for Economic and Social Affairs, Lee …",
-          "t": "26:39",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-07/2?t=26:39"
-        },
-        {
-          "date": "2026-07-16",
-          "country": "UN",
-          "text": "Good afternoon. In a short while, we'll be joined virtually by our guest, Lia Poggio, the Chief of Mission in Venezuela for the International Organization of Migration. She will be briefing us live from Caracas, where IOM, as you know, is …",
-          "t": "31:54",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-16?t=31:54"
-        },
-        {
-          "date": "2026-07-08",
-          "country": "Interpreter",
-          "text": "And we would like to thank again the United Nations Under-Secretary-General for Humanitarian Affairs, Mr. Tom Fletcher, as well as other institutions and ministers for all of their support, especially of those 170 nations that one way or …",
-          "t": "17:46",
-          "pageUrl": "https://transcripts.un.org/en/asset/k1r/k1rd9ufa5p?t=17:46"
-        },
-        {
-          "date": "2026-07-07",
-          "country": "UN",
-          "text": "Sorry, bear with me 2 seconds. Alright, good afternoon. Thank you for joining us, and I'm sure you're all watching the game on your laptops. No? No? Okay. All right. You would never. Thank you. Yeah. I won't check. Just a reminder, 12:45, …",
-          "t": "26:19",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-07/2?t=26:19"
-        },
-        {
-          "date": "2026-06-30",
-          "country": "UN",
-          "text": "… They will be presenting the findings ahead of the inaugural Global Dialogue on AI Governance, which is scheduled for Geneva the 6th and 7th of July. The two co-chairs will be participating virtually, but the Secretary General will be here …",
-          "t": "0:44",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-06-30?t=0:44"
-        },
-        {
-          "date": "2026-07-07",
-          "country": "UN",
-          "text": "… Mohammed. Joining her will be the Under-Secretary-General for Economic and Social Affairs, Lee Jun-hwa, and the Acting Director of the Statistics Division of the Department of Economic and Social Affairs, our friend Shantanu Mukherjee. Then …",
-          "t": "26:43",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-07/2?t=26:43"
-        },
-        {
-          "date": "2026-06-30",
-          "country": "UN",
-          "text": "Greetings. Just a short while, I will be joined online by Stephanie Hochstatter, the World Food Program's country director in Venezuela. She will be briefing you from the port city of La Guardia to speak to you about obviously the situation …",
-          "t": "0:01",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-06-30?t=0:01"
-        }
-      ]
-    },
-    {
       "id": "tcd",
       "name": "Chad",
       "lon": 19,
@@ -8244,7 +8289,7 @@
       "name": "Global / not country-specific",
       "lon": null,
       "lat": null,
-      "volume": 131,
+      "volume": 132,
       "level": "elevated",
       "trend": [
         20,
@@ -8258,7 +8303,7 @@
         25,
         26,
         46,
-        28
+        29
       ],
       "top": "… for example, by developing triggers for funding to be released in anticipation of forecasted events. So since 2020, OCHA has been turning forecasts into action by identifying triggers to release funding and pre-agreeing the actions. The …",
       "briefings": [
@@ -9828,6 +9873,13 @@
           "text": "… treatment, care, and services; to continue ensuring the leadership of communities in the HIV response; respect for human rights; adequate financing; and a revival of the multilateral spirit that has driven HIV response from the very start. …",
           "t": "32:28",
           "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-06-22?t=32:28"
+        },
+        {
+          "date": "2026-12-18",
+          "country": "Georgia",
+          "text": "… like to make some following remarks in my national capacity. Dear Secretary General, first of all, let me thank you for your report, commend for your UNHAT initiative, for your vision, and for 10 years of the service to this organization. …",
+          "t": "154:13",
+          "pageUrl": "https://transcripts.un.org/en/asset/k1l/k1ljew8vv4?t=2:34:13"
         },
         {
           "date": "2026-12-11",
