@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T20:57:41.579Z",
+  "generatedAt": "2026-12-21T03:25:22.179Z",
   "dataQuality": "ok",
   "crises": [
     {
@@ -10,18 +10,18 @@
       "volume": 26,
       "level": "elevated",
       "trend": [
+        4,
         5,
+        7,
+        2,
         5,
-        6,
         2,
-        6,
-        2,
-        7,
-        7,
+        8,
+        9,
+        11,
+        4,
         3,
-        15,
-        0,
-        8
+        5
       ],
       "top": "… that is devastating. And your story, I think, brings reality to what's happening on the ground. Last year, the Emergency Relief Coordinator spoke here, and he feared that we will meet again to think about new words to describe the suffering …",
       "briefings": [
@@ -368,15 +368,6 @@
           "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-08?t=33:46"
         },
         {
-          "date": "2026-06-23",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "… Council's strong message that there can be no impunity for attacks against UN peacekeepers. Tom Fletcher, Head of our Emergency Relief Coordinator, announced this morning that $110 million was being released from the UN Central Emergency …",
-          "t": "15:50",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-06-23?t=15:50"
-        },
-        {
           "date": "2026-11-19",
           "speaker": "Spokesperson (UN)",
           "speakerAffiliation": "UN",
@@ -384,6 +375,15 @@
           "text": "… we good? Great. Good afternoon. Today, I will be joined here by our guests, Naveed Hanif, Assistant Secretary General for Economic Development, and Vincenzo Acquaro, Chief of Digital Government Branch, Division of Public Institutions and …",
           "t": "22:14",
           "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-11-19?t=22:14"
+        },
+        {
+          "date": "2026-11-17",
+          "speaker": "Spokesperson (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson",
+          "text": "… We'll get started now, and other people can join in as they so choose. Tomorrow, my guest will be Lee Jun-hwa, Under-Secretary-General for Economic and Social Affairs. and Secretary General of the 2026 UN Water Conference, as well as the …",
+          "t": "0:50",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-11-17?t=0:50"
         }
       ],
       "leadership": [
@@ -892,18 +892,18 @@
       "volume": 16,
       "level": "elevated",
       "trend": [
-        5,
+        4,
         11,
         0,
         5,
         4,
-        3,
-        9,
+        12,
+        1,
         4,
-        1,
+        0,
         3,
-        1,
-        11
+        11,
+        1
       ],
       "top": "… water, and other essentials. Those who choose to leave must be able to do so voluntarily, safely, and with dignity. OCHA stands ready to provide support to parties to make this possible. Mr. President, the growing danger of humanitarian …",
       "briefings": [
@@ -1231,8 +1231,8 @@
           "speakerAffiliation": "OCHA",
           "speakerFunction": "ASG for Humanitarian Affairs and Deputy Emergency Relief Coordinator",
           "text": "… water, and other essentials. Those who choose to leave must be able to do so voluntarily, safely, and with dignity. OCHA stands ready to provide support to parties to make this possible. Mr. President, the growing danger of humanitarian …",
-          "t": "32:23",
-          "pageUrl": "https://transcripts.un.org/en/sc/10295?t=32:23"
+          "t": "17:38",
+          "pageUrl": "https://transcripts.un.org/en/sc/10295?t=17:38"
         },
         {
           "date": "2026-11-09",
@@ -1267,8 +1267,8 @@
           "speakerAffiliation": "OCHA",
           "speakerFunction": "ASG for Humanitarian Affairs and Deputy Emergency Relief Coordinator",
           "text": "… Mr. President, across most of Ukraine, people now face scheduled power cuts to manage electricity shortages on top of emergency outages. More than 3 million elderly people and 1.5 persons with disability live alone. in Ukrainian cities. For …",
-          "t": "28:51",
-          "pageUrl": "https://transcripts.un.org/en/sc/10295?t=28:51"
+          "t": "14:07",
+          "pageUrl": "https://transcripts.un.org/en/sc/10295?t=14:07"
         },
         {
           "date": "2026-07-09",
@@ -1300,9 +1300,9 @@
         {
           "date": "2026-12-14",
           "country": "Panama",
-          "text": "… We are grateful for the briefings presented by USG, Ms. Rosemary DiCarlo, the Assistant Secretary General of OCHA, Mohammed Yaya, and the Executive Director of UNICEF, Catherine Russell. All contributions were invaluable. They provided us …",
-          "t": "86:31",
-          "pageUrl": "https://transcripts.un.org/en/sc/10295?t=1:26:31"
+          "text": "… We are grateful for the briefings presented by USG, Ms. Rosemary DeCarlo, the Assistant Secretary General of OCHA, Mohammed Yaya, and the Executive Director of UNICEF, Catherine Russell. All contributions were invaluable. They provided us …",
+          "t": "71:47",
+          "pageUrl": "https://transcripts.un.org/en/sc/10295?t=1:11:47"
         },
         {
           "date": "2026-11-09",
@@ -1370,9 +1370,9 @@
         {
           "date": "2026-12-14",
           "country": "Liberia",
-          "text": "… Political and Peacebuilding Affairs; Mr. Mohamed Yaya, Assistant Secretary-General for Humanitarian Affairs and Deputy Emergency Relief Coordinator; and Ms. Catherine Russell, Executive Director of the United Nations Children Fund. It is so …",
-          "t": "15:45",
-          "pageUrl": "https://transcripts.un.org/en/sc/10295?t=15:45"
+          "text": "… and Peacebuilding Affairs; Mr. Mohammed Yahya, Assistant Secretary-General for Humanitarian Affairs and Deputy Emergency Relief Coordinator; and Ms. Catherine Russell, Executive Director of the United Nations Children Fund. It is so …",
+          "t": "1:01",
+          "pageUrl": "https://transcripts.un.org/en/sc/10295?t=1:01"
         },
         {
           "date": "2026-11-09",
@@ -1461,16 +1461,16 @@
         {
           "date": "2026-12-14",
           "country": "Liberia",
-          "text": "The 10,295th meeting of the Security Council is called to order. The provisional agenda for this meeting is maintenance of peace and security of Ukraine. The agenda is adopted. In accordance with Rule 37 of the Council's Provisional Rules …",
-          "t": "15:01",
-          "pageUrl": "https://transcripts.un.org/en/sc/10295?t=15:01"
+          "text": "The 10295th meeting of the Security Council is called to order. The provisional agenda for this meeting is maintenance of peace and security of Ukraine. The agenda is adopted. In accordance with Rule 37 of the Council’s Provisional Rules of …",
+          "t": "0:17",
+          "pageUrl": "https://transcripts.un.org/en/sc/10295?t=0:17"
         },
         {
           "date": "2026-12-14",
           "country": "Bahrain",
           "text": "Mr. President, at the outset, I would like to thank Ms. Rosemary DiCarlo, Under-Secretary-General for Political and Peacebuilding Affairs; Mr. Muhammad Yahya, Assistant Secretary-General for Humanitarian Affairs; and Ms. Catherine Russell, …",
-          "t": "106:38",
-          "pageUrl": "https://transcripts.un.org/en/sc/10295?t=1:46:38"
+          "t": "91:54",
+          "pageUrl": "https://transcripts.un.org/en/sc/10295?t=1:31:54"
         },
         {
           "date": "2026-09-23",
@@ -1566,16 +1566,16 @@
         {
           "date": "2026-12-14",
           "country": "Greece",
-          "text": "… I also express my appreciation to Under-Secretary-General DiCarlo, Assistant Secretary-General Yahya, and Executive Director Russell for the sobering briefings. Month after month, the vast majority of this Council has been calling for an …",
-          "t": "60:36",
-          "pageUrl": "https://transcripts.un.org/en/sc/10295?t=1:00:36"
+          "text": "… I also express my appreciation to Under-Secretary-General Di Carlo, Assistant Secretary-General Yahya, and Executive Director Russell for the sobering briefings. Month after month, the vast majority of this Council has been calling for an …",
+          "t": "45:51",
+          "pageUrl": "https://transcripts.un.org/en/sc/10295?t=45:51"
         },
         {
           "date": "2026-12-14",
           "country": "China",
           "text": "President, I thank Under-Secretary-General DiCarlo, Assistant Secretary-General Yahya, and Executive Director Russo for their briefings. As another year draws to a close, the Ukraine crisis remains unresolved. Reflecting on the past year, …",
-          "t": "102:16",
-          "pageUrl": "https://transcripts.un.org/en/sc/10295?t=1:42:16"
+          "t": "87:31",
+          "pageUrl": "https://transcripts.un.org/en/sc/10295?t=1:27:31"
         },
         {
           "date": "2026-12-08",
@@ -1682,16 +1682,16 @@
       "name": "Yemen",
       "lon": 48,
       "lat": 15,
-      "volume": 15,
+      "volume": 14,
       "level": "elevated",
       "trend": [
         0,
-        6,
-        2,
-        2,
-        4,
         8,
-        6,
+        0,
+        3,
+        5,
+        7,
+        5,
         2,
         1,
         11,
@@ -2256,20 +2256,20 @@
       "name": "Afghanistan",
       "lon": 66,
       "lat": 34,
-      "volume": 12,
+      "volume": 11,
       "level": "elevated",
       "trend": [
         2,
-        1,
         0,
         1,
+        0,
         0,
         1,
         1,
         2,
         0,
-        0,
-        11,
+        1,
+        10,
         0
       ],
       "top": "… in support. Nutrition surveys also continue to show emergency levels of acute malnutrition across much of the region. OCHA once again calls for the protection of civilians and civilian infrastructure, and for rapid, flexible, and sustained …",
@@ -2529,18 +2529,18 @@
       "volume": 11,
       "level": "elevated",
       "trend": [
-        4,
+        0,
         0,
         3,
+        5,
         4,
-        4,
-        2,
         1,
         1,
         2,
+        1,
         6,
-        1,
-        2
+        3,
+        0
       ],
       "top": "No, it is here in New York. Okay. But our colleagues at OCHA will be delighted to give you more details.",
       "briefings": [
@@ -2716,15 +2716,6 @@
           "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-09-01?t=59:49"
         },
         {
-          "date": "2026-06-23",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "… Council's strong message that there can be no impunity for attacks against UN peacekeepers. Tom Fletcher, Head of our Emergency Relief Coordinator, announced this morning that $110 million was being released from the UN Central Emergency …",
-          "t": "15:50",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-06-23?t=15:50"
-        },
-        {
           "date": "2026-07-06",
           "speaker": "Spokesperson (UN)",
           "speakerAffiliation": "UN",
@@ -2732,15 +2723,6 @@
           "text": "… yet. And before we get to more football, at 1:15 PM there will be a briefing here by our friend Jean-Pierre Lacroix, Under-Secretary-General for Peace Operations. He will be joined by Faisal Shakhar, the UN Police Advisor, and they will be …",
           "t": "36:59",
           "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-06?t=36:59"
-        },
-        {
-          "date": "2026-06-23",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "… the same answer: a fast, fair transition to clean energy, a surge in adaptation, resilience, and climate justice for those already facing climate harm. The good news, he said, is that unlike every past energy crisis, we now have a clear way …",
-          "t": "0:38",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-06-23?t=0:38"
         },
         {
           "date": "2026-12-14",
@@ -2831,15 +2813,6 @@
           "text": "… had to cancel at the last minute. But we're trying to get him reprogrammed very soon. We will have Pekka Havisto, the Secretary-General's Personal Envoy for Sudan. He should be here in about half an hour or so. Let me start off first with a …",
           "t": "29:06",
           "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-06-25?t=29:06"
-        },
-        {
-          "date": "2026-06-23",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "All right. Speaking of announcements, good morning. The Secretary-General remains in London, where earlier today he delivered a special address at the London Climate Action Week. He said that our world is facing two crises: a climate crisis …",
-          "t": "0:05",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-06-23?t=0:05"
         },
         {
           "date": "2026-12-02",
@@ -3090,17 +3063,17 @@
       "level": "elevated",
       "trend": [
         0,
-        1,
-        1,
+        2,
         0,
         0,
+        0,
+        2,
+        0,
+        2,
         1,
-        1,
-        1,
-        1,
-        1,
-        6,
-        2
+        0,
+        7,
+        1
       ],
       "top": "Thank you so much, Helen. And I think to kick off on the point of what we call it, before the Ebola outbreak, DRC was a humanitarian crisis. where, as the Deputy Director referred to, we have well over 100 armed groups operating. We have …",
       "briefings": [
@@ -3253,9 +3226,9 @@
         {
           "date": "2026-12-14",
           "country": "DR Congo",
-          "text": "Mr. President, the Democratic Republic of the Congo thanks Liberia for having convened this debate. We also wish to thank the Under-Secretary-General for Political and Peacebuilding Affairs, Madam Rosemary DiCarlo, the Assistant …",
-          "t": "94:48",
-          "pageUrl": "https://transcripts.un.org/en/sc/10295?t=1:34:48"
+          "text": "Mr. President, the Democratic Republic of the Congo thanks Liberia for having convened this debate. We also wish to thank the Under-Secretary-General for Political and Peacebuilding Affairs. Madame Rosemary DiCarlo, the Assistant Secretary …",
+          "t": "80:01",
+          "pageUrl": "https://transcripts.un.org/en/sc/10295?t=1:20:01"
         },
         {
           "date": "2026-11-30",
@@ -3422,17 +3395,17 @@
       "level": "elevated",
       "trend": [
         0,
-        0,
         1,
         0,
         0,
-        1,
+        0,
+        2,
+        0,
         1,
         1,
         0,
-        1,
-        6,
-        2
+        7,
+        1
       ],
       "top": "… remaining colleagues and other affiliated people. Turning to The Democratic Republic of the Congo, our colleagues at OCHA tell us that dozens of civilians were killed overnight in Beni territory in North Kivu. According to local sources, at …",
       "briefings": [
@@ -3545,9 +3518,9 @@
         {
           "date": "2026-12-14",
           "country": "DR Congo",
-          "text": "Mr. President, the Democratic Republic of the Congo thanks Liberia for having convened this debate. We also wish to thank the Under-Secretary-General for Political and Peacebuilding Affairs, Madam Rosemary DiCarlo, the Assistant …",
-          "t": "94:48",
-          "pageUrl": "https://transcripts.un.org/en/sc/10295?t=1:34:48"
+          "text": "Mr. President, the Democratic Republic of the Congo thanks Liberia for having convened this debate. We also wish to thank the Under-Secretary-General for Political and Peacebuilding Affairs. Madame Rosemary DiCarlo, the Assistant Secretary …",
+          "t": "80:01",
+          "pageUrl": "https://transcripts.un.org/en/sc/10295?t=1:20:01"
         },
         {
           "date": "2026-11-30",
@@ -3689,13 +3662,13 @@
         0,
         0,
         0,
+        1,
+        0,
         0,
         1,
         0,
-        1,
+        9,
         0,
-        1,
-        8,
         0
       ],
       "top": "… the work of Mr. Havisto. But sadly, as you all know and you’ve seen, these attacks are continuing. Our colleagues at OCHA says they’re alarmed by the continuing drone attacks on critical energy infrastructure, which is causing widespread …",
@@ -3823,13 +3796,13 @@
         0,
         2,
         0,
+        1,
+        1,
+        1,
         0,
+        4,
         2,
-        0,
-        1,
-        1,
-        4,
-        4,
+        3,
         0,
         0
       ],
@@ -3977,11 +3950,11 @@
         1,
         2,
         0,
-        0,
+        1,
         4,
         1,
-        1,
-        2
+        2,
+        0
       ],
       "top": "… 412,000 people remain displaced across the country, including some 30,000 people still living in collective shelters. OCHA warns that humanitarian needs remain high. Many displaced and returning families continue to face financial pressures …",
       "briefings": [
@@ -4183,17 +4156,17 @@
       "level": "elevated",
       "trend": [
         0,
-        0,
         1,
         0,
         1,
+        0,
         0,
         0,
         0,
         0,
         4,
-        1,
-        3
+        2,
+        2
       ],
       "top": "… the A3, namely the Democratic Republic of the Congo, Liberia, and my own country, Somalia. We thank ASG Khayyari and OCHA Acting ASG Ratwathe for their comprehensive briefing. We also welcome the participation of the Permanent …",
       "briefings": [],
@@ -4217,9 +4190,9 @@
         {
           "date": "2026-12-14",
           "country": "DR Congo",
-          "text": "Mr. President, the Democratic Republic of the Congo thanks Liberia for having convened this debate. We also wish to thank the Under-Secretary-General for Political and Peacebuilding Affairs, Madam Rosemary DiCarlo, the Assistant …",
-          "t": "94:48",
-          "pageUrl": "https://transcripts.un.org/en/sc/10295?t=1:34:48"
+          "text": "Mr. President, the Democratic Republic of the Congo thanks Liberia for having convened this debate. We also wish to thank the Under-Secretary-General for Political and Peacebuilding Affairs. Madame Rosemary DiCarlo, the Assistant Secretary …",
+          "t": "80:01",
+          "pageUrl": "https://transcripts.un.org/en/sc/10295?t=1:20:01"
         },
         {
           "date": "2026-10-12",
@@ -4415,97 +4388,6 @@
       ]
     },
     {
-      "id": "brb",
-      "name": "Barbados",
-      "lon": -59.5,
-      "lat": 13.2,
-      "volume": 7,
-      "level": "elevated",
-      "trend": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        3,
-        4,
-        0,
-        0,
-        0
-      ],
-      "top": "… Ukrainians through another winter, but also to lay the foundations for longer-term recovery. And on the ground, our OCHA colleagues said they’ve received reports from authorities that between Friday and this morning, nearly 30 civilians …",
-      "briefings": [
-        {
-          "date": "2026-11-23",
-          "speaker": "Spokesperson (UN Secretariat)",
-          "speakerAffiliation": "UN Secretariat",
-          "speakerFunction": "Spokesperson",
-          "text": "… Ukrainians through another winter, but also to lay the foundations for longer-term recovery. And on the ground, our OCHA colleagues said they’ve received reports from authorities that between Friday and this morning, nearly 30 civilians …",
-          "t": "34:28",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-11-23?t=34:28"
-        },
-        {
-          "date": "2026-11-20",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "… solution to the conflict, and urge all parties to find a pathway back to political negotiations. Meanwhile, our OCHA colleagues tell us that civilians continue to suffer the effects of escalating violence and severe access restrictions. In …",
-          "t": "4:43",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-11-20?t=4:43"
-        },
-        {
-          "date": "2026-11-20",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "Good afternoon, everyone. Today, I will be joined here by our guest, Amandeep Singh Gill, Under-Secretary-General and Special Envoy for Digital and Emerging Technologies, who will brief on the Summit on AI Safety in Barbados. I'll say more …",
-          "t": "0:05",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-11-20?t=0:05"
-        },
-        {
-          "date": "2026-11-24",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "… this message message forward from yesterday's Bridgetown Special Summit on AI safety in Barbados, where he called for stronger international cooperation to ensure that AI is developed safely and its benefits are shared by all. Emerging …",
-          "t": "28:14",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-11-24?t=28:14"
-        },
-        {
-          "date": "2026-11-23",
-          "speaker": "Spokesperson (UN Secretariat)",
-          "speakerAffiliation": "UN Secretariat",
-          "speakerFunction": "Spokesperson",
-          "text": "… Section at UN Women. They'll be here to brief you on the new data and key messages ahead of the International Day for the Elimination of Violence against Women, which falls on November 25th, and on the 16 Days of Activism campaign running …",
-          "t": "25:14",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-11-23?t=25:14"
-        },
-        {
-          "date": "2026-11-23",
-          "speaker": "Spokesperson (UN Secretariat)",
-          "speakerAffiliation": "UN Secretariat",
-          "speakerFunction": "Spokesperson",
-          "text": "… a thing. In a short while, we will be joined by our guests, and that is Nyaradzwai Gumbonzvanda, the Deputy Executive Director of UN Women. And we will also be joined by Kalliope Manjeru, the Chief of Ending Violence Against Women Section …",
-          "t": "24:55",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-11-23?t=24:55"
-        },
-        {
-          "date": "2026-11-20",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "… Barbados. I'll say more on that shortly. Then on Monday, our guests will be Nyaradzi Gubonzvanda, the Deputy Executive Director for Normative Support, UN System Coordination and Programme at UN Women. and Kalaipii Mengeru, Chief of the …",
-          "t": "0:19",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-11-20?t=0:19"
-        }
-      ],
-      "leadership": [],
-      "sc": [],
-      "onOcha": []
-    },
-    {
       "id": "syr",
       "name": "Syria",
       "lon": 38.5,
@@ -4514,13 +4396,13 @@
       "level": "elevated",
       "trend": [
         0,
-        0,
         7,
         0,
         0,
         0,
         0,
         9,
+        0,
         0,
         0,
         6,
@@ -4918,8 +4800,8 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         3,
         0
       ],
@@ -5051,16 +4933,16 @@
       "level": "elevated",
       "trend": [
         1,
-        0,
         1,
+        0,
         2,
         1,
         0,
         0,
         0,
         0,
-        1,
-        3,
+        2,
+        2,
         0
       ],
       "top": "… good afternoon. In a short while, we will be joined remotely from Mogadishu by Gemma Connell, who is the Director of OCHA’s Crisis Response Division. She’ll brief you on the humanitarian situation in Somalia, including the challenges facing …",
@@ -5294,8 +5176,8 @@
         0,
         0,
         3,
-        0,
         1,
+        0,
         0
       ],
       "top": "… an atrocious humanitarian situation in most parts of the country. An assessment in Blue Nile State conducted by OCHA and its partners identified more than 6,700 newly displaced families. These families are in urgent need of water, food, …",
@@ -5636,6 +5518,97 @@
       ]
     },
     {
+      "id": "brb",
+      "name": "Barbados",
+      "lon": -59.5,
+      "lat": 13.2,
+      "volume": 4,
+      "level": "elevated",
+      "trend": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        1,
+        0,
+        0,
+        0
+      ],
+      "top": "… Ukrainians through another winter, but also to lay the foundations for longer-term recovery. And on the ground, our OCHA colleagues said they’ve received reports from authorities that between Friday and this morning, nearly 30 civilians …",
+      "briefings": [
+        {
+          "date": "2026-11-23",
+          "speaker": "Spokesperson (UN Secretariat)",
+          "speakerAffiliation": "UN Secretariat",
+          "speakerFunction": "Spokesperson",
+          "text": "… Ukrainians through another winter, but also to lay the foundations for longer-term recovery. And on the ground, our OCHA colleagues said they’ve received reports from authorities that between Friday and this morning, nearly 30 civilians …",
+          "t": "34:28",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-11-23?t=34:28"
+        },
+        {
+          "date": "2026-11-20",
+          "speaker": "Spokesperson (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson",
+          "text": "… solution to the conflict, and urge all parties to find a pathway back to political negotiations. Meanwhile, our OCHA colleagues tell us that civilians continue to suffer the effects of escalating violence and severe access restrictions. In …",
+          "t": "4:43",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-11-20?t=4:43"
+        },
+        {
+          "date": "2026-11-20",
+          "speaker": "Spokesperson (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson",
+          "text": "Good afternoon, everyone. Today, I will be joined here by our guest, Amandeep Singh Gill, Under-Secretary-General and Special Envoy for Digital and Emerging Technologies, who will brief on the Summit on AI Safety in Barbados. I'll say more …",
+          "t": "0:05",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-11-20?t=0:05"
+        },
+        {
+          "date": "2026-11-24",
+          "speaker": "Spokesperson (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson",
+          "text": "… this message message forward from yesterday's Bridgetown Special Summit on AI safety in Barbados, where he called for stronger international cooperation to ensure that AI is developed safely and its benefits are shared by all. Emerging …",
+          "t": "28:14",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-11-24?t=28:14"
+        },
+        {
+          "date": "2026-11-23",
+          "speaker": "Spokesperson (UN Secretariat)",
+          "speakerAffiliation": "UN Secretariat",
+          "speakerFunction": "Spokesperson",
+          "text": "… Section at UN Women. They'll be here to brief you on the new data and key messages ahead of the International Day for the Elimination of Violence against Women, which falls on November 25th, and on the 16 Days of Activism campaign running …",
+          "t": "25:14",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-11-23?t=25:14"
+        },
+        {
+          "date": "2026-11-23",
+          "speaker": "Spokesperson (UN Secretariat)",
+          "speakerAffiliation": "UN Secretariat",
+          "speakerFunction": "Spokesperson",
+          "text": "… a thing. In a short while, we will be joined by our guests, and that is Nyaradzwai Gumbonzvanda, the Deputy Executive Director of UN Women. And we will also be joined by Kalliope Manjeru, the Chief of Ending Violence Against Women Section …",
+          "t": "24:55",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-11-23?t=24:55"
+        },
+        {
+          "date": "2026-11-20",
+          "speaker": "Spokesperson (UN)",
+          "speakerAffiliation": "UN",
+          "speakerFunction": "Spokesperson",
+          "text": "… Barbados. I'll say more on that shortly. Then on Monday, our guests will be Nyaradzi Gubonzvanda, the Deputy Executive Director for Normative Support, UN System Coordination and Programme at UN Women. and Kalaipii Mengeru, Chief of the …",
+          "t": "0:19",
+          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-11-20?t=0:19"
+        }
+      ],
+      "leadership": [],
+      "sc": [],
+      "onOcha": []
+    },
+    {
       "id": "ven",
       "name": "Venezuela",
       "lon": -66.9,
@@ -5931,8 +5904,8 @@
       "trend": [
         0,
         0,
-        0,
-        2,
+        1,
+        1,
         3,
         0,
         1,
@@ -6035,15 +6008,6 @@
           "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-23?t=8:58"
         },
         {
-          "date": "2026-06-23",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "… front, UNIFIL facilitated 12 humanitarian missions by 3 different UN agencies in Sector West in coordination with OCHA. And on the broader point, we've been asked about contacts senior UN officials have had on the Lebanon crisis. I can tell …",
-          "t": "6:22",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-06-23?t=6:22"
-        },
-        {
           "date": "2026-09-11",
           "speaker": "Spokesperson (UN)",
           "speakerAffiliation": "UN",
@@ -6080,15 +6044,6 @@
           "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-07-13/2?t=3:10"
         },
         {
-          "date": "2026-06-23",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "… Council's strong message that there can be no impunity for attacks against UN peacekeepers. Tom Fletcher, Head of our Emergency Relief Coordinator, announced this morning that $110 million was being released from the UN Central Emergency …",
-          "t": "15:50",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-06-23?t=15:50"
-        },
-        {
           "date": "2026-12-17",
           "speaker": "Spokesperson for the SG (UN)",
           "speakerAffiliation": "UN",
@@ -6116,15 +6071,6 @@
           "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-09-11?t=10:13"
         },
         {
-          "date": "2026-06-23",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "… the same answer: a fast, fair transition to clean energy, a surge in adaptation, resilience, and climate justice for those already facing climate harm. The good news, he said, is that unlike every past energy crisis, we now have a clear way …",
-          "t": "0:38",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-06-23?t=0:38"
-        },
-        {
           "date": "2026-10-29",
           "speaker": "Associate Spokesperson (UN)",
           "speakerAffiliation": "UN",
@@ -6150,15 +6096,6 @@
           "text": "… you. Yeah. All right. Good afternoon. Bear with me, since we had no briefing yesterday, we have a bit of a data dump for you, but perhaps even some news. But you will be the judge of that. As you heard this morning, the Secretary-General …",
           "t": "36:49",
           "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-09-08?t=36:49"
-        },
-        {
-          "date": "2026-06-23",
-          "speaker": "Spokesperson (UN)",
-          "speakerAffiliation": "UN",
-          "speakerFunction": "Spokesperson",
-          "text": "All right. Speaking of announcements, good morning. The Secretary-General remains in London, where earlier today he delivered a special address at the London Climate Action Week. He said that our world is facing two crises: a climate crisis …",
-          "t": "0:05",
-          "pageUrl": "https://transcripts.un.org/en/briefing/sg/2026-06-23?t=0:05"
         },
         {
           "date": "2026-11-12",
@@ -6355,8 +6292,8 @@
       "trend": [
         0,
         0,
-        0,
         2,
+        0,
         0,
         0,
         0,
@@ -6582,15 +6519,15 @@
       "volume": 3,
       "level": "elevated",
       "trend": [
-        0,
-        8,
+        1,
+        7,
         2,
         0,
         1,
         0,
         0,
-        0,
-        3,
+        2,
+        1,
         0,
         0,
         0
@@ -6782,9 +6719,9 @@
         0,
         0,
         0,
-        0,
         2,
-        1
+        1,
+        0
       ],
       "top": "… start by thanking the co-hosts of this very important event, the United Kingdom, EU, the UN, represented by UNDP and OCHA, and all the respected panelists with me on the table. Today, we gather at a critical moment for the international …",
       "briefings": [],
@@ -7178,13 +7115,6 @@
           "text": "Vice President, distinguished members and observers of the Board, dear colleagues, I deliver this statement on behalf of Albania, Australia, Belgium, Canada, Croatia, Denmark, Finland, France, Germany, Iceland, Ireland, Kingdom of the …",
           "t": "22:55",
           "pageUrl": "https://transcripts.un.org/en/asset/k1j/k1j4ujp34q?t=22:55"
-        },
-        {
-          "date": "2026-06-23",
-          "country": "Moldova",
-          "text": "Thank you, Madam President, Madam Executive Director, distinguished members of the Executive Board and observers. I deliver this statement on behalf of Australia, Armenia, Belgium, Bulgaria, Canada, Croatia, the Czech Republic, Denmark, …",
-          "t": "19:21",
-          "pageUrl": "https://transcripts.un.org/en/asset/k18/k1802pumad?t=19:21"
         }
       ]
     },
@@ -7203,8 +7133,8 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0,
         1,
         0
@@ -7297,8 +7227,8 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0,
         0,
         0,
@@ -7379,8 +7309,8 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         1,
         0
       ],
@@ -7460,8 +7390,8 @@
       "volume": 2,
       "level": "standard",
       "trend": [
-        0,
         1,
+        0,
         0,
         0,
         0,
@@ -7469,8 +7399,8 @@
         0,
         3,
         0,
-        0,
         2,
+        0,
         0
       ],
       "top": "… of Dnipro and Zaporizhzhia recorded the most casualties, and the UN and our humanitarian partners there are providing emergency repair materials, essential supplies, and psychosocial support to people impacted by the latest attacks. Attacks …",
@@ -7602,8 +7532,8 @@
       "trend": [
         0,
         0,
-        0,
         1,
+        0,
         0,
         0,
         0,
@@ -7740,8 +7670,8 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         1
       ],
       "top": "… I'm Margaret Bashir. I'm your moderator. I am a former longtime UN correspondent. It's a pleasure to be with you today for this important event, which is co-hosted by Denmark and Mozambique. In my many years as a journalist covering …",
@@ -8149,21 +8079,21 @@
       "name": "Global / not country-specific",
       "lon": null,
       "lat": null,
-      "volume": 131,
+      "volume": 128,
       "level": "elevated",
       "trend": [
-        15,
-        19,
-        45,
-        25,
-        28,
-        9,
-        9,
-        21,
-        25,
+        16,
+        23,
+        40,
         26,
-        46,
-        31
+        29,
+        7,
+        12,
+        20,
+        24,
+        28,
+        47,
+        25
       ],
       "top": "… for example, by developing triggers for funding to be released in anticipation of forecasted events. So since 2020, OCHA has been turning forecasts into action by identifying triggers to release funding and pre-agreeing the actions. The …",
       "briefings": [
@@ -9140,13 +9070,6 @@
           "pageUrl": "https://transcripts.un.org/en/asset/k1w/k1wp88c36w?t=25:55"
         },
         {
-          "date": "2026-06-23",
-          "country": "FAO",
-          "text": "… and the evidence in place. Working closely with governments and partners across humanitarian system, including OCHA and the CERF-supported frameworks, we are ready to act as soon as early warning triggers are reached in each of the …",
-          "t": "66:09",
-          "pageUrl": "https://transcripts.un.org/en/briefing/geneva/2026-06-23?t=1:06:09"
-        },
-        {
           "date": "2026-12-16",
           "country": "China",
           "text": "… and development of post-conflict countries in areas such as economic development, education, health, and debt relief. helping them strengthen their capacity for self-reliant and resilient development, and consolidate the gains of peace. …",
@@ -9565,13 +9488,6 @@
           "text": "… lending volumes, as important as that is, and those conversations are ongoing. We recognize that. Fourthly, link debt relief to resilience and climate investment. Debt swaps, contingency clauses, disaster clauses, innovative financing …",
           "t": "49:50",
           "pageUrl": "https://transcripts.un.org/en/asset/k1u/k1uk4nqg95?t=49:50"
-        },
-        {
-          "date": "2026-06-23",
-          "country": "Unknown speaker",
-          "text": "… that. I sent you a briefing note where you will have some of the numbers I'm going to read out, but here we go. The Emergency Relief Coordinator, Tom Fletcher, has just announced a $10 million funding package from the Central Emergency …",
-          "t": "72:55",
-          "pageUrl": "https://transcripts.un.org/en/briefing/geneva/2026-06-23?t=1:12:55"
         },
         {
           "date": "2026-09-18",
@@ -12064,13 +11980,6 @@
           "text": "… me? Okay, perfect. Good afternoon, Excellencies and colleagues. Welcome, everyone. My name is Jenna Russo. I'm the Director of Research at the International Peace Institute and the head of the Brian Urquhart Center for Peace Operations and …",
           "t": "0:14",
           "pageUrl": "https://transcripts.un.org/en/asset/k12/k12dzyo0sl?t=0:14"
-        },
-        {
-          "date": "2026-06-23",
-          "country": "UNOG",
-          "text": "… I thank for your patience. So perhaps let me just introduce to you Ms. Daniels, Ogotu Daniels, who's the IOM Deputy Director-General for Operations. And thank you very, very much for being here and thank you for your patience. After Ms. …",
-          "t": "29:18",
-          "pageUrl": "https://transcripts.un.org/en/briefing/geneva/2026-06-23?t=29:18"
         }
       ]
     }
